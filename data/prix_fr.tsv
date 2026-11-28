@@ -1,4 +1,4 @@
-#date 2026-11-27
+#date 2026-11-28
 code	prix	meilleur	url	date	marchand	total
 1000858708-1				2026-11-27		
 1000858718-1				2026-11-27		
@@ -142,10 +142,10 @@ code	prix	meilleur	url	date	marchand	total
 11380-1	119.99	83.99	https://www.avenuedelabrique.com/lego-icons/11380-le-velo-de-route/p11843	2026-11-25	Amazon	83.99
 11381-1	139.99	97.99	https://www.avenuedelabrique.com/lego-icons/11381-jaguar-e-type/p12262	2026-11-25	Amazon	97.99
 11382-1	129.99	99.99	https://www.avenuedelabrique.com/lego-icons/11382-le-telescope-spatial-hubble/p12255	2026-11-25	Amazon	99.99
-11383-1	109.99	76.43	https://www.avenuedelabrique.com/lego-icons/11383-le-manoir-du-maire-vallee-de-minuit/p12261	2026-11-12	Cdiscount	76.43
+11383-1	87.99	76.99	https://www.avenuedelabrique.com/lego-icons/11383-le-manoir-du-maire-vallee-de-minuit/p12261	2026-11-28	Amazon	76.99
 11384-1	139.99	94.89	https://www.avenuedelabrique.com/lego-icons/11384-le-chiot-golden-retriever/p11485	2026-11-25	Amazon	94.89
-11385-1	179.99	179.99	https://www.avenuedelabrique.com/lego-icons/11385-star-trek-pont-de-l-u-s-s-enterprise-ncc-1701/p12350	2026-11-12	LEGO	179.99
-11386-1	209.99	163.90	https://www.avenuedelabrique.com/lego-icons/11386-bob-l-eponge-bikini-bottom/p12283	2026-11-12	Alternate.fr	173.80
+11385-1	179.99	179.99	https://www.avenuedelabrique.com/lego-icons/11385-star-trek-pont-de-l-u-s-s-enterprise-ncc-1701/p12350	2026-11-28	LEGO	179.99
+11386-1	209.99	162.90	https://www.avenuedelabrique.com/lego-icons/11386-bob-l-eponge-bikini-bottom/p12283	2026-11-28	Alternate.fr	172.80
 11387-1	109.99	109.99	https://www.avenuedelabrique.com/lego-icons/11387-la-maison-des-fetes/p12961	2026-11-27	LEGO	109.99
 11388-1	499.99	499.99	https://www.avenuedelabrique.com/lego-icons/11388-le-quartier-venitien/p13487	2026-11-27	LEGO	499.99
 11389-1	109.99	91.99	https://www.avenuedelabrique.com/lego-icons/11389-projet-derniere-chance/p11532	2026-11-25	Amazon	91.99
@@ -262,7 +262,7 @@ code	prix	meilleur	url	date	marchand	total
 21371-1	99.99	99.99	https://www.avenuedelabrique.com/lego-ideas/21371-wallace-gromit/p12726	2026-11-27	LEGO	99.99
 21372-1	119.99	86.39	https://www.avenuedelabrique.com/lego-ideas/21372-la-catrina/p12282	2026-11-26	Amazon	86.39
 21373-1	299.99	299.99	https://www.avenuedelabrique.com/lego-ideas/21373-downton-abbey/p12890	2026-11-27	Fnac	299.99
-21375-1	399.99	399.99	https://www.avenuedelabrique.com/lego-ideas/21375-godzilla/p13569	2026-11-20	LEGO	399.99
+21375-1	399.99	399.99	https://www.avenuedelabrique.com/lego-ideas/21375-godzilla/p13569	2026-11-28	LEGO	399.99
 21376-1	99.99	99.99	https://www.avenuedelabrique.com/lego-ideas/21376-le-chat-roux/p11516	2026-11-17	LEGO	99.99
 21582-1	29.99	20.99	https://www.avenuedelabrique.com/lego-minecraft/21582-poule-chevauchee/p11815	2026-11-26	Amazon	24.98
 21583-1	9.99	7.09	https://www.avenuedelabrique.com/lego-minecraft/21583-les-aventures-de-steve-dans-la-taiga/p11199	2026-11-26	Alternate.fr	16.99
@@ -516,54 +516,54 @@ code	prix	meilleur	url	date	marchand	total
 40786-1	19.99	29.99	https://www.avenuedelabrique.com/lego-ideas/40786-micro-command-center/p10723	2026-11-26	Golden Brick	34.98
 40787-1	19.99	35.54	https://www.avenuedelabrique.com/lego-super-mario/40787-mario-kart-carapace-a-epines/p10919	2026-11-26	Amazon	35.54
 40788-1	24.99	68.89	https://www.avenuedelabrique.com/lego-ideas/40788-les-adorables-escargots/p10963	2026-11-26	Carrefour [Marketplace]	73.88
-40789-1	19.99	49.22	https://www.avenuedelabrique.com/lego-ideas/40789-la-voiture-lunaire-volante/p10964	2026-11-10	Amazon	49.22
+40789-1	19.99	44.90	https://www.avenuedelabrique.com/lego-ideas/40789-la-voiture-lunaire-volante/p10964	2026-11-28	Amazon	44.90
 40791-1	49.99	49.99	https://www.avenuedelabrique.com/lego-brickheadz/40791-figurines-de-la-coupe-de-feu-harry-potter/p11033	2026-11-17	LEGO	55.94
-40792-1	9.99	14.99	https://www.avenuedelabrique.com/lego-brickheadz/40792-dumbo/p10626	2026-11-10	LToys	23.98
-40793-1	14.99	17.99	https://www.avenuedelabrique.com/lego-brickheadz/40793-figurines-de-tom-et-jerry/p10476	2026-11-10	Golden Brick	22.98
-40794-1	19.99	46.96	https://www.avenuedelabrique.com/lego-brickheadz/40794-figurines-d-elphaba-et-de-glinda/p11004	2026-11-10	Galaxus	46.96
+40792-1	9.99	19.99	https://www.avenuedelabrique.com/lego-brickheadz/40792-dumbo/p10626	2026-11-28	Golden Brick	24.98
+40793-1	14.99	16.15	https://www.avenuedelabrique.com/lego-brickheadz/40793-figurines-de-tom-et-jerry/p10476	2026-11-28	BrickPlus	20.55
+40794-1	19.99	51.70	https://www.avenuedelabrique.com/lego-brickheadz/40794-figurines-d-elphaba-et-de-glinda/p11004	2026-11-28	Cdiscount	51.70
 40795-1	12.99	12.99	https://www.avenuedelabrique.com/lego-brickheadz/40795-luke-skywalker-pilote-rebelle/p10771	2026-11-17	LEGO	18.94
-40796-1	49.99	52.90	https://www.avenuedelabrique.com/lego-brickheadz/40796-la-revanche-des-sith-heros-et-mechants/p10769	2026-11-10	Amazon	52.90
+40796-1	49.99	55.90	https://www.avenuedelabrique.com/lego-brickheadz/40796-la-revanche-des-sith-heros-et-mechants/p10769	2026-11-28	Amazon	55.90
 40797-1	12.99	12.99	https://www.avenuedelabrique.com/lego-brickheadz/40797-bourriquet/p10627	2026-11-17	LEGO	18.94
-40798-1	9.99	14.95	https://www.avenuedelabrique.com/lego-brickheadz/40798-mei-en-panda-roux/p10628	2026-11-10	Cdiscount	23.90
-40799-1	9.99	54.99	https://www.avenuedelabrique.com/lego-brickheadz/40799-figurine-de-monkey-d-luffy/p10947	2026-11-10	Golden Brick	59.98
-40800-1	9.99	19.99	https://www.avenuedelabrique.com/lego-brickheadz/40800-figurine-de-baggy-le-clown/p10948	2026-11-10	Golden Brick	24.98
+40798-1	9.99	10.99	https://www.avenuedelabrique.com/lego-brickheadz/40798-mei-en-panda-roux/p10628	2026-11-28	Lucky Bricks	20.98
+40799-1	9.99	54.99	https://www.avenuedelabrique.com/lego-brickheadz/40799-figurine-de-monkey-d-luffy/p10947	2026-11-28	Golden Brick	59.98
+40800-1	9.99	19.99	https://www.avenuedelabrique.com/lego-brickheadz/40800-figurine-de-baggy-le-clown/p10948	2026-11-28	Golden Brick	24.98
 40801-1	39.99	39.99	https://www.avenuedelabrique.com/lego-brickheadz/40801-figurines-de-mike-dustin-lucas-et-will-stranger-things-saison-1/p11009	2026-11-17	LEGO	45.94
 40802-1	24.99	24.99	https://www.avenuedelabrique.com/lego-brickheadz/40802-figurines-de-luna-lovegood-et-d-un-sombral-harry-potter/p11032	2026-11-17	LEGO	30.94
-40803-1	24.99	22.00	https://www.avenuedelabrique.com/lego-brickheadz/40803-robot-et-vehicule-optimus-prime/p10694	2026-11-10	BrickPlus	26.40
+40803-1	17.49	17.49	https://www.avenuedelabrique.com/lego-brickheadz/40803-robot-et-vehicule-optimus-prime/p10694	2026-11-28	LEGO	23.44
 40804-1	24.99	24.99	https://www.avenuedelabrique.com/lego-brickheadz/40804-robot-et-vehicule-bumblebee/p10695	2026-11-17	LEGO	30.94
 40805-1	39.99	39.99	https://www.avenuedelabrique.com/objets-divers-lego/40805-la-borne-d-arcade/p10981	2026-11-17	LEGO	45.94
-40806-1	59.99	41.99	https://www.avenuedelabrique.com/lego-star-wars/40806-at-at-walker-facon-pain-d-epices/p11077	2026-11-10	Amazon	41.99
-40807-1	19.99	13.99	https://www.avenuedelabrique.com/objets-divers-lego/40807-les-chiffres-d-anniversaire/p10889	2026-11-10	Fnac	18.98
-40808-1	12.99	8.90	https://www.avenuedelabrique.com/lego-paques/40808-le-lapin-de-paques-et-la-chasse-aux-oeufs/p10629	2026-11-10	Cdiscount	11.89
-40809-1	39.99	31.99	https://www.avenuedelabrique.com/lego-saisonnier/40809-la-maison-en-pain-d-epices-festive/p11079	2026-11-10	Amazon	35.98
-40810-1		39.99	https://www.avenuedelabrique.com/objets-divers-lego/40810-portail-du-parc-legoland/p11171	2026-11-10	LToys	48.98
-40811-1	14.99	10.29	https://www.avenuedelabrique.com/lego-halloween/40811-l-autel-de-la-fete-des-morts/p10979	2026-11-10	Alternate.fr	20.19
-40812-1	12.99	8.49	https://www.avenuedelabrique.com/lego-saisonnier/40812-les-bonshommes-de-neige-decoratifs/p11078	2026-11-10	Joybuy	12.48
-40813-1	29.99	20.59	https://www.avenuedelabrique.com/lego-saisonnier/40813-le-chat-porte-bonheur/p10412	2026-11-10	Alternate.fr	30.49
-40814-1	29.99	19.99	https://www.avenuedelabrique.com/objets-divers-lego/40814-le-bebe-elephant-dans-le-ciel/p10887	2026-11-10	E.Leclerc	24.89
-40815-1	14.99	10.29	https://www.avenuedelabrique.com/objets-divers-lego/40815-le-gateau-d-anniversaire/p10885	2026-11-10	Alternate.fr	20.19
-40816-1	19.99	8.49	https://www.avenuedelabrique.com/lego-paques/40816-l-oeuf-de-paques-decoratif/p10630	2026-11-10	Joybuy	12.48
+40806-1	47.99	41.99	https://www.avenuedelabrique.com/lego-star-wars/40806-at-at-walker-facon-pain-d-epices/p11077	2026-11-28	Amazon	41.99
+40807-1	13.99	13.79	https://www.avenuedelabrique.com/objets-divers-lego/40807-les-chiffres-d-anniversaire/p10889	2026-11-28	Alternate.fr	23.69
+40808-1	9.09	7.94	https://www.avenuedelabrique.com/lego-paques/40808-le-lapin-de-paques-et-la-chasse-aux-oeufs/p10629	2026-11-28	Cdiscount	10.93
+40809-1	39.99	27.99	https://www.avenuedelabrique.com/lego-saisonnier/40809-la-maison-en-pain-d-epices-festive/p11079	2026-11-28	Monoprix	32.98
+40810-1			https://www.avenuedelabrique.com/objets-divers-lego/40810-portail-du-parc-legoland/p11171	2026-11-28		
+40811-1	14.99	10.39	https://www.avenuedelabrique.com/lego-halloween/40811-l-autel-de-la-fete-des-morts/p10979	2026-11-28	Alternate.fr	20.29
+40812-1	12.99	9.95	https://www.avenuedelabrique.com/lego-saisonnier/40812-les-bonshommes-de-neige-decoratifs/p11078	2026-11-28	Brickmo	19.90
+40813-1	29.99	20.59	https://www.avenuedelabrique.com/lego-saisonnier/40813-le-chat-porte-bonheur/p10412	2026-11-28	Alternate.fr	30.49
+40814-1	20.99	19.99	https://www.avenuedelabrique.com/objets-divers-lego/40814-le-bebe-elephant-dans-le-ciel/p10887	2026-11-28	E.Leclerc	24.89
+40815-1	14.99	10.29	https://www.avenuedelabrique.com/objets-divers-lego/40815-le-gateau-d-anniversaire/p10885	2026-11-28	Alternate.fr	20.19
+40816-1	13.99	11.92	https://www.avenuedelabrique.com/lego-paques/40816-l-oeuf-de-paques-decoratif/p10630	2026-11-28	Amazon	15.91
 40817-1	14.99	14.99	https://www.avenuedelabrique.com/objets-divers-lego/40817-la-valise-jaune/p10733	2026-11-17	LEGO	20.94
 40818-1	14.99	14.99	https://www.avenuedelabrique.com/lego-creator/40818-carte-postale-d-italie/p10911	2026-11-17	LEGO	20.94
 40819-1	59.99	59.99	https://www.avenuedelabrique.com/objets-divers-lego/40819-grande-minifigurine-de-pilote-de-course/p10696	2026-11-17	LEGO	59.99
-40820-1	59.99	41.99	https://www.avenuedelabrique.com/lego-saisonnier/40820-minifigurine-du-pere-noel-grand-format/p11080	2026-11-10	Amazon	41.99
-40821-1	14.99	35.00	https://www.avenuedelabrique.com/lego-saisonnier/40821-les-amoureux/p10572	2026-11-10	Amazon	35.00
-40822-1	14.99	10.29	https://www.avenuedelabrique.com/lego-halloween/40822-la-camionnette-de-la-citrouille-d-halloween/p10978	2026-11-10	Alternate.fr	20.19
-40824-1	34.99	24.99	https://www.avenuedelabrique.com/lego-saisonnier/40824-titi-amoureux/p10571	2026-11-10	Cdiscount	27.98
-40825-1	39.99	28.99	https://www.avenuedelabrique.com/lego-halloween/40825-la-couronne-d-halloween/p10980	2026-11-10	Alternate.fr	38.89
+40820-1	47.99	41.99	https://www.avenuedelabrique.com/lego-saisonnier/40820-minifigurine-du-pere-noel-grand-format/p11080	2026-11-28	Monoprix	46.98
+40821-1	14.99	35.00	https://www.avenuedelabrique.com/lego-saisonnier/40821-les-amoureux/p10572	2026-11-28	Amazon	35.00
+40822-1	14.99	10.29	https://www.avenuedelabrique.com/lego-halloween/40822-la-camionnette-de-la-citrouille-d-halloween/p10978	2026-11-28	Alternate.fr	20.19
+40824-1	24.49	20.99	https://www.avenuedelabrique.com/lego-saisonnier/40824-titi-amoureux/p10571	2026-11-28	Amazon	24.98
+40825-1	39.99	28.99	https://www.avenuedelabrique.com/lego-halloween/40825-la-couronne-d-halloween/p10980	2026-11-28	Cdiscount	28.99
 40856-1	39.99	39.00	https://www.avenuedelabrique.com/lego-brickheadz/40856-le-mandalorien-et-grogu-allies-et-mechants/p11548	2026-11-17	BrickPlus	43.40
-40858-1	12.99	12.99	https://www.avenuedelabrique.com/lego-brickheadz/40858-figurine-de-bob-l-eponge/p12284	2026-11-12	LEGO	18.94
-40859-1	24.99	24.99	https://www.avenuedelabrique.com/lego-brickheadz/40859-figurines-de-superman-et-batman-age-d-or/p12489	2026-11-12	LEGO	30.94
+40858-1	12.99	12.99	https://www.avenuedelabrique.com/lego-brickheadz/40858-figurine-de-bob-l-eponge/p12284	2026-11-28	LEGO	18.94
+40859-1	24.99	24.99	https://www.avenuedelabrique.com/lego-brickheadz/40859-figurines-de-superman-et-batman-age-d-or/p12489	2026-11-28	LEGO	30.94
 40860-1	39.99	39.99	https://www.avenuedelabrique.com/lego-brickheadz/40860-toy-story/p11829	2026-11-17	LEGO	45.94
 40861-1	24.99	24.99	https://www.avenuedelabrique.com/lego-brickheadz/40861-figurines-de-sulli-bob-et-bouh/p11509	2026-11-17	LEGO	30.94
 40862-1	12.99	12.99	https://www.avenuedelabrique.com/lego-saisonnier/40862-selection-de-decorations-de-fetes-2/p12737	2026-11-27	LEGO	18.94
-40863-1	14.99	10.70	https://www.avenuedelabrique.com/lego-saisonnier/40863-le-panier-d-oeufs-de-paques/p11377	2026-11-10	Brickmo	20.65
-40864-1	29.99	21.45	https://www.avenuedelabrique.com/lego-saisonnier/40864-le-maitre-de-la-fortune/p11240	2026-11-10	Brickmo	31.40
+40863-1	10.49	10.49	https://www.avenuedelabrique.com/lego-saisonnier/40863-le-panier-d-oeufs-de-paques/p11377	2026-11-28	LEGO	16.44
+40864-1	29.99	21.45	https://www.avenuedelabrique.com/lego-saisonnier/40864-le-maitre-de-la-fortune/p11240	2026-11-28	Brickmo	31.40
 40865-1	39.99	39.99	https://www.avenuedelabrique.com/lego-elfe/40865-buddy-l-elfe/p12729	2026-11-27	LEGO	45.94
 40866-1	29.99	29.99	https://www.avenuedelabrique.com/lego-saisonnier/40866-l-aventure-en-traineau-du-pere-noel/p12736	2026-11-27	LEGO	35.94
-40867-1	19.99	14.95	https://www.avenuedelabrique.com/lego-saisonnier/40867-les-lettres-love/p11378	2026-11-10	Brickmo	24.90
+40867-1	19.99	15.99	https://www.avenuedelabrique.com/lego-saisonnier/40867-les-lettres-love/p11378	2026-11-28	Brickmo	25.94
 40868-1	79.99	79.99	https://www.avenuedelabrique.com/lego-pokemon/40868-minifigurine-de-red-grand-format/p12250	2026-11-27	LEGO	79.99
-40871-1	19.99	14.30	https://www.avenuedelabrique.com/objets-divers-lego/40871-la-boite-cadeau-celebration/p11564	2026-11-10	Brickmo	24.25
+40871-1	19.99	14.30	https://www.avenuedelabrique.com/objets-divers-lego/40871-la-boite-cadeau-celebration/p11564	2026-11-28	Brickmo	24.25
 40872-1	29.99	29.99	https://www.avenuedelabrique.com/lego-saisonnier/40872-lanterne-citrouille-d-halloween/p12225	2026-11-17	LEGO	35.94
 40873-1	19.99	19.99	https://www.avenuedelabrique.com/objets-divers-lego/40873-la-lanterne-coloree/p12227	2026-11-17	LEGO	25.94
 40874-1	59.99	59.99	https://www.avenuedelabrique.com/lego-saisonnier/40874-compte-a-rebours-avant-l-arrivee-du-pere-noel/p12727	2026-11-27	LEGO	59.99
@@ -574,40 +574,40 @@ code	prix	meilleur	url	date	marchand	total
 40881-1	24.99	24.99	https://www.avenuedelabrique.com/lego-brickheadz/40881-figurines-de-lama-de-ravitaillement-et-poiscaille/p11510	2026-11-17	LEGO	30.94
 40883-1	19.99	19.99	https://www.avenuedelabrique.com/lego-saisonnier/40883-bougie-crane-d-halloween/p12226	2026-11-17	LEGO	25.94
 40884-1	24.99	22.99	https://www.avenuedelabrique.com/lego-brickheadz/40884-figurines-de-nomade-et-corbeau/p11081	2026-11-17	LToys	31.98
-40885-1	19.99	34.90	https://www.avenuedelabrique.com/lego-creator/40885-la-famille-de-canards/p11535	2026-11-10	Galaxus	38.80
-40886-1		24.99	https://www.avenuedelabrique.com/sets-promotionnels-gwp-lego/40886-les-manchots-amoureux/p11493	2026-11-10	LToys	33.98
-40887-1	19.99	59.00	https://www.avenuedelabrique.com/lego-pokemon/40887-smart-play-metamorph-en-carapuce-soiree-tele/p11873	2026-11-10	LToys	67.99
-40888-1	24.99		https://www.avenuedelabrique.com/lego-ideas/40888-logo-et-empreinte-de-godzilla/p13570	2026-11-20		
+40885-1	19.99	24.99	https://www.avenuedelabrique.com/lego-creator/40885-la-famille-de-canards/p11535	2026-11-28	Lucky Bricks	34.98
+40886-1		32.30	https://www.avenuedelabrique.com/sets-promotionnels-gwp-lego/40886-les-manchots-amoureux/p11493	2026-11-28	BrickGarden	32.30
+40887-1	19.99	59.00	https://www.avenuedelabrique.com/lego-pokemon/40887-smart-play-metamorph-en-carapuce-soiree-tele/p11873	2026-11-28	LToys	67.99
+40888-1	24.99		https://www.avenuedelabrique.com/lego-ideas/40888-logo-et-empreinte-de-godzilla/p13570	2026-11-28		
 40889-1	19.99	48.20	https://www.avenuedelabrique.com/lego-ideas/40889-construire-peindre-et-jouer/p13510	2026-11-24	BrickGarden	48.20
-40890-1	19.99	14.99	https://www.avenuedelabrique.com/sets-promotionnels-gwp-lego/40890-les-decorations-de-paques/p11576	2026-11-10	LToys	23.98
-40891-1		129.00	https://www.avenuedelabrique.com/lego-stranger-things/40891-stranger-things-la-radio-wsqk/p11374	2026-11-10	LToys	129.00
-40892-1	29.99	130.00	https://www.avenuedelabrique.com/lego-pokemon/40892-collection-de-badges-de-kanto/p11472	2026-11-10	BrickPlus	130.00
-40893-1		139.99	https://www.avenuedelabrique.com/lego-icons/40893-grond/p11848	2026-11-10	LToys	139.99
+40890-1	19.99	10.04	https://www.avenuedelabrique.com/sets-promotionnels-gwp-lego/40890-les-decorations-de-paques/p11576	2026-11-28	LToys	19.03
+40891-1		129.00	https://www.avenuedelabrique.com/lego-stranger-things/40891-stranger-things-la-radio-wsqk/p11374	2026-11-28	LToys	129.00
+40892-1	29.99	116.77	https://www.avenuedelabrique.com/lego-pokemon/40892-collection-de-badges-de-kanto/p11472	2026-11-28	Amazon	116.77
+40893-1		228.87	https://www.avenuedelabrique.com/lego-icons/40893-grond/p11848	2026-11-28	Carrefour [Marketplace]	228.87
 40894-1		129.99	https://www.avenuedelabrique.com/lego-technic/40894-volant-de-la-sadair-s-spear-de-koenigsegg/p11994	2026-11-17	LToys	129.99
-40896-1	19.99	99.00	https://www.avenuedelabrique.com/lego-ideas/40896-the-x-files-le-laboratoire-de-scully/p12333	2026-11-10	LToys	107.99
+40896-1	19.99	99.00	https://www.avenuedelabrique.com/lego-ideas/40896-the-x-files-le-laboratoire-de-scully/p12333	2026-11-28	LToys	107.99
 40897-1		139.99	https://www.avenuedelabrique.com/lego-star-wars/40897-le-sabre-laser-de-dark-vador/p12718	2026-11-27	LToys	139.99
 40898-1			https://www.avenuedelabrique.com/lego-icons/40898-bateau-taxi-venitien/p13486	2026-11-27		
 40899-1	19.99		https://www.avenuedelabrique.com/sets-promotionnels-gwp-lego/40899-astro-bot/p13187	2026-11-26		
 40900-1		23.99	https://www.avenuedelabrique.com/lego-creator/40900-l-arbre-hante-effrayant/p12989	2026-11-19	Golden Brick	28.98
-40901-1		43.99	https://www.avenuedelabrique.com/lego-harry-potter/40901-kiosque-a-cafe-du-ministere-et-stand-de-la-gazette-du-sorcier/p12524	2026-11-12	Golden Brick	48.98
-40902-1	24.99	35.00	https://www.avenuedelabrique.com/sets-promotionnels-gwp-lego/40902-hommage-a-leonard-de-vinci/p11911	2026-11-10	BrickPlus	39.40
+40901-1		39.99	https://www.avenuedelabrique.com/lego-harry-potter/40901-kiosque-a-cafe-du-ministere-et-stand-de-la-gazette-du-sorcier/p12524	2026-11-28	Golden Brick	44.98
+40902-1	24.99	39.99	https://www.avenuedelabrique.com/sets-promotionnels-gwp-lego/40902-hommage-a-leonard-de-vinci/p11911	2026-11-28	Golden Brick	44.98
 40903-1			https://www.avenuedelabrique.com/lego-botanicals/40903-mini-poinsettias/p13792	2026-11-27		
-40905-1		14.99	https://www.avenuedelabrique.com/sets-promotionnels-gwp-lego/40905-le-cupcake-d-anniversaire/p11420	2026-11-10	Golden Brick	19.98
-40906-1		39.99	https://www.avenuedelabrique.com/sets-promotionnels-gwp-lego/40906-restaurants-du-monde-japon/p11515	2026-11-10	The Place 2 Brick	44.98
-40907-1	19.99		https://www.avenuedelabrique.com/sets-promotionnels-gwp-lego/40907-restaurants-du-monde-le-mexique/p11686	2026-11-10		
-40908-1			https://www.avenuedelabrique.com/sets-promotionnels-gwp-lego/40908-restaurants-du-monde-grece/p12492	2026-11-10		
+40905-1		14.99	https://www.avenuedelabrique.com/sets-promotionnels-gwp-lego/40905-le-cupcake-d-anniversaire/p11420	2026-11-28	Golden Brick	19.98
+40906-1		50.63	https://www.avenuedelabrique.com/sets-promotionnels-gwp-lego/40906-restaurants-du-monde-japon/p11515	2026-11-28	Galaxus	50.63
+40907-1	19.99	24.99	https://www.avenuedelabrique.com/sets-promotionnels-gwp-lego/40907-restaurants-du-monde-le-mexique/p11686	2026-11-28	Lucky Bricks	34.98
+40908-1		51.74	https://www.avenuedelabrique.com/sets-promotionnels-gwp-lego/40908-restaurants-du-monde-grece/p12492	2026-11-28	Auchan	51.74
 40909-1	19.99	34.99	https://www.avenuedelabrique.com/sets-promotionnels-gwp-lego/40909-restaurants-du-monde-italie/p13483	2026-11-27	Golden Brick	39.98
-40910-1	19.99		https://www.avenuedelabrique.com/lego-fortnite/40910-figurines-de-boss-burger-et-skye/p11560	2026-11-10		
+40910-1	19.99		https://www.avenuedelabrique.com/lego-fortnite/40910-figurines-de-boss-burger-et-skye/p11560	2026-11-28		
 40911-1		95.65	https://www.avenuedelabrique.com/lego-pokemon/40911-centre-pokemon-miniature/p11476	2026-11-27	Carrefour [Marketplace]	95.65
-40912-1		60.00	https://www.avenuedelabrique.com/lego-ideas/40912-le-serpent-de-mer/p12213	2026-11-10	LToys	68.99
-40913-1		25.26	https://www.avenuedelabrique.com/lego-icons/40913-la-voiture-retro/p11397	2026-11-10	Amazon	29.25
+40912-1		60.00	https://www.avenuedelabrique.com/lego-ideas/40912-le-serpent-de-mer/p12213	2026-11-28	LToys	68.99
+40913-1		19.99	https://www.avenuedelabrique.com/lego-icons/40913-la-voiture-retro/p11397	2026-11-28	Lucky Bricks	29.98
 40914-1			https://www.avenuedelabrique.com/sets-promotionnels-gwp-lego/40914-jukebox-retro/p13731	2026-11-24		
-40915-1		39.99	https://www.avenuedelabrique.com/lego-saisonnier/40915-la-danse-du-lion/p11477	2026-11-10	LToys	48.98
-40916-1		39.99	https://www.avenuedelabrique.com/lego-botanicals/40916-cadre-photo-fleuri/p11566	2026-11-10	LToys	48.98
-40917-1		60.00	https://www.avenuedelabrique.com/lego-star-wars/40917-le-sabre-noir/p11698	2026-11-10	BrickPlus	64.40
+40915-1		19.99	https://www.avenuedelabrique.com/lego-saisonnier/40915-la-danse-du-lion/p11477	2026-11-28	Lucky Bricks	29.98
+40916-1		53.66	https://www.avenuedelabrique.com/lego-botanicals/40916-cadre-photo-fleuri/p11566	2026-11-28	Amazon	53.66
+40917-1		51.00	https://www.avenuedelabrique.com/lego-star-wars/40917-le-sabre-noir/p11698	2026-11-28	BrickPlus	55.40
 40918-1			https://www.avenuedelabrique.com/sets-promotionnels-gwp-lego/40918-boule-a-neige-hivernale/p13732	2026-11-24		
-40919-1	24.99	24.99	https://www.avenuedelabrique.com/lego-brickheadz/40919-figurines-des-gremlins-gizmo-et-stripe/p12490	2026-11-12	LEGO	30.94
-40920-1	39.99	30.70	https://www.avenuedelabrique.com/lego-looney-tunes/40920-bugs-bunny/p11375	2026-11-10	Brickmo	40.65
+40919-1	24.99	24.99	https://www.avenuedelabrique.com/lego-brickheadz/40919-figurines-des-gremlins-gizmo-et-stripe/p12490	2026-11-28	LEGO	30.94
+40920-1	39.99	30.70	https://www.avenuedelabrique.com/lego-looney-tunes/40920-bugs-bunny/p11375	2026-11-28	Brickmo	40.65
 40921-1	59.99	59.99	https://www.avenuedelabrique.com/objets-divers-lego/40921-minifigurine-d-astronaute-bleu-grand-format/p11506	2026-11-17	LEGO	59.99
 40922-1	12.99	12.99	https://www.avenuedelabrique.com/lego-brickheadz/40922-lilo-et-stitch-angel/p11376	2026-11-17	LEGO	18.94
 40923-1	24.99	24.99	https://www.avenuedelabrique.com/lego-brickheadz/40923-figurines-de-shrek-l-ane-et-ti-biscuit/p11782	2026-11-17	LEGO	30.94
@@ -622,7 +622,7 @@ code	prix	meilleur	url	date	marchand	total
 40958-1	34.99	32.99	https://www.avenuedelabrique.com/lego-saisonnier/40958-chaussette-de-noel/p12486	2026-11-27	La Grande Récré	37.98
 40972-1				2026-11-27		
 40973-1				2026-11-27		
-40975-1	39.99	39.99	https://www.avenuedelabrique.com/lego-harry-potter/40975-chateau-de-poudlard-miniature/p12458	2026-11-12	LEGO	45.94
+40975-1	39.99	39.99	https://www.avenuedelabrique.com/lego-harry-potter/40975-chateau-de-poudlard-miniature/p12458	2026-11-28	LEGO	45.94
 40976-1	29.99	29.99	https://www.avenuedelabrique.com/lego-chinese-festivals/40976-le-lion-de-la-prosperite/p13644	2026-11-22	LEGO	35.94
 40992-1	24.99	24.99	https://www.avenuedelabrique.com/lego-brickheadz/40992-figurines-de-harry-drago-et-hagrid/p13790	2026-11-25	LEGO	30.94
 412401-1				2026-11-17		
@@ -634,50 +634,50 @@ code	prix	meilleur	url	date	marchand	total
 412504-1				2026-11-17		
 412505-1				2026-11-17		
 412506-1				2026-11-17		
-41838-1	89.99	139.95	https://www.avenuedelabrique.com/objets-divers-lego/41838-souvenirs-de-voyages/p10219	2026-11-10	Brickmo	149.90
-41839-1	99.99	109.99	https://www.avenuedelabrique.com/objets-divers-lego/41839-le-tableau-a-messages/p10223	2026-11-10	Golden Brick	114.98
+41838-1	89.99	139.95	https://www.avenuedelabrique.com/objets-divers-lego/41838-souvenirs-de-voyages/p10219	2026-11-28	Brickmo	149.90
+41839-1	99.99	109.99	https://www.avenuedelabrique.com/objets-divers-lego/41839-le-tableau-a-messages/p10223	2026-11-28	Golden Brick	114.98
 41843-1	299.99	294.99	https://www.avenuedelabrique.com/lego-saisonnier/41843-sapin-de-noel-a-construire-en-famille/p11098	2026-11-17	Lucky Bricks	304.98
-42163-1	6.99	9.95	https://www.avenuedelabrique.com/lego-technic/42163-le-bulldozer/p9556	2026-11-10	Brickmo	19.90
-42164-1	15.99	15.99	https://www.avenuedelabrique.com/lego-technic/42164-le-buggy-tout-terrain-de-course/p9557	2026-11-10	Brickeez	20.98
-42165-1	26.99	24.49	https://www.avenuedelabrique.com/lego-technic/42165-mercedes-amg-f1-w14-e-performance-pull-back/p9823	2026-11-12	Brickmo	34.44
-42166-1	26.99	25.10	https://www.avenuedelabrique.com/lego-technic/42166-neom-mclaren-extreme-e-race-car/p9558	2026-11-12	Carrefour [Marketplace]	35.09
-42167-1	34.99	32.15	https://www.avenuedelabrique.com/lego-technic/42167-mack-lr-electric-camion-poubelle/p9555	2026-11-12	Auchan	32.15
-42168-1	42.99	42.95	https://www.avenuedelabrique.com/lego-technic/42168-john-deere-9700-forage-harvester/p9554	2026-11-12	Brickmo	52.90
-42169-1	37.09	39.95	https://www.avenuedelabrique.com/lego-technic/42169-neom-mclaren-formula-e-race-car/p9535	2026-11-12	Brickmo	49.90
-42170-1	79.99	59.90	https://www.avenuedelabrique.com/lego-technic/42170-la-moto-kawasaki-ninja-h2r/p9534	2026-11-12	Alternate.fr	69.80
-42171-1	219.99	157.00	https://www.avenuedelabrique.com/lego-technic/42171-mercedes-amg-f1-w14-e-performance/p9752	2026-11-12	Cdiscount	157.00
-42172-1	449.99	297.99	https://www.avenuedelabrique.com/lego-technic/42172-mclaren-p1/p10221	2026-11-12	Amazon	297.99
-42173-1	52.99	34.99	https://www.avenuedelabrique.com/lego-technic/42173-hypercar-koenigsegg-jesko-absolut-grise/p10048	2026-11-12	Amazon	38.98
-42174-1	119.99	114.95	https://www.avenuedelabrique.com/lego-technic/42174-yacht-emirates-team-new-zealand-ac75/p10213	2026-11-12	Brickmo	124.90
-42175-1	199.99	154.99	https://www.avenuedelabrique.com/lego-technic/42175-camion-volvo-fmx-et-pelleteuse-electrique-ec230/p10050	2026-11-12	Cdiscount	154.99
-42176-1	169.99	119.05	https://www.avenuedelabrique.com/lego-technic/42176-voiture-de-course-porsche-gt4-e-performance/p10049	2026-11-12	Amazon	119.05
-42177-1	249.99	189.48	https://www.avenuedelabrique.com/lego-technic/42177-mercedes-benz-g-500-professional-line/p10222	2026-11-12	Carrefour [Marketplace]	194.47
-42178-1	34.99	34.95	https://www.avenuedelabrique.com/lego-technic/42178-la-chargeuse-spatiale-de-surface-lt78/p9533	2026-11-12	Brickmo	44.90
-42179-1	79.99	59.90	https://www.avenuedelabrique.com/lego-technic/42179-la-planete-terre-et-la-lune-en-orbite/p9532	2026-11-12	Alternate.fr	69.80
-42180-1	104.99	148.95	https://www.avenuedelabrique.com/lego-technic/42180-rover-d-exploration-habite-sur-mars/p9531	2026-11-12	Brickmo	158.90
-42181-1	99.99	131.99	https://www.avenuedelabrique.com/lego-technic/42181-le-vaisseau-spatial-cargo-vtol-lt81/p9530	2026-11-12	Carrefour [Marketplace]	139.98
-42182-1	219.99	169.18	https://www.avenuedelabrique.com/lego-technic/42182-vehicule-d-exploration-lunaire-nasa-apollo-lrv/p10063	2026-11-12	Amazon	169.18
-42184-1	52.99	53.95	https://www.avenuedelabrique.com/lego-technic/42184-hypercar-koenigsegg-jesko-absolut-blanche/p10216	2026-11-12	Brickmo	63.90
-42196-1	37.09	56.95	https://www.avenuedelabrique.com/lego-technic/42196-lamborghini-huracan-tecnica-orange/p9916	2026-11-12	Brickmo	66.90
-42197-1	9.99	6.99	https://www.avenuedelabrique.com/lego-technic/42197-le-tractopelle/p10520	2026-11-12	Fnac	11.98
-42198-1	27.99	18.19	https://www.avenuedelabrique.com/lego-technic/42198-l-avion-de-brousse/p10521	2026-11-12	Fnac	23.18
-42199-1	27.99	19.00	https://www.avenuedelabrique.com/lego-technic/42199-monster-jam-digatron-a-retrofriction/p10522	2026-11-12	BrickPlus	23.40
-42200-1	27.99	18.19	https://www.avenuedelabrique.com/lego-technic/42200-monster-jam-thunderroarus-a-retrofriction/p10523	2026-11-12	Fnac	23.18
-42201-1	39.99	27.33	https://www.avenuedelabrique.com/lego-technic/42201-le-sous-marin-de-recherche-en-haute-mer/p10524	2026-11-12	Amazon	31.32
-42202-1	199.99	123.99	https://www.avenuedelabrique.com/lego-technic/42202-la-moto-ducati-panigale-v4-s/p10477	2026-11-12	Carrefour	123.99
-42203-1	49.99	36.99	https://www.avenuedelabrique.com/lego-technic/42203-camion-benne/p10505	2026-11-12	Alternate.fr	46.89
-42204-1	59.99	39.79	https://www.avenuedelabrique.com/lego-technic/42204-fast-and-furious-toyota-supra-mk4/p10504	2026-11-12	Joybuy	39.79
-42205-1	59.99	41.00	https://www.avenuedelabrique.com/lego-technic/42205-chevrolet-corvette-stingray/p10482	2026-11-12	E.Leclerc	45.90
-42206-1	229.99	159.90	https://www.avenuedelabrique.com/lego-technic/42206-f1-oracle-red-bull-racing-rb20/p10499	2026-11-12	E.Leclerc	164.80
-42207-1	229.99	159.90	https://www.avenuedelabrique.com/lego-technic/42207-f1-ferrari-sf-24/p10459	2026-11-12	Auchan	159.90
-42208-1	59.99	39.90	https://www.avenuedelabrique.com/lego-technic/42208-aston-martin-valkyrie/p10834	2026-11-12	Amazon	39.90
-42209-1	99.99	69.99	https://www.avenuedelabrique.com/lego-technic/42209-la-chargeuse-sur-pneus-volvo-l120-electric/p10832	2026-11-12	Amazon	69.99
-42210-1	139.99	96.99	https://www.avenuedelabrique.com/lego-technic/42210-voiture-nissan-skyline-gt-r-r34-2-fast-2-furious/p10836	2026-11-12	Amazon	96.99
-42211-1	99.99	74.99	https://www.avenuedelabrique.com/lego-technic/42211-vehicule-lunaire-lunar-outpost/p10833	2026-11-12	Carrefour	74.99
-42212-1	59.99	39.90	https://www.avenuedelabrique.com/lego-technic/42212-ferrari-fxx-k/p10835	2026-11-12	E.Leclerc	44.80
-42213-1	59.99	37.99	https://www.avenuedelabrique.com/lego-technic/42213-suv-ford-bronco/p10831	2026-11-12	Amazon	37.99
-42214-1	179.99	119.99	https://www.avenuedelabrique.com/lego-technic/42214-supercar-lamborghini-revuelto/p10829	2026-11-12	Amazon	119.99
-42215-1	399.99	285.90	https://www.avenuedelabrique.com/lego-technic/42215-pelleteuse-volvo-ec500-hybride/p10830	2026-11-12	E.Leclerc	290.80
+42163-1	6.99	8.45	https://www.avenuedelabrique.com/lego-technic/42163-le-bulldozer/p9556	2026-11-28	Deparkatre	12.53
+42164-1	15.99	15.99	https://www.avenuedelabrique.com/lego-technic/42164-le-buggy-tout-terrain-de-course/p9557	2026-11-28	Brickeez	20.98
+42165-1	26.99	24.49	https://www.avenuedelabrique.com/lego-technic/42165-mercedes-amg-f1-w14-e-performance-pull-back/p9823	2026-11-28	Brickmo	34.44
+42166-1	26.99	25.10	https://www.avenuedelabrique.com/lego-technic/42166-neom-mclaren-extreme-e-race-car/p9558	2026-11-28	Carrefour [Marketplace]	35.09
+42167-1	34.99	34.95	https://www.avenuedelabrique.com/lego-technic/42167-mack-lr-electric-camion-poubelle/p9555	2026-11-28	Brickmo	44.90
+42168-1	42.99	42.95	https://www.avenuedelabrique.com/lego-technic/42168-john-deere-9700-forage-harvester/p9554	2026-11-28	Brickmo	52.90
+42169-1	37.09	39.95	https://www.avenuedelabrique.com/lego-technic/42169-neom-mclaren-formula-e-race-car/p9535	2026-11-28	Brickmo	49.90
+42170-1	79.99	47.92	https://www.avenuedelabrique.com/lego-technic/42170-la-moto-kawasaki-ninja-h2r/p9534	2026-11-28	Alternate.fr	57.82
+42171-1	219.99	147.00	https://www.avenuedelabrique.com/lego-technic/42171-mercedes-amg-f1-w14-e-performance/p9752	2026-11-28	Cdiscount	147.00
+42172-1	449.99	311.19	https://www.avenuedelabrique.com/lego-technic/42172-mclaren-p1/p10221	2026-11-28	Cdiscount	311.19
+42173-1	52.99	44.95	https://www.avenuedelabrique.com/lego-technic/42173-hypercar-koenigsegg-jesko-absolut-grise/p10048	2026-11-28	Brickmo	54.90
+42174-1	119.99	119.95	https://www.avenuedelabrique.com/lego-technic/42174-yacht-emirates-team-new-zealand-ac75/p10213	2026-11-28	Brickmo	129.90
+42175-1	199.99	157.81	https://www.avenuedelabrique.com/lego-technic/42175-camion-volvo-fmx-et-pelleteuse-electrique-ec230/p10050	2026-11-28	Cdiscount	157.81
+42176-1	169.99	94.49	https://www.avenuedelabrique.com/lego-technic/42176-voiture-de-course-porsche-gt4-e-performance/p10049	2026-11-28	Amazon	94.49
+42177-1	249.99	174.99	https://www.avenuedelabrique.com/lego-technic/42177-mercedes-benz-g-500-professional-line/p10222	2026-11-28	JouéClub	179.98
+42178-1	34.99	34.95	https://www.avenuedelabrique.com/lego-technic/42178-la-chargeuse-spatiale-de-surface-lt78/p9533	2026-11-28	Brickmo	44.90
+42179-1	79.99	59.90	https://www.avenuedelabrique.com/lego-technic/42179-la-planete-terre-et-la-lune-en-orbite/p9532	2026-11-28	Alternate.fr	69.80
+42180-1	104.99	155.99	https://www.avenuedelabrique.com/lego-technic/42180-rover-d-exploration-habite-sur-mars/p9531	2026-11-28	Technic Passion	155.99
+42181-1	99.99	189.99	https://www.avenuedelabrique.com/lego-technic/42181-le-vaisseau-spatial-cargo-vtol-lt81/p9530	2026-11-28	Fnac [Marketplace]	189.99
+42182-1	219.99	169.99	https://www.avenuedelabrique.com/lego-technic/42182-vehicule-d-exploration-lunaire-nasa-apollo-lrv/p10063	2026-11-28	Brickeez	169.99
+42184-1	52.99	52.99	https://www.avenuedelabrique.com/lego-technic/42184-hypercar-koenigsegg-jesko-absolut-blanche/p10216	2026-11-28	JouéClub	57.98
+42196-1	37.09	56.95	https://www.avenuedelabrique.com/lego-technic/42196-lamborghini-huracan-tecnica-orange/p9916	2026-11-28	Brickmo	66.90
+42197-1	9.99	7.29	https://www.avenuedelabrique.com/lego-technic/42197-le-tractopelle/p10520	2026-11-28	Alternate.fr	17.19
+42198-1	27.99	19.59	https://www.avenuedelabrique.com/lego-technic/42198-l-avion-de-brousse/p10521	2026-11-28	JouéClub	24.58
+42199-1	19.59	16.15	https://www.avenuedelabrique.com/lego-technic/42199-monster-jam-digatron-a-retrofriction/p10522	2026-11-28	BrickPlus	20.55
+42200-1	27.99	19.59	https://www.avenuedelabrique.com/lego-technic/42200-monster-jam-thunderroarus-a-retrofriction/p10523	2026-11-28	JouéClub	24.58
+42201-1	39.99	26.79	https://www.avenuedelabrique.com/lego-technic/42201-le-sous-marin-de-recherche-en-haute-mer/p10524	2026-11-28	LToys	35.78
+42202-1	199.99	124.90	https://www.avenuedelabrique.com/lego-technic/42202-la-moto-ducati-panigale-v4-s/p10477	2026-11-28	Cdiscount	124.90
+42203-1	49.99	34.99	https://www.avenuedelabrique.com/lego-technic/42203-camion-benne/p10505	2026-11-28	JouéClub	39.98
+42204-1	59.99	32.19	https://www.avenuedelabrique.com/lego-technic/42204-fast-and-furious-toyota-supra-mk4/p10504	2026-11-28	JouéClub	37.18
+42205-1	59.99	41.99	https://www.avenuedelabrique.com/lego-technic/42205-chevrolet-corvette-stingray/p10482	2026-11-28	JouéClub	46.98
+42206-1	229.99	143.90	https://www.avenuedelabrique.com/lego-technic/42206-f1-oracle-red-bull-racing-rb20/p10499	2026-11-28	Cdiscount	143.90
+42207-1	229.99	149.90	https://www.avenuedelabrique.com/lego-technic/42207-f1-ferrari-sf-24/p10459	2026-11-28	Cdiscount	149.90
+42208-1	59.99	32.94	https://www.avenuedelabrique.com/lego-technic/42208-aston-martin-valkyrie/p10834	2026-11-28	Carrefour	34.93
+42209-1	99.99	53.99	https://www.avenuedelabrique.com/lego-technic/42209-la-chargeuse-sur-pneus-volvo-l120-electric/p10832	2026-11-28	Carrefour	53.99
+42210-1	139.99	92.57	https://www.avenuedelabrique.com/lego-technic/42210-voiture-nissan-skyline-gt-r-r34-2-fast-2-furious/p10836	2026-11-28	Alternate.fr	102.47
+42211-1	99.99	69.99	https://www.avenuedelabrique.com/lego-technic/42211-vehicule-lunaire-lunar-outpost/p10833	2026-11-28	JouéClub	74.98
+42212-1	59.99	34.00	https://www.avenuedelabrique.com/lego-technic/42212-ferrari-fxx-k/p10835	2026-11-28	BrickPlus	38.40
+42213-1	59.99	40.99	https://www.avenuedelabrique.com/lego-technic/42213-suv-ford-bronco/p10831	2026-11-28	Amazon	40.99
+42214-1	179.99	108.49	https://www.avenuedelabrique.com/lego-technic/42214-supercar-lamborghini-revuelto/p10829	2026-11-28	Carrefour	108.49
+42215-1	399.99	279.99	https://www.avenuedelabrique.com/lego-technic/42215-pelleteuse-volvo-ec500-hybride/p10830	2026-11-28	JouéClub	284.98
 42217-1	59.99	59.99	https://www.avenuedelabrique.com/lego-technic/42217-chevrolet-corvette-stingray-bleue/p10882	2026-11-17	LEGO	59.99
 42218-1	9.99	7.29	https://www.avenuedelabrique.com/lego-technic/42218-l-abatteuse-john-deere-1470h/p11356	2026-11-17	Alternate.fr	17.19
 42219-1	29.99	18.99	https://www.avenuedelabrique.com/lego-technic/42219-monster-jam-grave-digger-feu-et-glace/p11354	2026-11-17	Carrefour	20.98
@@ -801,7 +801,7 @@ code	prix	meilleur	url	date	marchand	total
 42695-1	29.99	20.59	https://www.avenuedelabrique.com/lego-friends/42695-la-remorque-du-cheval-et-du-poulain/p11328	2026-11-20	Alternate.fr	30.49
 42696-1	29.99	19.07	https://www.avenuedelabrique.com/lego-friends/42696-la-clinique-veterinaire/p11329	2026-11-20	Amazon	23.06
 42697-1	49.99	34.99	https://www.avenuedelabrique.com/lego-friends/42697-la-maison-de-poupee-dans-la-valise-creative/p11772	2026-11-20	Amazon	38.98
-42698-1	26.99	18.89	https://www.avenuedelabrique.com/lego-friends/42698-calendrier-de-l-avent-lego-friends-2026/p11842	2026-11-12	Amazon	22.88
+42698-1	26.99	19.95	https://www.avenuedelabrique.com/lego-friends/42698-calendrier-de-l-avent-lego-friends-2026/p11842	2026-11-28	Brickmo	29.90
 42699-1	49.99	39.99	https://www.avenuedelabrique.com/lego-friends/42699-la-maison-sur-la-plage-et-les-phoques/p11326	2026-11-20	Amazon	39.99
 42700-1	59.99	40.22	https://www.avenuedelabrique.com/lego-friends/42700-la-grande-roue-ornee-de-bonbons-et-cupcakes/p11755	2026-11-20	Amazon	40.22
 42701-1	64.99	64.90	https://www.avenuedelabrique.com/lego-friends/42701-l-habitat-et-le-centre-de-soins-des-koalas/p11834	2026-11-20	E.Leclerc	69.80
@@ -828,9 +828,9 @@ code	prix	meilleur	url	date	marchand	total
 43021-1	39.99	39.99	https://www.avenuedelabrique.com/lego-nike/43021-nike-dunk-trickshot/p11047	2026-11-20	LEGO	45.94
 43022-1	89.99	64.90	https://www.avenuedelabrique.com/lego-editions/43022-scuderia-ferrari-hp-casque-de-lewis-hamilton/p11568	2026-11-20	Amazon	64.90
 43023-1	89.99	61.90	https://www.avenuedelabrique.com/lego-editions/43023-mclaren-mastercard-f1-team-casque-de-lando-norris/p11884	2026-11-20	Amazon	61.90
-43024-1	89.99	62.99	https://www.avenuedelabrique.com/lego-editions/43024-casque-d-ayrton-senna/p12575	2026-11-12	Amazon	62.99
+43024-1	89.99	62.99	https://www.avenuedelabrique.com/lego-editions/43024-casque-d-ayrton-senna/p12575	2026-11-28	Amazon	62.99
 43025-1	99.99	99.99	https://www.avenuedelabrique.com/lego-nike/43025-nike-air-max-95-x-lego-set/p11603	2026-11-20	LEGO	99.99
-43026-1	99.99	99.99	https://www.avenuedelabrique.com/lego-nike/43026-set-nike-air-force-1-x-lego/p12539	2026-11-12	LEGO	99.99
+43026-1	99.99	99.99	https://www.avenuedelabrique.com/lego-nike/43026-set-nike-air-force-1-x-lego/p12539	2026-11-28	LEGO	99.99
 43027-1	29.99	19.95	https://www.avenuedelabrique.com/lego-editions/43027-vinicius-jr-best-of/p11673	2026-11-20	Rue du Commerce	19.95
 43028-1	29.99	20.99	https://www.avenuedelabrique.com/lego-editions/43028-le-vinyle-d-olivia-rodrigo/p12203	2026-11-20	Alternate.fr	30.89
 43029-1	49.99	36.79	https://www.avenuedelabrique.com/lego-editions/43029-la-lune-de-concert-d-olivia-rodrigo/p12204	2026-11-20	Alternate.fr	46.69
@@ -900,7 +900,7 @@ code	prix	meilleur	url	date	marchand	total
 43295-1	49.99	34.99	https://www.avenuedelabrique.com/lego-disney/43295-la-boite-a-bijoux-de-jasmine/p11747	2026-11-21	Carrefour	36.98
 43296-1	69.99	47.84	https://www.avenuedelabrique.com/lego-disney/43296-stitch-et-scrump/p11740	2026-11-21	Amazon	47.84
 43297-1	99.99	69.99	https://www.avenuedelabrique.com/lego-disney/43297-le-chateau-de-raiponce/p11824	2026-11-21	Amazon	69.99
-43298-1	34.99	24.49	https://www.avenuedelabrique.com/lego-disney/43298-calendrier-de-l-avent-lego-disney-2026/p11801	2026-11-12	Amazon	28.48
+43298-1	34.99	24.29	https://www.avenuedelabrique.com/lego-disney/43298-calendrier-de-l-avent-lego-disney-2026/p11801	2026-11-28	Alternate.fr	34.19
 43299-1	69.99	48.99	https://www.avenuedelabrique.com/lego-disney/43299-le-bateau-du-mariage-royal-d-ariel/p11748	2026-11-21	Carrefour	48.99
 43300-1	149.99	104.99	https://www.avenuedelabrique.com/lego-disney/43300-winnie-l-ourson/p11502	2026-11-21	Cdiscount	104.99
 43301-1	149.99	107.06	https://www.avenuedelabrique.com/lego-disney/43301-serre-livres-zigzag-de-toy-story/p11658	2026-11-21	Amazon	107.06
@@ -1004,7 +1004,7 @@ code	prix	meilleur	url	date	marchand	total
 5010365-1	16.99	16.99	https://www.avenuedelabrique.com/objets-divers-lego/5010365-calendrier-mural-2027/p13571	2026-11-24	LEGO	22.94
 5010366-1	18.99	18.99	https://www.avenuedelabrique.com/objets-divers-lego/5010366-calendrier-2027-une-minifigurine-par-jour/p13572	2026-11-24	LEGO	24.94
 5010388-1				2026-11-21		
-5010391-1				2026-11-20		
+5010391-1				2026-11-28		
 5010392-1	11.99	7.89	https://www.avenuedelabrique.com/objets-divers-lego/5010392-vase-briques/p12252	2026-11-27	Alternate.fr	17.79
 5010400-1				2026-11-27		
 5010401-1				2026-11-25		
@@ -1045,7 +1045,7 @@ code	prix	meilleur	url	date	marchand	total
 5010809-1	15.99	15.99	https://www.avenuedelabrique.com/objets-divers-lego/5010809-decoration-souvenir-la-fille-en-pain-d-epices/p13503	2026-11-27	LEGO	21.94
 5010810-1	15.99		https://www.avenuedelabrique.com/objets-divers-lego/5010810-decoration-souvenir-yeti/p13585	2026-11-27		
 5010828-1				2026-11-27		
-5010873-1				2026-11-20		
+5010873-1				2026-11-28		
 5010876-1				2026-11-23		
 5010878-1				2026-11-27		
 5010880-1				2026-11-21		
@@ -1066,7 +1066,7 @@ code	prix	meilleur	url	date	marchand	total
 5010903-1				2026-11-27		
 5010905-1				2026-11-27		
 5010907-1				2026-11-25		
-5010908-1				2026-11-20		
+5010908-1				2026-11-28		
 5010912-1				2026-11-23		
 5010913-1				2026-11-25		
 5010914-1				2026-11-25		
@@ -1082,8 +1082,8 @@ code	prix	meilleur	url	date	marchand	total
 5011029-1				2026-11-27		
 5011043-1				2026-11-21		
 5011065-1				2026-11-27		
-5011070-1				2026-11-20		
-5011071-1				2026-11-20		
+5011070-1				2026-11-28		
+5011071-1				2026-11-28		
 5011072-1			https://www.avenuedelabrique.com/objets-divers-lego/5011072-la-cabine-telephonique-du-ministere-de-la-magie/p12538	2026-11-27		
 5011093-1				2026-10-26		
 5011099-1				2026-11-25		
@@ -1094,9 +1094,13 @@ code	prix	meilleur	url	date	marchand	total
 5011147-1				2026-11-27		
 5011148-1				2026-11-27		
 5011149-1				2026-11-27		
+5011150-1				2026-11-28		
+5011151-1				2026-11-28		
+5011152-1				2026-11-28		
+5011153-1				2026-11-28		
 5011164-1				2026-11-27		
 5011169-1				2026-11-27		
-5011174-1				2026-11-20		
+5011174-1				2026-11-28		
 5011178-1				2026-11-23		
 5011181-1				2026-11-27		
 5011185-1	104.99	104.99	https://www.avenuedelabrique.com/vetements-et-accessoires-lego/5011185-herschel-heritage-tote-bag-monogramme-noir/p13504	2026-11-27	LEGO	104.99
@@ -1233,7 +1237,7 @@ code	prix	meilleur	url	date	marchand	total
 60506-1	69.99	48.99	https://www.avenuedelabrique.com/lego-city/60506-le-tramway-de-bord-de-mer/p11717	2026-11-21	Amazon	48.99
 60508-1	199.99	128.00	https://www.avenuedelabrique.com/lego-city/60508-le-braquage-du-train-de-police/p11265	2026-11-21	Amazon	128.00
 60509-1	99.99	98.99	https://www.avenuedelabrique.com/lego-city/60509-le-train-de-marchandises-du-port-avec-grue-et-camion/p11818	2026-11-21	KidInn	101.98
-60510-1	26.99	20.99	https://www.avenuedelabrique.com/lego-city/60510-calendrier-de-l-avent-lego-city-2026/p11800	2026-11-12	Cdiscount	23.98
+60510-1	26.99	29.69	https://www.avenuedelabrique.com/lego-city/60510-calendrier-de-l-avent-lego-city-2026/p11800	2026-11-28	Carrefour [Marketplace]	37.68
 60511-1	89.99	62.99	https://www.avenuedelabrique.com/lego-city/60511-le-train-a-vapeur-retro/p11718	2026-11-21	Amazon	62.99
 60512-1	19.99	19.99	https://www.avenuedelabrique.com/lego-city/60512-le-camping-car-d-aventures-et-ses-vtt/p11817	2026-11-21	LEGO	25.94
 6476261-1				2026-11-21		
@@ -1313,7 +1317,7 @@ code	prix	meilleur	url	date	marchand	total
 6626047-1				2026-11-22		
 6626049-1				2026-11-22		
 6626053-1				2026-11-27		
-6626055-1				2026-11-20		
+6626055-1				2026-11-28		
 6626057-1				2026-11-27		
 6626060-1				2026-11-27		
 6626065-1				2026-11-27		
@@ -1329,19 +1333,19 @@ code	prix	meilleur	url	date	marchand	total
 6644864-1				2026-11-27		
 6644865-1				2026-11-27		
 6644870-1				2026-11-27		
-6644876-1				2026-11-12		
+6644876-1				2026-11-28		
 6644878-1				2026-11-27		
 6644880-1				2026-11-27		
 6644882-1				2026-11-27		
 6644886-1				2026-11-27		
-6644889-1				2026-11-20		
-6644890-1				2026-11-20		
-6644894-1				2026-11-20		
-6644896-1				2026-11-20		
+6644889-1				2026-11-28		
+6644890-1				2026-11-28		
+6644894-1				2026-11-28		
+6644896-1				2026-11-28		
 6646739-1				2026-11-22		
 6646740-1				2026-11-22		
 6646741-1				2026-11-22		
-6647174-1				2026-11-20		
+6647174-1				2026-11-28		
 6649951-1				2026-11-27		
 6649952-1				2026-11-27		
 6649953-1				2026-11-27		
@@ -1352,17 +1356,21 @@ code	prix	meilleur	url	date	marchand	total
 6649958-1				2026-11-27		
 6649999-1				2026-11-27		
 6650266-1				2026-11-22		
-6652991-1				2026-11-20		
+6652991-1				2026-11-28		
 6657699-1				2026-11-22		
-6659451-1				2026-11-20		
+6659451-1				2026-11-28		
 6663053-1				2026-11-22		
-6667469-1				2026-11-20		
+6667469-1				2026-11-28		
 6668941-1				2026-11-22		
 6670939-1				2026-11-16		
 6671142-1				2026-11-17		
 6671145-1				2026-11-20		
-6674871-1				2026-11-20		
-6675226-1				2026-11-20		
+6674871-1				2026-11-28		
+6675226-1				2026-11-28		
+6677056-1				2026-11-28		
+6677056-2				2026-11-28		
+6677056-3				2026-11-28		
+6677056-4				2026-11-28		
 6680480-1				2026-11-22		
 6680481-1				2026-11-22		
 66815-1				2026-10-26		
@@ -1372,7 +1380,7 @@ code	prix	meilleur	url	date	marchand	total
 66832-1				2026-11-27		
 66833-1				2026-10-26		
 66834-1				2026-11-27		
-6695501-1				2026-11-20		
+6695501-1				2026-11-28		
 67005-1	99.99	76.80	https://www.avenuedelabrique.com/lego-marvel-super-heroes/67005-le-saint-des-saints-de-marvel-what-if-docteur-strange-supreme/p13517	2026-11-22	Brickmo	86.75
 67006-1	99.99	78.95	https://www.avenuedelabrique.com/lego-marvel-super-heroes/67006-panorama-de-marvel/p13484	2026-11-27	Brickmo	88.90
 67008-1	59.99	46.05	https://www.avenuedelabrique.com/lego-dc-comics-super-heroes/67008-la-batmobile-et-le-canard-de-batman-le-defi/p13382	2026-11-27	Brickmo	56.00
@@ -1644,7 +1652,7 @@ code	prix	meilleur	url	date	marchand	total
 75453-1	199.99	139.99	https://www.avenuedelabrique.com/lego-star-wars/75453-le-sandcrawler-d-offworld-et-le-mudhorn/p11857	2026-11-23	Amazon	139.99
 75454-1	159.99	123.90	https://www.avenuedelabrique.com/lego-star-wars/75454-at-at-des-vestiges-de-l-empire-avec-int-4/p11856	2026-11-23	Alternate.fr	133.80
 75455-1	169.99	118.89	https://www.avenuedelabrique.com/lego-star-wars/75455-boba-fett/p12207	2026-11-23	Joybuy	118.89
-75456-1	34.99	23.90	https://www.avenuedelabrique.com/lego-star-wars/75456-calendrier-de-l-avent-lego-star-wars-2026/p11798	2026-11-12	Amazon	27.89
+75456-1	34.99	29.99	https://www.avenuedelabrique.com/lego-star-wars/75456-calendrier-de-l-avent-lego-star-wars-2026/p11798	2026-11-28	LToys	38.98
 75457-1	749.99	745.99	https://www.avenuedelabrique.com/lego-star-wars/75457-le-super-destroyer-stellaire-de-classe-executor-ucs/p12717	2026-11-27	Disney Store	745.99
 75458-1	69.99	54.99	https://www.avenuedelabrique.com/lego-star-wars/75458-le-casque-de-pilote-d-at-rt-des-vestiges-de-l-empire/p11836	2026-11-23	Cdiscount	54.99
 75459-1	149.99	148.31	https://www.avenuedelabrique.com/lego-star-wars/75459-navette-imperiale-de-classe-lambda/p11837	2026-11-23	Amazon	148.31
@@ -1749,12 +1757,12 @@ code	prix	meilleur	url	date	marchand	total
 76337-1	14.99	9.90	https://www.avenuedelabrique.com/lego-marvel-super-heroes/76337-le-robot-de-miles-morales-contre-spider-man-2099/p11277	2026-11-24	Amazon	13.89
 76338-1	29.99	20.99	https://www.avenuedelabrique.com/lego-marvel-super-heroes/76338-le-combat-des-robots-spider-man-contre-docteur-octopus/p11278	2026-11-24	Amazon	24.98
 76339-1	69.99	39.99	https://www.avenuedelabrique.com/lego-marvel-super-heroes/76339-les-quatre-fantastiques-h-e-r-b-i-e/p11792	2026-11-24	Amazon	39.99
-76340-1	34.99	30.29	https://www.avenuedelabrique.com/lego-marvel-super-heroes/76340-calendrier-de-l-avent-lego-marvel-2026/p11799	2026-11-12	Alternate.fr	40.19
+76340-1	34.99	44.62	https://www.avenuedelabrique.com/lego-marvel-super-heroes/76340-calendrier-de-l-avent-lego-marvel-2026/p11799	2026-11-28	Amazon	44.62
 76341-1	59.99	44.19	https://www.avenuedelabrique.com/lego-marvel-super-heroes/76341-groot-en-tenue-de-ravageur/p11276	2026-11-24	Alternate.fr	54.09
 76342-1	109.99	80.50	https://www.avenuedelabrique.com/lego-marvel-super-heroes/76342-spider-man-contre-mysterio-le-daily-bugle/p11216	2026-11-24	Amazon	80.50
 76343-1	49.99	39.99	https://www.avenuedelabrique.com/lego-marvel-super-heroes/76343-le-combat-legendaire-entre-hulkbuster-et-hulk/p11218	2026-11-24	Amazon	39.99
 76344-1	129.99	104.99	https://www.avenuedelabrique.com/lego-marvel-super-heroes/76344-iron-man-mark-3-edition-collector/p11217	2026-11-24	Cultura	104.99
-76345-1	49.99	34.99	https://www.avenuedelabrique.com/lego-marvel-super-heroes/76345-buste-du-docteur-doom/p12402	2026-11-12	Fnac	34.99
+76345-1	49.99	34.99	https://www.avenuedelabrique.com/lego-marvel-super-heroes/76345-buste-du-docteur-doom/p12402	2026-11-28	Amazon	38.98
 76346-1	99.99	68.99	https://www.avenuedelabrique.com/lego-marvel-super-heroes/76346-spider-man-la-figurine-de-heros/p11704	2026-11-24	Auchan	68.99
 76347-1	59.99	44.19	https://www.avenuedelabrique.com/lego-marvel-super-heroes/76347-avengers-doomsday-le-quinjet/p12403	2026-11-27	Alternate.fr	54.09
 76348-1	99.99	73.90	https://www.avenuedelabrique.com/lego-marvel-super-heroes/76348-le-combat-legendaire-avengers-doomsday/p12404	2026-11-27	Alternate.fr	83.80
@@ -1762,7 +1770,7 @@ code	prix	meilleur	url	date	marchand	total
 76350-1	89.99	64.79	https://www.avenuedelabrique.com/lego-marvel-super-heroes/76350-l-affrontement-legendaire-entre-spider-man-et-hulk/p11702	2026-11-24	Amazon	64.79
 76352-1	109.99	99.95	https://www.avenuedelabrique.com/lego-marvel-super-heroes/76352-avengers-doomsday-la-nouvelle-tour-des-avengers/p12405	2026-11-27	Brickmo	109.90
 76354-1	369.99	251.57	https://www.avenuedelabrique.com/lego-marvel-super-heroes/76354-l-heliporteur-du-shield/p11647	2026-11-24	Cdiscount	251.57
-76355-1	209.99	209.99	https://www.avenuedelabrique.com/lego-dc-comics-super-heroes/76355-la-batmobile-de-batman-le-defi/p12622	2026-11-12	LEGO	209.99
+76355-1	209.99	209.99	https://www.avenuedelabrique.com/lego-dc-comics-super-heroes/76355-la-batmobile-de-batman-le-defi/p12622	2026-11-28	LEGO	209.99
 76356-1	49.99	49.99	https://www.avenuedelabrique.com/lego-marvel-super-heroes/76356-buste-de-venom/p11859	2026-11-24	LEGO	55.94
 76424-1	14.99	10.69	https://www.avenuedelabrique.com/lego-harry-potter/76424-la-ford-anglia-volante/p9541	2026-11-24	Alternate.fr	20.59
 76425-1	19.99	19.89	https://www.avenuedelabrique.com/lego-harry-potter/76425-hedwige-au-4-privet-drive/p9540	2026-11-24	Golden Brick	24.88
@@ -1811,7 +1819,7 @@ code	prix	meilleur	url	date	marchand	total
 76473-1	249.99	189.99	https://www.avenuedelabrique.com/lego-harry-potter/76473-le-chateau-de-poudlard-l-aile-est/p11807	2026-11-24	Cdiscount	189.99
 76474-1	99.99	64.09	https://www.avenuedelabrique.com/lego-harry-potter/76474-les-plantes-du-cours-de-botanique-de-poudlard/p11808	2026-11-24	Amazon	64.09
 76475-1	29.99	20.99	https://www.avenuedelabrique.com/lego-harry-potter/76475-la-foret-interdite-expecto-patronum/p11726	2026-11-24	Alternate.fr	30.89
-76476-1	429.99	429.99	https://www.avenuedelabrique.com/lego-harry-potter/76476-le-ministere-de-la-magie-edition-collector/p12491	2026-11-12	LEGO	429.99
+76476-1	429.99	429.99	https://www.avenuedelabrique.com/lego-harry-potter/76476-le-ministere-de-la-magie-edition-collector/p12491	2026-11-28	LEGO	429.99
 76477-1	49.99	49.99	https://www.avenuedelabrique.com/lego-harry-potter/76477-norbert-le-bebe-dragon-de-hagrid/p11809	2026-11-24	LEGO	55.94
 76478-1	119.99	119.99	https://www.avenuedelabrique.com/lego-harry-potter/76478-book-nook-le-bureau-de-dumbledore/p11810	2026-11-24	LEGO	119.99
 76481-1	59.99	50.00	https://www.avenuedelabrique.com/lego-harry-potter/76481-privet-drive/p13787	2026-11-25	LToys	58.99
@@ -1884,11 +1892,11 @@ code	prix	meilleur	url	date	marchand	total
 77080-1	39.99	26.99	https://www.avenuedelabrique.com/lego-fortnite/77080-ravitaillement/p11721	2026-11-24	Auchan	26.99
 77081-1	99.99	69.99	https://www.avenuedelabrique.com/lego-fortnite/77081-kit/p11722	2026-11-24	Amazon	69.99
 77082-1	199.99	122.49	https://www.avenuedelabrique.com/lego-fortnite/77082-la-bamboche/p11811	2026-11-24	Carrefour	122.49
-77084-1	89.99	75.00	https://www.avenuedelabrique.com/lego-fortnite/77084-p-1000/p13653	2026-11-20	LToys	83.99
-77088-1	19.99	16.99	https://www.avenuedelabrique.com/lego-fortnite/77088-guaco-s-tacos/p13654	2026-11-20	LToys	25.98
+77084-1	89.99	75.00	https://www.avenuedelabrique.com/lego-fortnite/77084-p-1000/p13653	2026-11-28	LToys	83.99
+77088-1	19.99	16.99	https://www.avenuedelabrique.com/lego-fortnite/77088-guaco-s-tacos/p13654	2026-11-28	LToys	25.98
 77092-1	299.99	429.99	https://www.avenuedelabrique.com/lego-zelda/77092-venerable-arbre-mojo-2-en-1/p10173	2026-11-24	Brickeez	429.99
 77093-1	119.99	119.99	https://www.avenuedelabrique.com/lego-zelda/77093-ocarina-of-time-le-combat-final/p11484	2026-11-24	LEGO	119.99
-77094-1			https://www.avenuedelabrique.com/lego-zelda/77094-link-and-epona/p12849	2026-11-20		
+77094-1			https://www.avenuedelabrique.com/lego-zelda/77094-link-and-epona/p12849	2026-11-28		
 77117-1	9.99	8.25	https://www.avenuedelabrique.com/lego-sonic-the-hedgehog/77117-sonic-le-bolide-ultra-rapide/p11358	2026-11-24	Brickmo	18.20
 77118-1	39.99	29.49	https://www.avenuedelabrique.com/lego-sonic-the-hedgehog/77118-la-voiture-de-silver-contre-le-monster-truck-de-knuckles/p11357	2026-11-24	Alternate.fr	39.39
 77119-1	29.99	20.99	https://www.avenuedelabrique.com/lego-sonic-the-hedgehog/77119-le-tornado-1-de-tails/p11802	2026-11-21	Amazon	24.98
@@ -1953,8 +1961,8 @@ code	prix	meilleur	url	date	marchand	total
 80113-1	99.99	196.78	https://www.avenuedelabrique.com/lego-saisonnier/80113-la-fete-de-famille/p9504	2026-11-25	Carrefour [Marketplace]	196.78
 80116-1	99.99	99.00	https://www.avenuedelabrique.com/lego-saisonnier/80116-la-lanterne-qui-trotte/p10411	2026-11-25	Brickmo	108.95
 80117-1	79.99	124.99	https://www.avenuedelabrique.com/lego-saisonnier/80117-la-bonne-fortune/p10410	2026-11-25	Carrefour [Marketplace]	124.99
-80118-1	79.99	78.19	https://www.avenuedelabrique.com/lego-saisonnier/80118-le-feu-d-artifice-porte-bonheur/p11236	2026-11-20	Auchan	78.19
-80119-1	99.99	97.74	https://www.avenuedelabrique.com/lego-saisonnier/80119-tableau-vivant-le-galop-des-chevaux/p11237	2026-11-20	Auchan	97.74
+80118-1	47.99	47.99	https://www.avenuedelabrique.com/lego-saisonnier/80118-le-feu-d-artifice-porte-bonheur/p11236	2026-11-28	LEGO	53.94
+80119-1	99.99	97.74	https://www.avenuedelabrique.com/lego-saisonnier/80119-tableau-vivant-le-galop-des-chevaux/p11237	2026-11-28	Auchan	97.74
 80120-1	49.99	49.99	https://www.avenuedelabrique.com/lego-saisonnier/80120-saut-de-la-carpe-symbole-de-prosperite/p11793	2026-11-25	LEGO	55.94
 80121-1	109.99	109.99	https://www.avenuedelabrique.com/lego-saisonnier/80121-l-auberge-traditionnelle-du-clair-de-lune/p11794	2026-11-25	LEGO	109.99
 80122-1	69.99	59.49	https://www.avenuedelabrique.com/lego-chinese-festivals/80122-pixiu-de-bon-augure-sous-l-arbre-du-bonheur/p13651	2026-11-22	LToys	68.48

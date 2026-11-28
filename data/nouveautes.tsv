@@ -1,4 +1,4 @@
-#date 2026-11-27
+#date 2026-11-28
 type	code	bricklink	ressemblance	nom	theme	annee	image	vu_le	sets
 figurine	fig-018302		0.68	Woman, Bright Light Blue Suit, Dark Brown Hair	Other	2026	https://cdn.rebrickable.com/media/sets/fig-018302.jpg	2026-11-23	40914-1
 figurine	fig-018301	min204	0.83	Parrot Handler, Helmet	Minecraft	2026	https://cdn.rebrickable.com/media/sets/fig-018301.jpg	2026-11-18	L0002253-1
@@ -927,7 +927,7 @@ figurine	fig-017218	cty1940	0.84	Construction Worker, Orange Safety Jacket, Dark
 figurine	fig-017217		0.54	Fries Vendor	City / Traffic	2026	https://cdn.rebrickable.com/media/sets/fig-017217.jpg		60488-1 6614210-1
 figurine	fig-017216		0.51	Kabuki Harumi	Ninjago	2026	https://cdn.rebrickable.com/media/sets/fig-017216.jpg		71861-1
 figurine	fig-017215	njo1006	0.85	Libber, Master of Lightning	Ninjago	2026	https://cdn.rebrickable.com/media/sets/fig-017215.jpg		71866-1
-figurine	fig-017214	njo1029	0.93	Lloyd	Ninjago	2026	https://cdn.rebrickable.com/media/sets/fig-017214.jpg		71860-1 71861-1 71866-1
+figurine	fig-017214	njo1029	0.93	Lloyd	Ninjago	2026	https://cdn.rebrickable.com/media/sets/fig-017214.jpg		71860-1 71861-1 71866-1 L0002217-1
 figurine	fig-017212	njo1002	0.79	Nya / Samurai X	Ninjago	2026	https://cdn.rebrickable.com/media/sets/fig-017212.jpg		71866-1 L0002215-1
 figurine	fig-017210	njo1047	0.93	Jay	Ninjago	2026	https://cdn.rebrickable.com/media/sets/fig-017210.jpg		71866-1 L0002214-1
 figurine	fig-017208	njo1048	0.93	Kai	Ninjago	2026	https://cdn.rebrickable.com/media/sets/fig-017208.jpg		71866-1 9781837251995-1 L0002213-1
@@ -949,7 +949,7 @@ figurine	fig-017184		0.68	Mailman	Ninjago	2026	https://cdn.rebrickable.com/media
 figurine	fig-017183	njo0292	0.75	Acronix	Ninjago	2026	https://cdn.rebrickable.com/media/sets/fig-017183.jpg		71861-1
 figurine	fig-017182	njo1047	0.93	Jay	Ninjago	2026	https://cdn.rebrickable.com/media/sets/fig-017182.jpg		71861-1
 figurine	fig-017180	njo1043	0.93	Nya	Ninjago	2026	https://cdn.rebrickable.com/media/sets/fig-017180.jpg		71858-1 71861-1
-figurine	fig-017178		0.65	Garmadon	Ninjago	2026	https://cdn.rebrickable.com/media/sets/fig-017178.jpg		71861-1 9781837251995-1
+figurine	fig-017178		0.65	Garmadon	Ninjago	2026	https://cdn.rebrickable.com/media/sets/fig-017178.jpg		71861-1 9781837251995-1 L0002217-1
 figurine	fig-017177	njo1048	0.93	Kai	Ninjago	2026	https://cdn.rebrickable.com/media/sets/fig-017177.jpg		71861-1
 figurine	fig-017175	njo1014	1.0	Chuck the Carpenter	Ninjago	2026	https://cdn.rebrickable.com/media/sets/fig-017175.jpg		71861-1
 figurine	fig-017174	njo1000	0.7	Statue, First Spinjitzu Master	Ninjago	2026	https://cdn.rebrickable.com/media/sets/fig-017174.jpg		71861-1
@@ -1765,6 +1765,9 @@ objet	10018250-1	10018250		Red Tile 1x1 Jibbitz	Gear	2026	https://cdn.rebrickabl
 objet	10018249-1	10018249		Spaceship Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10018249-1.jpg		
 objet	10018248-1	10018248		Red Tile 2x2 Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10018248-1.jpg		
 objet	10018247-1	10018247		Castle Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10018247-1.jpg		
+set	L0002287-1	L0002287-1		Miles Morales and Spider-Woman	Super Heroes Marvel / Spider-Man	2026	https://cdn.rebrickable.com/media/sets/l0002287-1.jpg	2026-11-28	
+set	L0002217-1	L0002217-1		Lloyd and Garmadon	Ninjago	2026	https://cdn.rebrickable.com/media/sets/l0002217-1.jpg	2026-11-28	
+set	40903-1	40903-1		Mini Poinsettias	Other	2026	https://cdn.rebrickable.com/media/sets/40903-1.jpg	2026-11-28	
 set	77088-1	77088-1		Guaco's Tacos	Fortnite	2027	https://cdn.rebrickable.com/media/sets/77088-1.jpg	2026-11-27	
 set	77084-1	77084-1		P-1000	Fortnite	2027	https://cdn.rebrickable.com/media/sets/77084-1.jpg	2026-11-27	
 set	76487-1	76487-1		Hogwarts Express & Platform 9¾	Harry Potter	2027	https://cdn.rebrickable.com/media/sets/76487-1.jpg	2026-11-27	

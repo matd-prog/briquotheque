@@ -1,4 +1,4 @@
-#date 2026-11-27
+#date 2026-11-28
 set	figurine	quantite	nom	bricklink	ressemblance
 0003977811-1	fig-001926	1	Kai (Legacy)	njo0492	0.85
 0011-2	fig-000225	1	Policeman, Black Suit with Pocket and Badge, White Hat (3626a Head)	cop001	0.48
@@ -23343,6 +23343,8 @@ L0002215-1	fig-017212	1	Nya / Samurai X	njo1002	0.79
 L0002215-1	fig-017473	1	Grimfax	njo1051	1.0
 L0002216-1	fig-017133	1	Loyalist Leader	njo1024	0.97
 L0002216-1	fig-017190	1	Zane	njo1039	0.93
+L0002217-1	fig-017178	1	Garmadon	njo1001	0.65
+L0002217-1	fig-017214	1	Lloyd	njo1029	0.93
 L0002220-1	fig-017397	1	Police Officer, Vibrant Yellow Police Vest, White Helmet with Visor	cty2048	0.55
 L0002221-1	fig-017281	1	Construction Worker, Reddish Orange Safety Jacket, Dark Blue Grey Legs, Red Hard Hat	cty2047	0.75
 L0002222-1	fig-017572	1	Eddie Extreme, Bike Rider, Dark Turquoise Torso, Dark Tan Legs, Black Helmet	cty2003	0.42
@@ -23401,6 +23403,8 @@ L0002284-1	fig-017886	1	Anti-Venom, Neck Bracket	sh1116	0.68
 L0002285-1	fig-015929	1	Spider-Man, Suit with Detailed Black Trim, Plain Legs	sh1110	0.64
 L0002285-2	fig-015929	1	Spider-Man, Suit with Detailed Black Trim, Plain Legs	sh1110	0.64
 L0002286-1	fig-016645	1	Hobgoblin, Rubber Cape	sh1061	0.87
+L0002287-1	fig-014588	1	Spider-Man (Miles Morales), Dark Red Hoodie	sh1110	0.74
+L0002287-1	fig-016613	1	Spider-Woman	sh1064	0.75
 L0002288-1	fig-017524	1	Mateo, Dark Azure Torso, Red Mask	drm098	0.86
 L0002325-1	fig-018182	1	Batman Suit, Neckbracket	sh1124	0.45
 LASVEGAS-1	fig-011291	1	Medium Blue Torso, Dark Bluish Gray Legs, Dark Orange Hair - Las Vegas	gen062	0.48
