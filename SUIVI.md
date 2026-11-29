@@ -125,6 +125,12 @@ Tout le code et les données sont dans ce dépôt ; ce fichier sert à reprendre
     « Figothèque » toujours acceptées. INPI vérifié par Mathias (02/10) : une seule marque
     « BRIQUOTHEQUE » (n° 1695257, Wienerberger, 1991, classe 19 matériaux de construction), EXPIRÉE le 25/09/2021 ->
     nom libre en France. EUIPO « Briquothèque » et « Briquotheque » : 0 marque -> nom libre en France et dans l'UE ; dépôt éventuel classes 9 et 42 avant une diffusion commerciale.
+  · v214 (30/11) : VERSO REPRIS POUR UN 2E EXEMPLAIRE (Mathias : « le verso ne change jamais, il n'y a que le recto qui
+    change avec le numéro »). Base._reprendreVerso (appelé par _deja) : figurine déjà dans la base avec un verso -> ce
+    verso (et son texte) est repris, étape verso masquée, message « 📜 Verso repris… » ; autre nom choisi ensuite -> le
+    verso repris est retiré. « Autre exemplaire : photographier » garde le verso du premier. « Refaire la photo du
+    verso » reste possible. exemplaireDe garde aussi le cadrage (entiere / versoEntier) du premier. Vaut aussi pour
+    contribuer.html (même base.js).
   · v213 (30/11) : CLAVIER EN MAJUSCULES DANS TOUTES LES RECHERCHES (Mathias : « quand on fait une recherche, partout en
     majuscule par défaut »). autocapitalize="characters" sur tous les champs de recherche (index.html, contribuer.html,
     et ceux ajoutés plus tard, js/clavier.js) et sur les champs de nom qui cherchent (objet dérivé, objet JB, custom, set

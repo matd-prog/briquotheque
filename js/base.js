@@ -46,7 +46,7 @@ const Base = {
   },
 
   _nouvelle() {
-    this.photo = null; this.verso = null; this.versoPasse = false; this.versoTexte = ""; this._versoApplique = false; this.choixNet = false; this.candidatsRecto = []; this.signaux = null; this.confiance = null; this.codeAuto = "";
+    this.photo = null; this.verso = null; this._versoRepris = false; this.versoPasse = false; this.versoTexte = ""; this._versoApplique = false; this.choixNet = false; this.candidatsRecto = []; this.signaux = null; this.confiance = null; this.codeAuto = "";
     if ($("base-verso-info")) { $("base-verso-info").hidden = true; $("base-verso-info").innerHTML = ""; }
     this.source = this.sourceVerso = this.cadre = this.cadreVerso = this.photoReco = null; this.photosExemplaires = [];
     if ($("base-recadrage")) { $("base-recadrage").hidden = true; $("base-recadrage").classList.remove("plein-ecran"); }
@@ -794,7 +794,7 @@ const Base = {
   },
 
   async prendreVerso(fichier) {
-    this.sourceVerso = { fichier, sens: 0 };
+    this.sourceVerso = { fichier, sens: 0 }; this._versoRepris = false;
     ({ blob: this.verso, cadre: this.cadreVerso } = await this._preparer(fichier, 0, "verso"));
     this._boutonsRecadrer();
     $("base-verso").src = URL.createObjectURL(this.verso);
@@ -833,7 +833,7 @@ const Base = {
   // Nom pas encore trouvé et une seule figurine : elle est choisie.
   _afficherVerso() {
     const info = $("base-verso-info");
-    if (!info) return;
+    if (!info || this._versoRepris) return; // verso repris d'un exemplaire déjà enregistré : rien à confirmer
     const { fiches } = CatalogueJB.rapprocherVerso(this.versoTexte);
     info.hidden = !fiches.length;
     if (!fiches.length) { info.innerHTML = ""; return; }
@@ -1131,7 +1131,27 @@ const Base = {
       }));
     }
     if ($("base-deja")) $("base-deja").textContent = "";
+    this._reprendreVerso(memes);
     this._etatNumeros();
+  },
+
+  // Le verso est le même pour tous les exemplaires d'une figurine (seul le n° du recto change) : figurine déjà dans la
+  // base avec un verso -> ce verso est repris, sans le redemander. Autre nom choisi ensuite : le verso repris est retiré.
+  _reprendreVerso(memes) {
+    const info = $("base-verso-info");
+    if (this.verso && this._versoRepris && !memes.some(e => e.verso === this.verso)) {
+      Object.assign(this, { verso: null, versoTexte: "", cadreVerso: null, sourceVerso: null, _versoRepris: false });
+      if ($("base-verso")) { $("base-verso").removeAttribute("src"); $("base-verso").hidden = true; }
+      if (info) { info.hidden = true; info.innerHTML = ""; }
+    }
+    const bon = !this.verso && (memes.find(e => e.verso && !(e.forme && e.forme.suspecteVerso)) || memes.find(e => e.verso));
+    if (bon) {
+      Object.assign(this, { verso: bon.verso, versoTexte: bon.versoTexte || "", cadreVerso: bon.versoEntier ? null : {}, sourceVerso: null, _versoRepris: true });
+      if ($("base-verso")) { $("base-verso").src = URL.createObjectURL(bon.verso); $("base-verso").hidden = false; }
+      if (info) { info.hidden = false; info.textContent = "📜 Verso repris de votre exemplaire déjà enregistré : il est le même pour tous les exemplaires (seul le numéro du recto change)."; }
+    }
+    this._demanderVerso();
+    this._boutonsRecadrer();
   },
 
   // chaque n° tapé : déjà recensé pour cette figurine, ou nouveau
@@ -1254,7 +1274,7 @@ const Base = {
     this._precedent = { photo: e.photo, verso: e.verso, versoTexte: e.versoTexte || "", nom: e.nom, precision: e.precision || "", code: e.code || "",
                         nomLu: e.nom, codeLu: e.code || "", serie: e.serie || "", remarque: e.remarque || "", nonNumerote: e.numerote === false,
                         prixPaye: e.prixPaye || 0, dateAchat: e.dateAchat || "",
-                        source: null, sourceVerso: null, cadre: null, cadreVerso: null };
+                        source: null, sourceVerso: null, cadre: e.entiere ? null : {}, cadreVerso: e.versoEntier ? null : {} };
     this.autreExemplaire();
     $("base-etat").textContent = "Exemplaire de plus, mêmes photos : tapez seulement son numéro, puis « Ajouter ». Pour prendre des photos de cet exemplaire, touchez « Autre exemplaire … : photographier ».";
     if ($("base-autre")) { $("base-autre").hidden = false; $("btn-base-autre").textContent = `Autre exemplaire de « ${nomComplet(e)} » : photographier`; }
@@ -1271,7 +1291,9 @@ const Base = {
     if (fichier) {
       $("base-photo").src = URL.createObjectURL(fichier);
       const { blob, cadre, reco } = await this._preparer(fichier, 0);
-      Object.assign(this, { photo: blob, cadre, photoReco: reco, source: { fichier, sens: 0 }, nomLu: p.nomLu, codeLu: p.codeLu });
+      // le verso ne change pas d'un exemplaire à l'autre : celui du premier est gardé
+      Object.assign(this, { photo: blob, cadre, photoReco: reco, source: { fichier, sens: 0 }, nomLu: p.nomLu, codeLu: p.codeLu,
+                            verso: p.verso, versoTexte: p.versoTexte || "", versoPasse: !p.verso, sourceVerso: p.sourceVerso, cadreVerso: p.cadreVerso });
       this._demanderVerso();
     } else Object.assign(this, { photo: p.photo, verso: p.verso, versoTexte: p.versoTexte || "", versoPasse: !p.verso, nomLu: p.nomLu, codeLu: p.codeLu,
                                  source: p.source, sourceVerso: p.sourceVerso, cadre: p.cadre, cadreVerso: p.cadreVerso });
@@ -1284,7 +1306,8 @@ const Base = {
     if ($("base-date-achat")) $("base-date-achat").value = dateChamp(p.dateAchat) || aujourdhuiChamp();
     if ($("base-non-numerote")) { $("base-non-numerote").checked = p.nonNumerote; this._numerote(); }
     $("base-fiche").hidden = false;
-    $("base-etat").textContent = fichier ? "Même figurine : photographiez le verso, puis tapez le numéro de cet exemplaire."
+    $("base-etat").textContent = fichier ? (this.verso ? "Même figurine, même verso que le premier : tapez seulement le numéro de cet exemplaire."
+        : "Même figurine : photographiez le verso, puis tapez le numéro de cet exemplaire.")
       : "Même figurine, même photo : tapez seulement le numéro de cet exemplaire.";
     this.semblables = fichier ? await this._semblablesCollection().catch(() => []) : [];
     this._deja();
