@@ -125,6 +125,10 @@ Tout le code et les données sont dans ce dépôt ; ce fichier sert à reprendre
     « Figothèque » toujours acceptées. INPI vérifié par Mathias (02/10) : une seule marque
     « BRIQUOTHEQUE » (n° 1695257, Wienerberger, 1991, classe 19 matériaux de construction), EXPIRÉE le 25/09/2021 ->
     nom libre en France. EUIPO « Briquothèque » et « Briquotheque » : 0 marque -> nom libre en France et dans l'UE ; dépôt éventuel classes 9 et 42 avant une diffusion commerciale.
+  · v212 (29/11) : « CHOISIR UNE PHOTO DÉJÀ PRISE » OUVRE LA GALERIE (Mathias : depuis la base de blisters, il arrive « je ne
+    sais où » et doit tout parcourir, alors que depuis l'accueil il arrive dans ses photos). Cause : accept="image/*,
+    application/pdf" (Android ouvre alors le gestionnaire de fichiers) ; maintenant image/* comme l'accueil, aussi dans la
+    mini-appli contribuer.html. Les PDF scannés restent possibles par « 🗂️ Importer une série de scans ».
   · v211 (18/11) : LISTE DES ARTICLES LEGO SANS PRIX (Mathias : « j'ai 87 objets non valorisés, c'est quoi ? »). Seuls les
     customs et autres marques sans prix étaient listés ; carte « ❔ Articles LEGO sans prix » par sorte (figurines, sets,
     objets dérivés, objets JB), lien BrickLink. Sauvegarde du 14/11 : 83 figurines (Star Wars 43, Super-héros 37) absentes
