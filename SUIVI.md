@@ -125,6 +125,10 @@ Tout le code et les données sont dans ce dépôt ; ce fichier sert à reprendre
     « Figothèque » toujours acceptées. INPI vérifié par Mathias (02/10) : une seule marque
     « BRIQUOTHEQUE » (n° 1695257, Wienerberger, 1991, classe 19 matériaux de construction), EXPIRÉE le 25/09/2021 ->
     nom libre en France. EUIPO « Briquothèque » et « Briquotheque » : 0 marque -> nom libre en France et dans l'UE ; dépôt éventuel classes 9 et 42 avant une diffusion commerciale.
+  · v213 (30/11) : CLAVIER EN MAJUSCULES DANS TOUTES LES RECHERCHES (Mathias : « quand on fait une recherche, partout en
+    majuscule par défaut »). autocapitalize="characters" sur tous les champs de recherche (index.html, contribuer.html,
+    et ceux ajoutés plus tard, js/clavier.js) et sur les champs de nom qui cherchent (objet dérivé, objet JB, custom, set
+    d'une autre marque). La recherche elle-même ne tient pas compte des majuscules.
   · v212 (29/11) : « CHOISIR UNE PHOTO DÉJÀ PRISE » OUVRE LA GALERIE (Mathias : depuis la base de blisters, il arrive « je ne
     sais où » et doit tout parcourir, alors que depuis l'accueil il arrive dans ses photos). Cause : accept="image/*,
     application/pdf" (Android ouvre alors le gestionnaire de fichiers) ; maintenant image/* comme l'accueil, aussi dans la

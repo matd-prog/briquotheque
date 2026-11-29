@@ -34,10 +34,15 @@
     if (el.dataset.clavier) return;
     el.dataset.clavier = "1";
     if (!el.hasAttribute("enterkeyhint")) el.setAttribute("enterkeyhint", "search");
+    // clavier en majuscules par défaut dans toutes les recherches (Mathias, 30/11/2026)
+    if (!el.hasAttribute("autocapitalize")) el.setAttribute("autocapitalize", "characters");
     el.addEventListener("search", () => retirer(el)); // loupe (Safari, Chrome) ou petite croix d'effacement
     el.addEventListener("change", () => retirer(el)); // valeur validée (Entrée sur Android)
   };
   const tout = () => document.querySelectorAll('input[type="search"]').forEach(preparer);
+  // champs de nom qui servent aussi à chercher (objet dérivé, objet JB, custom) : majuscules aussi
+  const majuscules = () => ["objet-nom", "jb-nom", "custom-nom", "set-m-nom"].forEach(id => { const el = document.getElementById(id); if (el && !el.hasAttribute("autocapitalize")) el.setAttribute("autocapitalize", "characters"); });
+  document.addEventListener("DOMContentLoaded", majuscules); majuscules();
   document.addEventListener("focusin", e => preparer(e.target)); // champ ajouté plus tard
   document.addEventListener("focusout", e => { if (estRecherche(e.target)) setTimeout(() => envelopper(e.target), 0); });
   // Entrée, sous toutes ses formes ; écouté avant les autres (certains l'arrêtent après la recherche)

@@ -210,7 +210,7 @@
         <button class="tuile" data-action="objet-jb"><span class="icone">🟪</span><b>Tile ou objet JB</b><small>Tiles, vignettes, chromés…</small></button>
       </div>
     </details>
-    <input id="collection-recherche" class="champ" type="search" placeholder="🔍 Nom ou code…" autocomplete="off">
+    <input autocapitalize="characters" id="collection-recherche" class="champ" type="search" placeholder="🔍 Nom ou code…" autocomplete="off">
     <div id="collection-onglets" class="puces"></div>
     <div class="bascule" id="collection-bascule">
       <button data-vue="liste" class="choisi">Liste</button>
@@ -226,7 +226,7 @@
     <p class="intro">🎨 Figurine <b>custom</b> (JB Spielwaren ou autre fabricant) : elle sera rangée dans l'onglet « Customs ».</p>
     <img id="custom-photo" class="photo-apercu" alt="Photo du blister">
     <label for="custom-recherche" class="etiquette-champ">Chercher dans le catalogue JB Spielwaren</label>
-    <input id="custom-recherche" class="champ" type="search" autocomplete="off" placeholder="ex. clone, witch, knight…">
+    <input autocapitalize="characters" id="custom-recherche" class="champ" type="search" autocomplete="off" placeholder="ex. clone, witch, knight…">
     <p class="aide" id="custom-recherche-info"></p>
     <div id="custom-indice"></div>
     <div id="custom-resultats" class="grille"></div>
@@ -236,7 +236,7 @@
     <input id="custom-lien" class="champ" type="url" inputmode="url" autocomplete="off" placeholder="https://www.jb-spielwaren.de/…">
     <p class="aide">Sur la page de la figurine : ⋮ → <b>Partager</b> → <b>Copier le lien</b>, puis collez-le ici.<span class="excel-seul"> Le QR code de l'étiquette ouvrira cette page. Sans lien, l'étiquette n'aura pas de QR code.</span></p>
     <label for="custom-nom" class="etiquette-champ">Nom de la figurine</label>
-    <input id="custom-nom" class="champ" autocomplete="off" placeholder="ex. CLONE TROOPER 501st">
+    <input id="custom-nom" autocapitalize="characters" class="champ" autocomplete="off" placeholder="ex. CLONE TROOPER 501st">
     <p class="aide excel-seul" id="custom-code"></p>
     <div class="apercu-etiquette excel-seul" id="custom-apercu"></div>
     <div id="custom-alerte"></div>
@@ -262,7 +262,7 @@
   <section id="ecran-nouveautes" class="ecran" hidden>
     <p class="intro">🆕 <b>Nouveautés LEGO</b> <span class="score" id="nv-maj"></span>
       <button class="petit" id="nv-actualiser">🔄 Actualiser</button></p>
-    <input id="nv-recherche" class="champ" type="search" autocomplete="off" placeholder="🔍 Filtrer (ex. shrek, vador, 75412)">
+    <input autocapitalize="characters" id="nv-recherche" class="champ" type="search" autocomplete="off" placeholder="🔍 Filtrer (ex. shrek, vador, 75412)">
     <div class="bascule" id="nv-onglets">
       <button data-nv="mois" class="choisi">📅 Par mois</button>
       <button data-nv="figurines">🧍 Figurines</button>
@@ -282,7 +282,7 @@
       <input type="file" id="input-objet-photo" accept="image/*" capture="environment" hidden></label>
     <p class="aide">L'appli lit la référence imprimée au-dessus du code-barres (ex. KE48H) et retrouve l'objet. Ou tapez son nom :</p>
     <label for="objet-nom" class="etiquette-champ">Ce que c'est</label>
-    <input id="objet-nom" class="champ" autocomplete="off" placeholder="ex. ghost key light, vader, KE48H">
+    <input id="objet-nom" autocapitalize="characters" class="champ" autocomplete="off" placeholder="ex. ghost key light, vader, KE48H">
     <div id="objet-nouveautes" class="grille"></div>
     <button class="bouton bleu" data-action="objet-chercher">🔎 Trouver son numéro sur BrickLink</button>
     <p class="aide">Sur BrickLink, ouvrez le bon objet : son numéro est écrit sous le nom (« Item No »). Recopiez-le ci-dessous.</p>
@@ -318,7 +318,7 @@
     <label for="jb-type" class="etiquette-champ">Type</label>
     <select id="jb-type" class="champ"></select>
     <label for="jb-nom" class="etiquette-champ">Nom</label>
-    <input id="jb-nom" class="champ" autocomplete="off" placeholder="ex. Tile Darth Donut, ou ce qui est imprimé dessus">
+    <input id="jb-nom" autocapitalize="characters" class="champ" autocomplete="off" placeholder="ex. Tile Darth Donut, ou ce qui est imprimé dessus">
     <label for="jb-quantite" class="etiquette-champ">Quantité</label>
     <input id="jb-quantite" class="champ" type="number" min="1" value="1" inputmode="numeric">
     <label for="jb-prix" class="etiquette-champ">Prix payé par exemplaire (facultatif : vide si offert)</label>
@@ -346,7 +346,7 @@
   <section id="ecran-partage" class="ecran" hidden>
     <p class="intro" id="partage-titre"></p>
     <div id="partage-actions"></div>
-    <input id="partage-recherche" class="champ" type="search" placeholder="🔍 Nom ou code…" autocomplete="off">
+    <input autocapitalize="characters" id="partage-recherche" class="champ" type="search" placeholder="🔍 Nom ou code…" autocomplete="off">
     <div id="partage-liste" class="carte"></div>
     <button class="bouton gris" data-partage-fichier-vu>📄 Fichier de cette liste</button>
     <button class="bouton-lien" data-action="amis">← Mes amis</button>
@@ -453,7 +453,7 @@
   <section id="ecran-consulter" class="ecran" hidden>
     <p class="intro">🗂️ <b>Base des figurines JB</b> : le catalogue JB Spielwaren, les figurines retirées retrouvées ailleurs
       et les blisters photographiés par les collectionneurs.</p>
-    <input id="consulter-recherche" class="champ" type="search" autocomplete="off" placeholder="Chercher un nom (ex. donut, chrome, vader)">
+    <input autocapitalize="characters" id="consulter-recherche" class="champ" type="search" autocomplete="off" placeholder="Chercher un nom (ex. donut, chrome, vader)">
     <select id="consulter-filtre" class="champ">
       <option value="tout">Toute la base</option>
       <option value="jb">En vente chez JB</option>
@@ -474,7 +474,7 @@
     <input id="set-marque-autre" class="champ" autocomplete="off" placeholder="Nom de la marque" hidden>
     <div id="set-bloc-lego">
     <label for="set-numero" class="etiquette-champ">🧱 Numéro ou nom du set LEGO</label>
-    <input id="set-numero" class="champ" type="search" autocomplete="off" placeholder="ex. 75192 ou death star">
+    <input autocapitalize="characters" id="set-numero" class="champ" type="search" autocomplete="off" placeholder="ex. 75192 ou death star">
     <p class="aide" id="set-info"></p>
     <label class="bouton gris">📥 Importer une liste de sets (depuis un fichier Excel)
       <input type="file" id="input-import-sets" accept=".xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" hidden>
@@ -487,7 +487,7 @@
       <label for="set-m-numero" class="etiquette-champ">Numéro (sur la boîte)</label>
       <input id="set-m-numero" class="champ" autocomplete="off" placeholder="ex. 2299">
       <label for="set-m-nom" class="etiquette-champ">Nom</label>
-      <input id="set-m-nom" class="champ" autocomplete="off" placeholder="ex. Titanic">
+      <input id="set-m-nom" autocapitalize="characters" class="champ" autocomplete="off" placeholder="ex. Titanic">
       <div class="deux-champs">
         <div><label for="set-m-pieces" class="etiquette-champ">Pièces</label><input id="set-m-pieces" class="champ" inputmode="numeric"></div>
         <div><label for="set-m-annee" class="etiquette-champ">Année</label><input id="set-m-annee" class="champ" inputmode="numeric"></div>
@@ -646,7 +646,7 @@
         <button class="bouton actif" id="base-vue-photos" data-action="base-vue-photos">Dernières photos</button>
         <button class="bouton" id="base-vue-compte" data-action="base-vue-compte">Par figurine</button>
       </div>
-      <input id="base-filtre" class="champ" type="search" autocomplete="off" placeholder="🔍 Chercher dans mes blisters (nom, n°…)">
+      <input autocapitalize="characters" id="base-filtre" class="champ" type="search" autocomplete="off" placeholder="🔍 Chercher dans mes blisters (nom, n°…)">
       <div id="base-liste" class="base-liste"></div>
       <button class="bouton gris" data-action="base-importer-album" id="btn-base-album">📥 Reprendre les blisters de mon album photo</button>
       <button class="bouton gris" data-action="consulter">🗂️ Consulter toute la base</button>
@@ -659,7 +659,7 @@
   <!-- Recherche par nom -->
   <section id="ecran-recherche" class="ecran" hidden>
     <label for="recherche-texte" class="etiquette-champ">Nom de la figurine (en anglais, comme sur BrickLink)</label>
-    <input id="recherche-texte" class="champ" type="search" placeholder="ex. luke hoth, homer, gandalf" autocomplete="off">
+    <input autocapitalize="characters" id="recherche-texte" class="champ" type="search" placeholder="ex. luke hoth, homer, gandalf" autocomplete="off">
     <p class="aide" id="recherche-info"></p>
     <div id="recherche-nouveautes" class="suggestions"></div>
     <div id="recherche-serie"></div>
