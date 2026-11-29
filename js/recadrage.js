@@ -5,12 +5,13 @@ const Recadrage = {
   _cadre: { x: 0.1, y: 0.05, l: 0.8, h: 0.9 }, // en fraction de l'image affichée
 
   // Affiche l'écran de recadrage ; renvoie le morceau de photo choisi (Blob JPEG), ou null si annulé
-  ouvrir(fichier) {
+  // entiere : cadre sur toute la photo (photo déjà prise, souvent déjà cadrée : Mathias, 29/11/2026)
+  ouvrir(fichier, entiere = false) {
     return new Promise((ok, ko) => {
       const img = $("recadrage-image");
       const url = URL.createObjectURL(fichier);
       img.onload = () => {
-        this._cadre = { x: 0.1, y: 0.05, l: 0.8, h: 0.9 };
+        this._cadre = entiere ? { x: 0, y: 0, l: 1, h: 1 } : { x: 0.1, y: 0.05, l: 0.8, h: 0.9 };
         this._dessiner();
       };
       img.onerror = () => ko(new Error("photo illisible"));

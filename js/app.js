@@ -395,7 +395,7 @@ for (const id of ["input-photo", "input-galerie"]) {
     e.target.value = "";
     if (!f) return;
     $("recadrage-titre").textContent = "Encadrez la figurine (ou le blister, le set…) : glissez le cadre, ou tirez ses coins.";
-    const photo = await Recadrage.ouvrir(f).catch(() => null);
+    const photo = await Recadrage.ouvrir(f, id === "input-galerie").catch(() => null);
     if (!photo) { afficher("accueil"); return; }
     etat.photos = [];
     etat.fichierPhoto = f; // photo entière : si c'est un blister JB, elle passe à la reconnaissance des blisters

@@ -129,6 +129,8 @@ Tout le code et les données sont dans ce dépôt ; ce fichier sert à reprendre
     sais où » et doit tout parcourir, alors que depuis l'accueil il arrive dans ses photos). Cause : accept="image/*,
     application/pdf" (Android ouvre alors le gestionnaire de fichiers) ; maintenant image/* comme l'accueil, aussi dans la
     mini-appli contribuer.html. Les PDF scannés restent possibles par « 🗂️ Importer une série de scans ».
+    Et « Ajouter une photo déjà prise » (accueil) : cadre de recadrage sur toute la photo par défaut (Mathias : « qu'il me
+    sélectionne toute la photo par défaut ») ; photo prise avec l'appareil : cadre au centre comme avant.
   · v211 (18/11) : LISTE DES ARTICLES LEGO SANS PRIX (Mathias : « j'ai 87 objets non valorisés, c'est quoi ? »). Seuls les
     customs et autres marques sans prix étaient listés ; carte « ❔ Articles LEGO sans prix » par sorte (figurines, sets,
     objets dérivés, objets JB), lien BrickLink. Sauvegarde du 14/11 : 83 figurines (Star Wars 43, Super-héros 37) absentes
