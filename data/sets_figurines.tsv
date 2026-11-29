@@ -1,4 +1,4 @@
-#date 2026-11-28
+#date 2026-11-29
 set	figurine	quantite	nom	bricklink	ressemblance
 0003977811-1	fig-001926	1	Kai (Legacy)	njo0492	0.85
 0011-2	fig-000225	1	Policeman, Black Suit with Pocket and Badge, White Hat (3626a Head)	cop001	0.48
@@ -7560,6 +7560,7 @@ set	figurine	quantite	nom	bricklink	ressemblance
 5010103-1	fig-016515	1	Worker, Orange Safety Vest, Orange Legs, Red Helmet	cty1756	0.56
 5010104-1	fig-016516	1	Red Torso, Black Legs	twn517	0.56
 5010321-1	fig-017546	1	Makena	min259	0.72
+5010880-1	fig-018303	1	Baby, Racer, Black Body, Red Helmet	cty1944	0.47
 5011029-1	fig-017899	1	Nya	njo1043	0.83
 5011029-1	fig-017901	1	Cole	njo0199	0.85
 5011029-1	fig-017903	1	Zane	njo1039	0.83
@@ -10252,14 +10253,14 @@ set	figurine	quantite	nom	bricklink	ressemblance
 6281-1	fig-005285	1	Skeleton, Standard Face, Conquistador Helmet	gen011	0.82
 6281-1	fig-005524	1	Pirate, Brown Shirt, Light Gray Legs, Brown Tricorne	pi037	0.72
 6281-1	fig-005536	1	Pirate, Green Vest, Peg Leg, Black Bicorne	pi050	0.62
-6285-1	fig-000382	1	Pirate, Blue Jacket, Light Gray Legs, Black Tricorne	pi005	0.73
-6285-1	fig-001073	1	Pirate, Blue Jacket, White Legs, Brown Bicorne, 3626b	pi009	0.66
-6285-1	fig-005099	1	Pirate, Blue Stripes, Blue Legs, Red Bandana, Gold Belt Buckle, 3626b	pi021	0.75
-6285-1	fig-005124	1	Pirate, Blue Stripes, White Legs, Red Bandana, Gold Belt Buckle, 3626b	pi073	0.78
-6285-1	fig-005149	1	Pirate, Red Stripes, Blue Legs, Blue Bandana	pi042	0.79
-6285-1	fig-005156	1	Pirate, Red Stripes, White Legs, Blue Bandana	pi043	0.82
-6285-1	fig-005262	1	Pirate, Captain, Light Gray Hook, Bicorne with Skull, 3626b	pi055	0.43
-6285-1	fig-005533	1	Pirate, Female, White Legs, Blue Bandana, 3626b	pi056	0.76
+6285-1	fig-000665	1	Pirate, Blue Stripes, White Legs, Red Bandana, 3626a	pi043	0.75
+6285-1	fig-000851	1	Pirate, Blue Jacket, White Legs, Brown Bicorne, 3626a	pi009	0.66
+6285-1	fig-005098	1	Pirate, Blue Stripes, Blue Legs, Red Bandana, Head Solid Stud	pi041	0.6
+6285-1	fig-005267	1	Pirate, Captain, Light Gray Hook, Bicorne with Skull, 3626a	pi055	0.43
+6285-1	fig-005532	1	Pirate, Female, White Legs, Blue Bandana, 3626a	pi056	0.76
+6285-1	fig-018304	1	Pirate, Blue Jacket, Light Gray Legs, Black Tricorne, 3626a Head	pi005	0.64
+6285-1	fig-018305	1	Pirate, Red Stripes, Blue Legs, Blue Bandana, 3626a Head	pi040	0.66
+6285-1	fig-018306	1	Pirate, Red Stripes, White Legs, Blue Bandana, 3626a Head	pi042	0.7
 6286-1	fig-000053	1	Pirate, Blue Jacket, Black Legs, Brown Tricorne	pi080	0.63
 6286-1	fig-000297	1	Pirate, Red/Black Stripes, Blue Legs, Blue Bandana	pi028	0.82
 6286-1	fig-005099	1	Pirate, Blue Stripes, Blue Legs, Red Bandana, Gold Belt Buckle, 3626b	pi031	0.53
