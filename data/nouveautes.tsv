@@ -1,5 +1,6 @@
-#date 2026-11-18
+#date 2026-11-28
 type	code	bricklink	ressemblance	nom	theme	annee	image	vu_le	sets
+figurine	fig-018302		0.68	Woman, Bright Light Blue Suit, Dark Brown Hair	Other	2026	https://cdn.rebrickable.com/media/sets/fig-018302.jpg	2026-11-23	40914-1
 figurine	fig-018301	min204	0.83	Parrot Handler, Helmet	Minecraft	2026	https://cdn.rebrickable.com/media/sets/fig-018301.jpg	2026-11-18	L0002253-1
 figurine	fig-018299		0.69	Elf, Green Torso, Bright Green Hat	Promotional	2026	https://cdn.rebrickable.com/media/sets/fig-018299.jpg	2026-11-16	6681246-1
 figurine	fig-018298		0.39	Doctor Strange, Plastic Cape, High Medallion, Plain Hair	Super Heroes Marvel / The Infinity Saga	2026	https://cdn.rebrickable.com/media/sets/fig-018298.jpg	2026-11-13	L0002280-1
@@ -11,12 +12,12 @@ figurine	fig-018293		0.53	Gondolier, Red Striped Shirt, Dark Blue Legs	Icons	202
 figurine	fig-018292		0.63	Tourist, Yellowish Green Shirt, Sand Blue Legs, Dark Brown Hair	Icons	2026	https://cdn.rebrickable.com/media/sets/fig-018292.jpg	2026-11-02	11388-1
 figurine	fig-018291		0.58	Tourist, Dark Orange Jacket, Dark Brown Legs, Cap, Dark Bluish Grey Moustache	Icons	2026	https://cdn.rebrickable.com/media/sets/fig-018291.jpg	2026-11-02	11388-1
 figurine	fig-018290		0.64	Tourist, Tan Coat, Dark Green Legs, Dark Orange Hair	Icons	2026	https://cdn.rebrickable.com/media/sets/fig-018290.jpg	2026-11-02	11388-1
-figurine	fig-018289		0.34	Carnaval Goer, Dark Blue Costume	Icons	2026	https://cdn.rebrickable.com/media/sets/fig-018289.jpg	2026-11-02	11388-1
+figurine	fig-018289		0.31	Carnaval Goer, Dark Blue Moon Costume	Icons	2026	https://cdn.rebrickable.com/media/sets/fig-018289.jpg	2026-11-02	11388-1
 figurine	fig-018288		0.41	Workman, Medium Nougat Overall, Dark Green Cap	Icons	2026	https://cdn.rebrickable.com/media/sets/fig-018288.jpg	2026-11-02	11388-1
 figurine	fig-018287		0.42	Reader, Dark Green Jacket, Medium Nougat Legs, Light Bluish Grey Cap	Icons	2026	https://cdn.rebrickable.com/media/sets/fig-018287.jpg	2026-11-02	11388-1
 figurine	fig-018286		0.49	Flower Girl, White Shirt, Sand Green Legs, Dark Orange Hair	Icons	2026	https://cdn.rebrickable.com/media/sets/fig-018286.jpg	2026-11-02	11388-1
 figurine	fig-018285		0.49	Violist, Dark Red Suit	Icons	2026	https://cdn.rebrickable.com/media/sets/fig-018285.jpg	2026-11-02	11388-1
-figurine	fig-018284		0.3	Carnival Goer, Gold Costume	Icons	2026	https://cdn.rebrickable.com/media/sets/fig-018284.jpg	2026-11-02	11388-1
+figurine	fig-018284		0.27	Carnival Goer, Sun Costume	Icons	2026	https://cdn.rebrickable.com/media/sets/fig-018284.jpg	2026-11-02	11388-1
 figurine	fig-018283		0.55	Gondolier, Black Striped Shirt, Dark Blue Legs	Icons	2026	https://cdn.rebrickable.com/media/sets/fig-018283.jpg	2026-11-02	11388-1
 figurine	fig-018282		0.66	Tourist, Tan Sweater, Dark Brown Legs, Medium Nougat Hair	Icons	2026	https://cdn.rebrickable.com/media/sets/fig-018282.jpg	2026-11-02	11388-1
 figurine	fig-018281		0.48	Shopper, Bright Light Blue Plaid Shirt, Dark Orange Legs, Black Hair	Icons	2026	https://cdn.rebrickable.com/media/sets/fig-018281.jpg	2026-11-02	11388-1
@@ -236,7 +237,7 @@ figurine	fig-018039		0.65	Droid	Star Wars	2026	https://cdn.rebrickable.com/media
 figurine	fig-018038		0.64	Jawa, Red Eyes, Strap over Right Shoulder	Star Wars	2026	https://cdn.rebrickable.com/media/sets/fig-018038.jpg		75453-1
 figurine	fig-018037		0.64	Jawa, Red Eyes, Strap over Left Shoulder	Star Wars	2026	https://cdn.rebrickable.com/media/sets/fig-018037.jpg		75453-1
 figurine	fig-018036	sw1492	0.7	Jawa, Red Eyes, Cross Straps	Star Wars	2026	https://cdn.rebrickable.com/media/sets/fig-018036.jpg		75453-1 75456-1
-figurine	fig-018035		0.63	The Mandalorian / Din Djarin - Tan Armor, Dirty	Star Wars	2026	https://cdn.rebrickable.com/media/sets/fig-018035.jpg		75453-1
+figurine	fig-018035		0.63	The Mandalorian / Din Djarin, Tan Armor, Dirty	Star Wars	2026	https://cdn.rebrickable.com/media/sets/fig-018035.jpg		75453-1
 figurine	fig-018034	sw1543	1.0	Kuiil, Backpack	Star Wars	2026	https://cdn.rebrickable.com/media/sets/fig-018034.jpg		75453-1
 figurine	fig-018033	sw1537	0.75	AT-AT Driver, White Uniform, Printed Legs	Star Wars	2026	https://cdn.rebrickable.com/media/sets/fig-018033.jpg		75454-1
 figurine	fig-018032	sw1536	1.0	Imperial Remnant Snowtrooper, Umber Brown Head	Star Wars	2026	https://cdn.rebrickable.com/media/sets/fig-018032.jpg		75454-1
@@ -882,7 +883,7 @@ figurine	fig-017263	hp614	0.93	Death Eater, 'Open Mouth'	Harry Potter	2026	https
 figurine	fig-017262	hp613	0.74	Rubeus Hagrid, Medium Nougat Overcoat, Arms with Pins (28621 Head)	Harry Potter	2026	https://cdn.rebrickable.com/media/sets/fig-017262.jpg		76459-1
 figurine	fig-017261	sw1485	0.92	BB-8	Star Wars	2026	https://cdn.rebrickable.com/media/sets/fig-017261.jpg		75452-1
 figurine	fig-017260	sh1095	0.81	Ghost Rider	Super Heroes Marvel / Spider-Man	2026	https://cdn.rebrickable.com/media/sets/fig-017260.jpg		76335-1
-figurine	fig-017259		0.65	Paisley - Bright Light Yellow Top, Bright Light Blue Pants	Friends	2026	https://cdn.rebrickable.com/media/sets/fig-017259.jpg		30722-1 42687-1
+figurine	fig-017259		0.65	Paisley, Bright Light Yellow Top, Bright Light Blue Pants	Friends	2026	https://cdn.rebrickable.com/media/sets/fig-017259.jpg		30722-1 42687-1
 figurine	fig-017258	sh1110	0.76	Spider-Man, Medium Legs, Bicorn	Super Heroes Marvel / Spider-Man / Spidey and His Amazing Friends	2026	https://cdn.rebrickable.com/media/sets/fig-017258.jpg		11208-1
 figurine	fig-017257		0.63	Green Goblin, Medium Legs, Tricorn	Super Heroes Marvel / Spider-Man / Spidey and His Amazing Friends	2026	https://cdn.rebrickable.com/media/sets/fig-017257.jpg		11208-1
 figurine	fig-017256		0.59	Gwen Stacy / Spider-Gwen, Medium Legs, Bicorn	Super Heroes Marvel / Spider-Man / Spidey and His Amazing Friends	2026	https://cdn.rebrickable.com/media/sets/fig-017256.jpg		11208-1
@@ -926,7 +927,7 @@ figurine	fig-017218	cty1940	0.84	Construction Worker, Orange Safety Jacket, Dark
 figurine	fig-017217		0.54	Fries Vendor	City / Traffic	2026	https://cdn.rebrickable.com/media/sets/fig-017217.jpg		60488-1 6614210-1
 figurine	fig-017216		0.51	Kabuki Harumi	Ninjago	2026	https://cdn.rebrickable.com/media/sets/fig-017216.jpg		71861-1
 figurine	fig-017215	njo1006	0.85	Libber, Master of Lightning	Ninjago	2026	https://cdn.rebrickable.com/media/sets/fig-017215.jpg		71866-1
-figurine	fig-017214	njo1029	0.93	Lloyd	Ninjago	2026	https://cdn.rebrickable.com/media/sets/fig-017214.jpg		71860-1 71861-1 71866-1
+figurine	fig-017214	njo1029	0.93	Lloyd	Ninjago	2026	https://cdn.rebrickable.com/media/sets/fig-017214.jpg		71860-1 71861-1 71866-1 L0002217-1
 figurine	fig-017212	njo1002	0.79	Nya / Samurai X	Ninjago	2026	https://cdn.rebrickable.com/media/sets/fig-017212.jpg		71866-1 L0002215-1
 figurine	fig-017210	njo1047	0.93	Jay	Ninjago	2026	https://cdn.rebrickable.com/media/sets/fig-017210.jpg		71866-1 L0002214-1
 figurine	fig-017208	njo1048	0.93	Kai	Ninjago	2026	https://cdn.rebrickable.com/media/sets/fig-017208.jpg		71866-1 9781837251995-1 L0002213-1
@@ -948,7 +949,7 @@ figurine	fig-017184		0.68	Mailman	Ninjago	2026	https://cdn.rebrickable.com/media
 figurine	fig-017183	njo0292	0.75	Acronix	Ninjago	2026	https://cdn.rebrickable.com/media/sets/fig-017183.jpg		71861-1
 figurine	fig-017182	njo1047	0.93	Jay	Ninjago	2026	https://cdn.rebrickable.com/media/sets/fig-017182.jpg		71861-1
 figurine	fig-017180	njo1043	0.93	Nya	Ninjago	2026	https://cdn.rebrickable.com/media/sets/fig-017180.jpg		71858-1 71861-1
-figurine	fig-017178		0.65	Garmadon	Ninjago	2026	https://cdn.rebrickable.com/media/sets/fig-017178.jpg		71861-1 9781837251995-1
+figurine	fig-017178		0.65	Garmadon	Ninjago	2026	https://cdn.rebrickable.com/media/sets/fig-017178.jpg		71861-1 9781837251995-1 L0002217-1
 figurine	fig-017177	njo1048	0.93	Kai	Ninjago	2026	https://cdn.rebrickable.com/media/sets/fig-017177.jpg		71861-1
 figurine	fig-017175	njo1014	1.0	Chuck the Carpenter	Ninjago	2026	https://cdn.rebrickable.com/media/sets/fig-017175.jpg		71861-1
 figurine	fig-017174	njo1000	0.7	Statue, First Spinjitzu Master	Ninjago	2026	https://cdn.rebrickable.com/media/sets/fig-017174.jpg		71861-1
@@ -1056,6 +1057,46 @@ figurine	fig-017053		0.47	Monkey Suit	Collectible Minifigures / Series 28 Minifi
 figurine	fig-017052		0.47	Goldfish Suit	Collectible Minifigures / Series 28 Minifigures	2026	https://cdn.rebrickable.com/media/sets/fig-017052.jpg		71051-3
 figurine	fig-017051		0.47	Cat Suit	Collectible Minifigures / Series 28 Minifigures	2026	https://cdn.rebrickable.com/media/sets/fig-017051.jpg		71051-2
 figurine	fig-017050		0.47	Peacock Suit	Collectible Minifigures / Series 28 Minifigures	2026	https://cdn.rebrickable.com/media/sets/fig-017050.jpg		71051-1
+objet	5011174-1	5011174		Christmas Craft Set	Gear	2026	https://cdn.rebrickable.com/media/sets/5011174-1.jpg	2026-11-26	
+objet	6702754-1	6702754		Santa Sticker (Czech Stores)	Gear / Seasonal	2026	https://cdn.rebrickable.com/media/sets/6702754-1.jpg	2026-11-23	
+objet	POSTER-3	POSTER-3		LEGO Ideas Godzilla Poster	Gear / Posters and Art Prints	2026	https://cdn.rebrickable.com/media/sets/poster-3.jpg	2026-11-19	
+objet	5011101-1	5011101		Gingerbread Man Small Plush Minifigure	Gear / Plush Toys	2026	https://cdn.rebrickable.com/media/sets/5011101-1.jpg	2026-11-19	
+objet	5011100-1	5011100		Snowman Small Plush Minifigure	Gear / Plush Toys	2026	https://cdn.rebrickable.com/media/sets/5011100-1.jpg	2026-11-19	
+objet	5011099-1	5011099		Santa Small Plush Minifigure	Gear / Plush Toys	2026	https://cdn.rebrickable.com/media/sets/5011099-1.jpg	2026-11-19	
+objet	5010919-1	5010919		Drift Key Light	Gear / Key Chain	2026	https://cdn.rebrickable.com/media/sets/5010919-1.jpg	2026-11-19	
+objet	5010918-1	5010918		Cuddle Team Leader Key Light	Gear / Key Chain	2026	https://cdn.rebrickable.com/media/sets/5010918-1.jpg	2026-11-19	
+objet	5010917-1	5010917		Peely Key Light	Gear / Key Chain	2026	https://cdn.rebrickable.com/media/sets/5010917-1.jpg	2026-11-19	
+objet	5010914-1	5010914		Chili Costume Key Light	Gear / Key Chain	2026	https://cdn.rebrickable.com/media/sets/5010914-1.jpg	2026-11-19	
+objet	5010913-1	5010913		C-3PO Holiday Sweater Key Light	Gear / Key Chain	2026	https://cdn.rebrickable.com/media/sets/5010913-1.jpg	2026-11-19	
+objet	5010404-1	5010404		Skeleton Girl Key Light	Gear / Key Chain	2026	https://cdn.rebrickable.com/media/sets/5010404-1.jpg	2026-11-19	
+objet	5010403-1	5010403		Reindeer Costume Key Light	Gear / Key Chain	2026	https://cdn.rebrickable.com/media/sets/5010403-1.jpg	2026-11-19	
+objet	2162927-1	2162927		Minifigure Bag	Gear / Bags, Totes, & Luggage	2026	https://cdn.rebrickable.com/media/sets/2162927-1.jpg	2026-11-19	
+objet	10020198-1	10020198		Sporty Minifigure Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10020198-1.jpg	2026-11-19	
+objet	10020193-1	10020193		DJ Minifigure Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10020193-1.jpg	2026-11-19	
+objet	10020186-1	10020186		Holiday Light Brown Teddy Bear Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10020186-1.jpg	2026-11-19	
+objet	10020185-1	10020185		Holiday Santa Claus Face Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10020185-1.jpg	2026-11-19	
+objet	10020184-1	10020184		Holiday Green Elf Minifigure Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10020184-1.jpg	2026-11-19	
+objet	10020084-1	10020084		Vice Boombox Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10020084-1.jpg	2026-11-19	
+objet	10020083-1	10020083		Vice Cellphone Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10020083-1.jpg	2026-11-19	
+objet	10020081-1	10020081		Vice Black Star Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10020081-1.jpg	2026-11-19	
+objet	10020080-1	10020080		Vice Small Flame Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10020080-1.jpg	2026-11-19	
+objet	10020079-1	10020079		Vice Large Flame Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10020079-1.jpg	2026-11-19	
+objet	10020077-1	10020077		Vehicles Red Car Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10020077-1.jpg	2026-11-19	
+objet	10020076-1	10020076		Vehicles Engine Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10020076-1.jpg	2026-11-19	
+objet	10020075-1	10020075		Vehicles Steering Wheel Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10020075-1.jpg	2026-11-19	
+objet	10020074-1	10020074		Vehicles Headlight Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10020074-1.jpg	2026-11-19	
+objet	10020073-1	10020073		Vehicles Flag Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10020073-1.jpg	2026-11-19	
+objet	10020072-1	10020072		Vehicles Wheel Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10020072-1.jpg	2026-11-19	
+objet	10020071-1	10020071		Vehicles Green Car Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10020071-1.jpg	2026-11-19	
+objet	10019747-1	10019747		Small Lightning Bolt Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10019747-1.jpg	2026-11-19	
+objet	10019395-1	10019395		Vehicles 5 Pack	Gear	2026	https://cdn.rebrickable.com/media/sets/10019395-1.jpg	2026-11-19	
+objet	10019393-1	10019393		Vice 5 Pack	Gear	2026	https://cdn.rebrickable.com/media/sets/10019393-1.jpg	2026-11-19	
+objet	10019391-1	10019391		Holiday 5 Pack	Gear	2026	https://cdn.rebrickable.com/media/sets/10019391-1.jpg	2026-11-19	
+objet	10019390-1	10019390		Sports 10 Pack	Gear	2026	https://cdn.rebrickable.com/media/sets/10019390-1.jpg	2026-11-19	
+objet	10019389-1	10019389		Y2K 5 Pack	Gear	2026	https://cdn.rebrickable.com/media/sets/10019389-1.jpg	2026-11-19	
+objet	10019388-1	10019388		Vehicles 10 Pack	Gear	2026	https://cdn.rebrickable.com/media/sets/10019388-1.jpg	2026-11-19	
+objet	10019386-1	10019386		Vice 10 Pack	Gear	2026	https://cdn.rebrickable.com/media/sets/10019386-1.jpg	2026-11-19	
+objet	10018254-1	10018254		Gaming Controller Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10018254-1.jpg	2026-11-19	
 objet	6678777-1	6678777		Christmas Sticker Sheet	Gear / Seasonal	2026	https://cdn.rebrickable.com/media/sets/6678777-1.jpg	2026-11-16	
 objet	10019750-1	10019750		Big Lightning Bolt Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10019750-1.jpg	2026-11-16	
 objet	10019746-1	10019746		Purple Holder Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10019746-1.jpg	2026-11-16	
@@ -1080,8 +1121,6 @@ objet	51305-1	51305		City Find the Figure Puzzle	Gear / Tabletop Games and Puzzl
 objet	51298-1	51298		Icons Santa's Post Office Puzzle	Gear / Tabletop Games and Puzzles	2026	https://cdn.rebrickable.com/media/sets/51298-1.jpg	2026-10-15	
 objet	51297-1	51297		Icons Family Christmas Tree Puzzle	Gear / Tabletop Games and Puzzles	2026	https://cdn.rebrickable.com/media/sets/51297-1.jpg	2026-10-15	
 objet	51296-1	51296		Icons Holiday Express Train Puzzle	Gear / Tabletop Games and Puzzles	2026	https://cdn.rebrickable.com/media/sets/51296-1.jpg	2026-10-15	
-objet	18342-1	18342		Snowman Small Plush Minifigure	Gear / Plush Toys	2026	https://cdn.rebrickable.com/media/sets/18342-1.jpg	2026-10-15	
-objet	18341-1	18341		Santa Small Plush Minifigure	Gear / Plush Toys	2026	https://cdn.rebrickable.com/media/sets/18341-1.jpg	2026-10-15	
 objet	1160408338-1	1160408338		Herschel Classic XL Backpack - Botanical Floral Lavender	Gear / Bags, Totes, & Luggage	2026	https://cdn.rebrickable.com/media/sets/1160408338-1.jpg	2026-10-15	
 objet	1160408337-1	1160408337		Herschel Classic XL Backpack - Botanical Floral Black	Gear / Bags, Totes, & Luggage	2026	https://cdn.rebrickable.com/media/sets/1160408337-1.jpg	2026-10-15	
 objet	51433-1	51433		Raccoon Fan Suit Small Plush Minifigure	Gear / Plush Toys	2026	https://cdn.rebrickable.com/media/sets/51433-1.jpg	2026-10-14	
@@ -1185,16 +1224,9 @@ objet	MAGNET-6	MAGNET-6		Shanghai Magnet - Red	Gear / Magnets	2026	https://cdn.r
 objet	MAGNET-5	MAGNET-5		Shanghai Magnet - Pattern	Gear / Magnets	2026	https://cdn.rebrickable.com/media/sets/magnet-5.jpg		
 objet	MAGNET-4	MAGNET-4		Shanghai Magnet - Heart	Gear / Magnets	2026	https://cdn.rebrickable.com/media/sets/magnet-4.jpg		
 objet	MAGNET-3	MAGNET-3		Munich Magnet - Heart	Gear / Magnets	2026	https://cdn.rebrickable.com/media/sets/magnet-3.jpg		
-objet	LGLKE261H-1	LGL-KE261H		Skeleton Girl Key Light	Gear / Key Chain	2026	https://cdn.rebrickable.com/media/sets/lglke261h-1.jpg		
-objet	LGLKE260H-1	LGL-KE260H		Reindeer Costume Key Light	Gear / Key Chain	2026	https://cdn.rebrickable.com/media/sets/lglke260h-1.jpg		
 objet	LGLKE259H-1	LGL-KE259H		Chicken Skater Key Light	Gear / Key Chain	2026	https://cdn.rebrickable.com/media/sets/lglke259h-1.jpg		
 objet	LGLKE258H-1	LGL-KE258H		Cupid Key Light	Gear / Key Chain	2026	https://cdn.rebrickable.com/media/sets/lglke258h-1.jpg		
 objet	LGLKE257H-1	LGL-KE257H		Love Bear Key Light	Gear / Key Chain	2026	https://cdn.rebrickable.com/media/sets/lglke257h-1.jpg		
-objet	LGLKE256H-1	LGL-KE256H		Chili Costume Key Light	Gear / Key Chain	2026	https://cdn.rebrickable.com/media/sets/lglke256h-1.jpg		
-objet	LGLKE254H-1	LGL-KE254H		Drift Key Light	Gear / Key Chain	2026	https://cdn.rebrickable.com/media/sets/lglke254h-1.jpg		
-objet	LGLKE253H-1	LGL-KE253H		Cuddle Team Leader Key Light	Gear / Key Chain	2026	https://cdn.rebrickable.com/media/sets/lglke253h-1.jpg		
-objet	LGLKE252H-1	LGL-KE252H		Peely Key Light	Gear / Key Chain	2026	https://cdn.rebrickable.com/media/sets/lglke252h-1.jpg		
-objet	LGLKE250H-1	LGL-KE250H		C-3PO Holiday Sweater Key Light	Gear / Key Chain	2026	https://cdn.rebrickable.com/media/sets/lglke250h-1.jpg		
 objet	LGLKE246H-1	LGL-KE246H		Chicken Suit Guy Key Light	Gear / Key Chain	2026	https://cdn.rebrickable.com/media/sets/lglke246h-1.jpg		
 objet	LGLKE228H-1	LGL-KE228H		Mei Key Light	Gear / Key Chain	2026	https://cdn.rebrickable.com/media/sets/lglke228h-1.jpg		
 objet	LGLKE227H-1	LGL-KE227H		Monkie Kid Key Light	Gear / Key Chain	2026	https://cdn.rebrickable.com/media/sets/lglke227h-1.jpg		
@@ -1733,6 +1765,38 @@ objet	10018250-1	10018250		Red Tile 1x1 Jibbitz	Gear	2026	https://cdn.rebrickabl
 objet	10018249-1	10018249		Spaceship Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10018249-1.jpg		
 objet	10018248-1	10018248		Red Tile 2x2 Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10018248-1.jpg		
 objet	10018247-1	10018247		Castle Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10018247-1.jpg		
+set	L0002287-1	L0002287-1		Miles Morales and Spider-Woman	Super Heroes Marvel / Spider-Man	2026	https://cdn.rebrickable.com/media/sets/l0002287-1.jpg	2026-11-28	
+set	L0002217-1	L0002217-1		Lloyd and Garmadon	Ninjago	2026	https://cdn.rebrickable.com/media/sets/l0002217-1.jpg	2026-11-28	
+set	40903-1	40903-1		Mini Poinsettias	Other	2026	https://cdn.rebrickable.com/media/sets/40903-1.jpg	2026-11-28	
+set	77088-1	77088-1		Guaco's Tacos	Fortnite	2027	https://cdn.rebrickable.com/media/sets/77088-1.jpg	2026-11-27	
+set	77084-1	77084-1		P-1000	Fortnite	2027	https://cdn.rebrickable.com/media/sets/77084-1.jpg	2026-11-27	
+set	76487-1	76487-1		Hogwarts Express & Platform 9¾	Harry Potter	2027	https://cdn.rebrickable.com/media/sets/76487-1.jpg	2026-11-27	
+set	76482-1	76482-1		Gryffindor Common Room	Harry Potter	2027	https://cdn.rebrickable.com/media/sets/76482-1.jpg	2026-11-27	
+set	76481-1	76481-1		Privet Drive	Harry Potter	2027	https://cdn.rebrickable.com/media/sets/76481-1.jpg	2026-11-27	
+set	42717-1	42717-1		Family Dollhouse	Friends	2027	https://cdn.rebrickable.com/media/sets/42717-1.jpg	2026-11-27	
+set	40992-1	40992-1		Harry, Draco & Hagrid Figures	Brickheadz	2027	https://cdn.rebrickable.com/media/sets/40992-1.jpg	2026-11-27	
+set	67023-1	67023-1		Marvel Rivals: Jeff the Land Shark	Super Heroes Marvel	2027	https://cdn.rebrickable.com/media/sets/67023-1.jpg	2026-11-26	
+set	6677056-3	6677056-3		Ravenclaw	Promotional	2026	https://cdn.rebrickable.com/media/sets/6677056-3.jpg	2026-11-25	
+set	6677056-4	6677056-4		Slytherin	Promotional	2026	https://cdn.rebrickable.com/media/sets/6677056-4.jpg	2026-11-24	
+set	6677056-2	6677056-2		Hufflepuff	Promotional	2026	https://cdn.rebrickable.com/media/sets/6677056-2.jpg	2026-11-24	
+set	6677056-1	6677056-1		Gryffindor	Promotional	2026	https://cdn.rebrickable.com/media/sets/6677056-1.jpg	2026-11-24	
+set	6677492-1	6677492-1		I [Heart] LEGO Store Lyon Tile	LEGO Brand Store	2026	https://cdn.rebrickable.com/media/sets/6677492-1.jpg	2026-11-23	
+set	L0002258-1	L0002258-1		Hero and Snow Golem	Minecraft	2026	https://cdn.rebrickable.com/media/sets/l0002258-1.jpg	2026-11-22	
+set	77277-1	77277-1		Cadillac MAC-26 F1 Race Car	Speed Champions	2027	https://cdn.rebrickable.com/media/sets/77277-1.jpg	2026-11-20	
+set	77276-1	77276-1		Audi Revolut R26 F1 Race Car	Speed Champions	2027	https://cdn.rebrickable.com/media/sets/77276-1.jpg	2026-11-20	
+set	77275-1	77275-1		TGR Haas VF-26 F1 Race Car	Speed Champions	2027	https://cdn.rebrickable.com/media/sets/77275-1.jpg	2026-11-20	
+set	77274-1	77274-1		BWT Alpine A526 F1 Race Car	Speed Champions	2027	https://cdn.rebrickable.com/media/sets/77274-1.jpg	2026-11-20	
+set	77273-1	77273-1		Visa Cash App RB VCARB 03 F1 Race Car	Speed Champions	2027	https://cdn.rebrickable.com/media/sets/77273-1.jpg	2026-11-20	
+set	77272-1	77272-1		Atlassian Williams FW48 F1 Race Car	Speed Champions	2027	https://cdn.rebrickable.com/media/sets/77272-1.jpg	2026-11-20	
+set	77271-1	77271-1		Aston Martin Aramco AMR26 F1 Race Car	Speed Champions	2027	https://cdn.rebrickable.com/media/sets/77271-1.jpg	2026-11-20	
+set	77270-1	77270-1		Mercedes-AMG PETRONAS W17 F1 Race Car	Speed Champions	2027	https://cdn.rebrickable.com/media/sets/77270-1.jpg	2026-11-20	
+set	77269-1	77269-1		McLaren Mastercard MCL40 F1 Race Car	Speed Champions	2027	https://cdn.rebrickable.com/media/sets/77269-1.jpg	2026-11-20	
+set	77268-1	77268-1		Oracle Red Bull Racing RB22 F1 Race Car	Speed Champions	2027	https://cdn.rebrickable.com/media/sets/77268-1.jpg	2026-11-20	
+set	77267-1	77267-1		Ferrari SF-26 F1 Race Car	Speed Champions	2027	https://cdn.rebrickable.com/media/sets/77267-1.jpg	2026-11-20	
+set	6671145-1	6671145-1		Mini Santa's Workshop	Seasonal / Christmas	2026	https://cdn.rebrickable.com/media/sets/6671145-1.jpg	2026-11-20	
+set	6644855-1	6644855-1		The North-Pole Squad	Promotional	2026	https://cdn.rebrickable.com/media/sets/6644855-1.jpg	2026-11-20	
+set	5011071-1	5011071-1		Gingerbread House	Promotional	2026	https://cdn.rebrickable.com/media/sets/5011071-1.jpg	2026-11-20	
+set	6671142-1	6671142-1		Retro Space M-Tron	Promotional	2026	https://cdn.rebrickable.com/media/sets/6671142-1.jpg	2026-11-19	
 set	40918-1	40918-1		Winter Snow Globe	Other	2026	https://cdn.rebrickable.com/media/sets/40918-1.jpg	2026-11-18	
 set	40914-1	40914-1		Retro Jukebox	Other	2026	https://cdn.rebrickable.com/media/sets/40914-1.jpg	2026-11-18	
 set	UGLYSWEATER-1	UGLYSWEATER-1		Ugly Sweater	Promotional	2026	https://cdn.rebrickable.com/media/sets/uglysweater-1.jpg	2026-11-16	
@@ -1745,7 +1809,7 @@ set	75478-1	75478-1		Rebel Y-Wing Starfighter	Star Wars	2027	https://cdn.rebrick
 set	75470-1	75470-1		Mustafar Duel	Star Wars	2027	https://cdn.rebrickable.com/media/sets/75470-1.jpg	2026-11-14	
 set	75467-1	75467-1		A New Hope Movie Poster	Star Wars	2027	https://cdn.rebrickable.com/media/sets/75467-1.jpg	2026-11-14	
 set	75466-1	75466-1		Darth Vader 2 in 1 Wall Art	Star Wars	2027	https://cdn.rebrickable.com/media/sets/75466-1.jpg	2026-11-14	
-set	L0002255-1	L0002255-1		Famous Steve + Sneaky Creeper + Curious Pig	Minecraft	2026	https://cdn.rebrickable.com/media/sets/l0002255-1.jpg	2026-11-14	
+set	L0002255-1	L0002255-1		Steve, Creeper and Pig	Minecraft	2026	https://cdn.rebrickable.com/media/sets/l0002255-1.jpg	2026-11-14	
 set	6675836-1	6675836-1		I [Heart] LEGO Store Lakeside Tile	LEGO Brand Store	2026	https://cdn.rebrickable.com/media/sets/6675836-1.jpg	2026-11-12	
 set	6675835-1	6675835-1		I [Heart] LEGO Store Norwich Tile	LEGO Brand Store	2026	https://cdn.rebrickable.com/media/sets/6675835-1.jpg	2026-11-12	
 set	6670923-1	6670923-1		I [Heart] LEGO Store Town Center Crossing Tile	LEGO Brand Store	2026	https://cdn.rebrickable.com/media/sets/6670923-1.jpg	2026-11-12	

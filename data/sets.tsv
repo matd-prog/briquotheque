@@ -1,4 +1,4 @@
-#date 2026-11-18
+#date 2026-11-28
 code	nom	annee	theme	pieces	figurines
 0003977811-1	Ninjago: Book of Adventures	2022	Books / Activity Books with LEGO Parts	1	1
 001-1	Gears	1965	System / Samsonite	43	0
@@ -436,7 +436,7 @@ code	nom	annee	theme	pieces	figurines
 10367-1	The Lord of the Rings: Balrog Book Nook	2025	Icons	1202	1
 10368-1	Chrysanthemum	2024	Botanicals	278	0
 10369-1	Plum Blossom	2024	Botanicals	327	0
-10370-1	Poinsettia	2024	Seasonal / Christmas	608	0
+10370-1	Poinsettia	2024	Botanicals	608	0
 10371-1	Cozy Plants	2026	Botanicals	248	0
 10372-1	Hibiscus	2025	Botanicals	660	0
 10373-1	Mini Bonsai Trees	2025	Botanicals	709	0
@@ -2754,6 +2754,7 @@ code	nom	annee	theme	pieces	figurines
 21371-1	Wallace & Gromit	2026	LEGO Ideas and CUUSOO	1038	0
 21372-1	La Catrina	2026	LEGO Ideas and CUUSOO	1212	0
 21373-1	Downton Abbey	2026	LEGO Ideas and CUUSOO	4712	13
+21375-1	Godzilla	2026	LEGO Ideas and CUUSOO	5363	0
 21376-1	Orange Cat	2026	LEGO Ideas and CUUSOO	1755	0
 2138-1	Helicopter	1997	Universal Building Set / Basic	8	0
 2139-1	Steam Liner	1996	Universal Building Set / Basic	12	0
@@ -4264,7 +4265,7 @@ code	nom	annee	theme	pieces	figurines
 30694-1	Space Science Mech	2025	City / Space	49	1
 30695-1	Cinderella's Mini Garden Castle	2025	Disney / Disney Princess	52	1
 30696-1	Autumn's Waffle Stand	2025	Friends	37	1
-30697-1	Nova's Doghouse Build	2025	Friends	51	1
+30697-1	Nova's Doghouse Build	2025	Friends	50	1
 30698-1	Cooper's Flying Controller Mini Build	2025	Dreamzzz	53	1
 30699-1	Mini Ninja Combo Mech	2025	Ninjago	80	0
 307-2	VW Auto Showroom	1958	System / Town Plan	50	0
@@ -6361,6 +6362,7 @@ code	nom	annee	theme	pieces	figurines
 40885-1	Duck Family	2026	Creator	262	0
 40886-1	Penguins in Love	2026	Seasonal / Valentine	278	0
 40887-1	Ditto as Squirtle: Movie Night	2026	Pokémon	185	0
+40888-1	Godzilla Logo & Footprint	2026	LEGO Ideas and CUUSOO	359	0
 40889-1	Build, Paint and Play!	2026	LEGO Ideas and CUUSOO	158	1
 4089-1	Orange Bucket XL (Explore)	2002	Duplo / Basic Set	90	0
 40890-1	Easter Decorations	2026	Seasonal / Easter	312	0
@@ -6386,9 +6388,11 @@ code	nom	annee	theme	pieces	figurines
 40911-1	Mini Pokémon Center	2026	Pokémon	233	0
 40912-1	Sea Serpent	2026	LEGO Ideas and CUUSOO	241	2
 40913-1	Vintage Parade Car	2026	Icons	243	2
+40914-1	Retro Jukebox	2026	Other	287	1
 40915-1	Lion Dance	2026	Seasonal / Chinese (Lunar) New Year	480	4
 40916-1	Floral Picture Frame	2026	Botanicals	310	0
 40917-1	The Darksaber	2026	Star Wars	278	0
+40918-1	Winter Snow Globe	2026	Other	231	0
 40919-1	Gremlins Gizmo and Stripe Figures	2026	Brickheadz	230	0
 40920-1	Bugs Bunny	2026	Other	605	0
 40921-1	Up-Scaled Blue Astronaut Minifigure	2026	Other	793	1
@@ -7358,7 +7362,7 @@ code	nom	annee	theme	pieces	figurines
 42129-1	4x4 Mercedes-Benz Zetros Trial Truck	2021	Technic	2131	0
 4212977-1	Letter Set	2003	Clikits	23	0
 4213-1	Super Set 200	1998	Universal Building Set / Classic Basic	519	0
-42130-1	BMW Motorrad M 1000 RR	2022	Technic	1922	0
+42130-1	BMW Motorrad M 1000 RR	2022	Technic	1920	0
 42131-1	Cat D11 Bulldozer	2021	Technic	3854	0
 42132-1	Motorcycle	2022	Technic	163	0
 42133-1	Telehandler	2022	Technic	143	0
@@ -9283,6 +9287,7 @@ code	nom	annee	theme	pieces	figurines
 5010388-1	Play Box	2026	Other	121	0
 5011-1	9V Basic Motor	1992	Service Packs	1	0
 5011029-1	Ninjago: Destiny's Bounty Adventures	2026	Gear / Tabletop Games and Puzzles	125	4
+5011071-1	Gingerbread House	2026	Promotional	149	0
 5012-1	Soccer Player with Goal	2003	Sports / Soccer	15	1
 5013-1	Basketball	2003	Sports / Basketball	25	1
 5014-1	Hockey Players	2003	Sports / Hockey	27	0
@@ -10828,7 +10833,7 @@ code	nom	annee	theme	pieces	figurines
 60502-1	Airport with Airplane	2026	City / Airport	887	9
 60503-1	Coast Guard Helicopter	2026	City / Coast Guard	551	4
 60504-1	Coast Guard Rescue Boat & Helicopter	2026	City / Coast Guard	743	5
-60505-1	Airplane, Service Truck & Hovercraft Remix	2026	City	991	3
+60505-1	Airplane, Service Truck & Hovercraft Remix	2026	City	990	3
 60506-1	Classic Beach Tram	2026	City	693	5
 60508-1	Police Train Heist	2026	City / Police	1313	6
 60509-1	Harbor Freight Train with Crane & Truck	2026	City / Trains	803	4
@@ -11080,7 +11085,7 @@ code	nom	annee	theme	pieces	figurines
 6268521-1	Harry Potter Mosaic	2018	Harry Potter	2305	0
 6268522-1	Hermione Granger Mosaic	2018	Harry Potter	2305	0
 627-1	Baseplate, Blue	1996	Universal Building Set / Supplemental	1	0
-6270-1	Forbidden Island	1989	Pirates / Pirates I	171	4
+6270-1	Forbidden Island	1989	Pirates / Pirates I	190	4
 6270050-1	Shimao Brickheadz	2018	Brickheadz	110	0
 6271-1	Imperial Flagship	1992	Pirates / Pirates I	320	4
 6271-2	Imperial Flagship with Free Storage Case	1992	Pirates / Pirates I	1	0
@@ -11690,7 +11695,7 @@ code	nom	annee	theme	pieces	figurines
 6565159-1	Witch	2025	Seasonal / Halloween	27	0
 6565180-1	Potted Roses	2025	Seasonal	23	0
 6565181-1	Crayons	2025	LEGO Brand Store	29	0
-6565182-1	Lego Eid Mosaic	2025	Seasonal	169	0
+6565182-1	Eid Mosaic	2025	Seasonal	169	0
 6566-1	Security Express	1997	Town / Town Jr.	106	2
 6566834-1	Gondola	2024	Promotional	41	0
 6566835-1	Snow Groomer	2024	Promotional	28	0
@@ -11810,6 +11815,7 @@ code	nom	annee	theme	pieces	figurines
 6602968-1	Turkey Time Build	2025	Seasonal / Thanksgiving	41	0
 6603-1	Shovel Truck	1985	Town / Classic Town	27	1
 6603212-1	German Castle	2025	Promotional	62	0
+6603984-1	Canada Tennis	2025	LEGO Brand Store	45	0
 6604-1	Formula-I Racer	1985	Town / Classic Town	31	1
 6605-1	Road Racer	1984	Town / Classic Town	20	1
 6605170-1	Jurong Point 10th Anniversary	2025	LEGO Brand Store	8	2
@@ -11957,6 +11963,7 @@ code	nom	annee	theme	pieces	figurines
 6644842-1	Poké Ball Smart Tag Case	2026	Pokémon	31	0
 6644846-1	Turbo Shark Delivery	2026	LEGO Brand Store	41	1
 6644847-1	Web Goal Challenge	2026	Promotional	52	0
+6644855-1	The North-Pole Squad	2026	Promotional	55	0
 6644859-1	Reindeer	2026	Seasonal / Christmas	36	0
 6644864-1	Training Tree	2026	Pokémon	46	0
 6644870-1	Dragon on Skateboard	2026	Promotional	55	0
@@ -12049,6 +12056,11 @@ code	nom	annee	theme	pieces	figurines
 6675837-1	Witch's Flight	2026	Promotional	153	0
 6676-1	Mobile Command Unit	1986	Town / Classic Town	100	2
 6677-1	Motocross Racing	1986	Town / Classic Town	76	1
+6677056-1	Gryffindor	2026	Promotional	38	0
+6677056-2	Hufflepuff	2026	Promotional	29	0
+6677056-3	Ravenclaw	2026	Promotional	24	0
+6677056-4	Slytherin	2026	Promotional	23	0
+6677492-1	I [Heart] LEGO Store Lyon Tile	2026	LEGO Brand Store	1	0
 6678-1	Excavator	1980	Town / Classic Town	61	1
 6678777-1	Christmas Sticker Sheet	2026	Gear / Seasonal	1	0
 6679-1	Dark Shark	1991	Town / Classic Town	83	2
@@ -15500,7 +15512,7 @@ code	nom	annee	theme	pieces	figurines
 76461-1	Cornish Pixie	2026	Harry Potter	320	0
 76462-1	Hogwarts House Crest	2026	Harry Potter	545	0
 76463-1	Hogwarts Castle: Hospital Wing	2026	Harry Potter	909	7
-76464-1	Cauldron: Secret Potions Classroom	2026	Harry Potter	661	2
+76464-1	Cauldron: Secret Potions Classroom	2026	Harry Potter	653	2
 76466-1	Sorcerer's Stone – Collectors' Edition	2026	Harry Potter	1571	3
 76467-1	Luna Lovegood's House	2026	Harry Potter	764	5
 76469-1	Dobby the Free Elf	2026	Harry Potter	379	0
@@ -17877,7 +17889,7 @@ code	nom	annee	theme	pieces	figurines
 910062-1	Alchemist's Shop	2026	BrickLink Designer Program	2319	9
 910063-1	W.A.L.T.	2026	BrickLink Designer Program	766	0
 910064-1	Dustmark Keep	2026	BrickLink Designer Program	3960	20
-910065-1	Coconut Cape	2026	BrickLink Designer Program	2387	9
+910065-1	Coconut Cape	2026	BrickLink Designer Program	2388	9
 910066-1	Brick Railroad Locomotive	2026	BrickLink Designer Program	1348	1
 910067-1	Hot Air Balloon	2026	BrickLink Designer Program	883	1
 910068-1	University of Science	2026	BrickLink Designer Program	3982	18
@@ -18673,6 +18685,7 @@ code	nom	annee	theme	pieces	figurines
 9780545917278-1	Star Wars: Epic Space Adventures	2016	Books / Activity Books with LEGO Parts	4	1
 9780545925426-1	Star Wars: The Official Stormtrooper Training Manual	2018	Books / Activity Books with LEGO Parts	9	1
 9780545927314-1	City: Space Adventures!	2015	Books / Activity Books with LEGO Parts	11	1
+9780593958957-1	Marvel: Read. Build. Create	2024	Books / Non-fiction Books	5	1
 9780723270508-1	City: Police on the Trail	2013	Books / Activity Books with LEGO Parts	12	1
 9780723270515-1	City: Forest Fire Brigade	2013	Books / Activity Books with LEGO Parts	12	1
 9780723270522-1	City: Meteor Shower - Activity Book	2013	Books / Activity Books with LEGO Parts	15	2
@@ -18975,6 +18988,12 @@ code	nom	annee	theme	pieces	figurines
 9788325347192-1	Star Wars: W służbie Imperium	2025	Books / Activity Books with LEGO Parts	5	1
 9788325347208-1	Harry Potter: Playtime Companions	2025	Books / Activity Books with LEGO Parts	7	1
 9788325347215-1	Ninjago: Dragons Rising: The Heat is On	2025	Books / Activity Books with LEGO Parts	10	1
+9788325348380-1	Ninjago: Dragons Rising: Time to Play	2025	Books / Activity Books with LEGO Parts	16	1
+9788325348397-1	Harry Potter: Time to Play!	2025	Books / Activity Books with LEGO Parts	8	1
+9788325348403-1	DC Comics Super Heroes: Time to Play	2025	Books / Activity Books with LEGO Parts	5	1
+9788325348410-1	Friends: Time to Play	2025	Books / Activity Books with LEGO Parts	6	1
+9788325348434-1	DREAMZzz: Time to Play	2025	Books / Activity Books with LEGO Parts	11	1
+9788325348441-1	City: Time to Play	2025	Books / Activity Books with LEGO Parts	6	1
 9788325349042-1	Falcon: Droga do Kapitana Ameryki	2026	Books / Activity Books with LEGO Parts	32	1
 9788828795346-1	Harry Potter: Avventure a Hogwarts	2026	Books / Activity Books with LEGO Parts	6	1
 9789-2	City Sights Challenge Kit	2002	FIRST LEGO League	1016	0
@@ -18993,6 +19012,9 @@ code	nom	annee	theme	pieces	figurines
 979760-1	Mars Exploration	2003	Educational and Dacta / Mindstorms	810	0
 9798-1	NXT Rechargeable Battery	2006	Mindstorms / NXT	1	0
 9798217121762-1	Minecraft: The End Adventure: Search & Find Sticker Activity	2026	Books / Activity Books with LEGO Parts	7	1
+9798217311316-1	Marvel: Read. Build. Create. (2026 Edition)	2026	Books / Non-fiction Books	5	1
+9798217311330-1	Star Wars: Read. Build. Create. (2026 Edition)	2026	Books / Non-fiction Books	8	2
+9798217311361-1	Harry Potter: Read. Build. Create. (2026 Edition)	2026	Books / Non-fiction Books	6	1
 9799-1	Sensor Adaptor for Mindstorms NXT to Vernier	2008	Mindstorms / NXT	1	0
 980-1	23 Sloping Bricks, including Roof Peak Bricks, Red	1969	System / Supplemental	23	0
 980-2	23 Sloping Bricks, including Roof Peak Bricks, Blue	1969	System / Supplemental	23	0
@@ -19177,6 +19199,7 @@ BARRA-1	I [Heart] LEGO Store Barra Shopping Tile	2024	LEGO Brand Store	1	0
 BATTERSEA-1	Battersea Power Station	2023	LEGO Brand Store	45	0
 BEACHWOOD-1	LEGO Store Grand Opening Exclusive Set, Beachwood Place, Beachwood, OH	2011	LEGO Brand Store	15	3
 BEIJING-1	LEGO Flagship Store (Wangfujing, Beijing) - Brick	2020	LEGO Brand Store	1	0
+BEIJING-2	Beijing Tile with Red Dragon Minifig on Card	2019	Promotional	1	0
 BEIJINGSTANDEE-1	I ❤️ Beijing Standee	2019	LEGO Brand Store	29	1
 BELLE-1	Belle's Castle	2016	Disney / Disney Princess	72	0
 BERLIN-1	LEGO Store Grand Opening Exclusive Set, Berlin, Germany	2009	LEGO Brand Store	69	0
@@ -19326,10 +19349,10 @@ DATABASE-2015	2015 - Unused Parts Database Set	2015	Other / Database Sets	58	0
 DATABASE-2016	2016 - Unused Parts Database Set	2016	Other / Database Sets	40	0
 DATABASE-2017	2017 - Unused Parts Database Set	2017	Other / Database Sets	45	0
 DATABASE-2018	2018 - Unused Parts Database Set	2018	Other / Database Sets	63	0
-DATABASE-2019	2019 - Unused Parts Database Set	2019	Other / Database Sets	46	0
+DATABASE-2019	2019 - Unused Parts Database Set	2019	Other / Database Sets	45	0
 DATABASE-2020	2020 - Unused Parts Database Set	2020	Other / Database Sets	28	0
 DATABASE-2021	2021 - Unused Parts Database Set	2021	Other / Database Sets	38	0
-DATABASE-2022	2022 - Unused Parts Database Set	2022	Other / Database Sets	73	0
+DATABASE-2022	2022 - Unused Parts Database Set	2022	Other / Database Sets	75	0
 DATABASE-2023	2023 - Unused Parts Database Set	2023	Other / Database Sets	55	0
 DATABASE-2024	2024 - Unused Parts Database Set	2024	Other / Database Sets	38	0
 DATABASE-2025	2025 - Unused Parts Database Set	2025	Other / Database Sets	27	0
@@ -19600,6 +19623,7 @@ L0002213-1	Kai vs. Rox	2026	Ninjago	13	2
 L0002214-1	Jay and Mutation Monster	2026	Ninjago	24	2
 L0002215-1	Nya and Grimfax	2026	Ninjago	20	2
 L0002216-1	Zane and Loyalist Leader	2026	Ninjago	18	2
+L0002217-1	Lloyd and Garmadon	2026	Ninjago	15	2
 L0002220-1	Police on Snowmobile	2026	City / Police	32	1
 L0002221-1	Construction Worker	2026	City / Construction	25	1
 L0002222-1	Stunt Rider with Motorcycle	2026	City / Traffic	14	1
@@ -19633,6 +19657,7 @@ L0002252-1	Space Sentinel, Enderman and Endermite	2026	Minecraft	24	2
 L0002253-1	Parrot Handler with Skeleton, Skeleton Spawner and Dungeon	2026	Minecraft	24	2
 L0002254-1	Hero, Zombie and TNT Launcher	2026	Minecraft	24	2
 L0002256-1	Hero with Chest and Endermite	2026	Minecraft	14	1
+L0002258-1	Hero and Snow Golem	2026	Minecraft	29	2
 L0002260-1	Magma Cube	2026	Minecraft	39	1
 L0002261-1	Raptor and Volcano	2026	Jurassic World	28	0
 L0002262-1	Raptor in Enclosure	2026	Jurassic World	16	0
@@ -19653,6 +19678,7 @@ L0002284-1	Anti-Venom	2026	Super Heroes Marvel / Spider-Man	10	1
 L0002285-1	Spider-Man	2026	Super Heroes Marvel / Spider-Man	7	1
 L0002285-2	Spider-Man [Mask Tin]	2026	Super Heroes Marvel / Spider-Man	7	1
 L0002286-1	Hobgoblin	2026	Super Heroes Marvel / Spider-Man	18	1
+L0002287-1	Miles Morales and Spider-Woman	2026	Super Heroes Marvel / Spider-Man	8	2
 L0002288-1	Mateo	2026	Dreamzzz	11	1
 L0002290-1	Submarine	2025	Technic	70	0
 L0002291-1	Super Sports Car	2026	Technic	79	0
@@ -19739,7 +19765,7 @@ LORDBUSINESS-1	Lord Business	2014	The LEGO Movie	5	1
 LOTRSWORD-1	Sword	2012	The Hobbit and Lord of the Rings / The Lord of the Rings	31	0
 LOVELOCK-1	Love Lock	2024	Seasonal / Valentine	35	0
 LUKE-1	Luke Skywalker	2019	Star Wars	87	0
-LWP-15	LEGO World Denmark Puzzle Promo 2022	2022	Promotional	9	0
+LWP-15	LEGO World Denmark Puzzle Promo 2022	2022	Promotional	7	0
 LWP01-1	LEGO World Denmark Puzzle Promo	2009	Promotional	7	0
 LWP02-1	LEGO World Zwolle Puzzle Promo 2009	2009	Promotional	7	0
 LWP03-1	LEGO World Denmark Puzzle Promo 2010	2010	Promotional	7	0
