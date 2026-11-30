@@ -1,4 +1,4 @@
-#date 2026-11-29
+#date 2026-11-30
 set	figurine	quantite	nom	bricklink	ressemblance
 0003977811-1	fig-001926	1	Kai (Legacy)	njo0492	0.85
 0011-2	fig-000225	1	Policeman, Black Suit with Pocket and Badge, White Hat (3626a Head)	cop001	0.48
@@ -16288,6 +16288,7 @@ set	figurine	quantite	nom	bricklink	ressemblance
 75340-1	fig-013050	1	Astromech Droid, R2-D2, Red Holiday Sweater	sw1241	0.91
 75340-1	fig-013052	1	C-3PO, Blue Holiday Sweater	sw1238	0.88
 75340-1	fig-013054	1	Darth Vader, Vest with Sunset and Palm Tree Silhouettes	sw1239	0.56
+75340-1	fig-016260	1	GNK Power Droid (Gonk), Santa	sw1240	0.75
 75341-1	fig-001939	1	Luke Skywalker, White Robe, White Legs, No Cheek Lines	sw1198	0.75
 75341-1	fig-012591	1	C-3PO, Dual Molded Leg	sw1209	0.87
 75342-1	fig-002330	2	Battle Droid, One Bent Arm, One Straight Arm	sw1447	0.58
@@ -23186,6 +23187,37 @@ BORDEAUX-1	fig-010806	1	Chef, White Torso, Red Legs, Black Hair	twn187	0.67
 BORDEAUX-1	fig-010807	1	Kid, Blue Torso, Dark Red Legs, Tan Hair	cty0705	0.45
 BORDEAUX-1	fig-010808	1	White Torso, White Legs, Medium Nougat Hair	cty0706	0.51
 BYCOT-1	fig-017621	1	Build Your City of Tomorrow	gen115	0.74
+Build-a-Mini-2021	fig-011243	1	Bow Tie Bear	hol240	0.94
+Build-a-Mini-2021	fig-011289	1	Pug Costume Guy	col378	0.9
+Build-a-Mini-2022	fig-018331	1	Witch	hp502	0.85
+Build-a-Mini-2022	fig-018332	1	Jack-'o-Lantern Scarecrow Suit Guy	hol303	0.96
+Build-a-Mini-2022	fig-018333	1	Birthday Brick Suit Girl	hol298	0.95
+Build-a-Mini-2022	fig-018334	1	Chocolate Cake Suit Guy	hol296	0.95
+Build-a-Mini-2022	fig-018335	1	Chicken Suit Boy	hol299	0.94
+Build-a-Mini-2022	fig-018336	1	Birthday Clown	hol297	0.92
+Build-a-Mini-2022	fig-018337	1	Bat Suit Boy	hol302	0.94
+Build-a-Mini-2022	fig-018338	1	La Catrina	hol304	0.92
+Build-a-Mini-2022	fig-018339	1	Fairy Girl	hol300	0.92
+Build-a-Mini-2023	fig-018340	1	Clown Kid	njo0838	0.41
+Build-a-Mini-2025	fig-018323	1	Ghost Lady	hol398	0.92
+Build-a-Mini-2025	fig-018324	1	Mummy Costume Fan	hol396	0.48
+Build-a-Mini-2025	fig-018326	1	Santa, Gold	hol400	0.88
+Build-a-Mini-2025	fig-018327	1	Elf, Green/Lime Sweater	hol399	0.92
+Build-a-Mini-2025	fig-018328	1	Mrs. Claus, Red Skirt	hol376	0.92
+Build-a-Mini-2025	fig-018329	1	Witch Girl	hol397	0.92
+Build-a-Mini-2026	fig-018307	1	Mrs. Claus, Gold	hol376	0.63
+Build-a-Mini-2026	fig-018308	1	Christmas Tree Costume Fan	cty1934	0.47
+Build-a-Mini-2026	fig-018309	1	Frankenstein's Monster	hol435	0.86
+Build-a-Mini-2026	fig-018310	1	Zombie, Dark Red Dress	hol434	0.76
+Build-a-Mini-2026	fig-018311	1	Young Lloyd ZX	njo1064	0.94
+Build-a-Mini-2026	fig-018312	1	Young Sora	njo1062	0.92
+Build-a-Mini-2026	fig-018314	1	Young Arin	njo1063	0.92
+Build-a-Mini-2026	fig-018315	1	Mystake, Oni	njo1060	0.88
+Build-a-Mini-2026	fig-018316	1	Werewolf Costume Fan	hol436	0.94
+Build-a-Mini-2026	fig-018318	1	Nya, Bright Light Blue Kimono	njo1059	0.93
+Build-a-Mini-2026	fig-018320	1	Dareth, Reddish Brown Robe	njo1061	0.89
+Build-a-Mini-2026	fig-018322	1	P.I.X.A.L., Dark Purple	njo1058	0.67
+Build-a-Mini-2026	fig-018330	1	Pink Reindeer Costume Fan	col472	0.4
 CELEB2015-1	fig-001408	1	C-3PO, Pearl Gold, Colorful Wires, Plain Legs	sw0700	0.79
 CELEBVI-1	fig-001228	1	Boba Fett, Balaclava Head	sw0431	1.0
 CITYBOOK-1	fig-011559	1	Astronaut, Gold Visor, Goatee Beard	cty1755	0.6
