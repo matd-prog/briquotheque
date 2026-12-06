@@ -1,4 +1,4 @@
-#date 2026-12-05
+#date 2026-12-06
 type	code	bricklink	ressemblance	nom	theme	annee	image	vu_le	sets
 figurine	fig-018342		0.46	Criminal, White Torso, Orange Legs, Dark Bluish Gray Hat	City / Police	2026	https://cdn.rebrickable.com/media/sets/fig-018342.jpg	2026-12-03	L0002229-1
 figurine	fig-018341		0.48	Police Officer, Bright Light Blue Torso, Dark Blue Legs, Dark Blue Cap	City / Police	2026	https://cdn.rebrickable.com/media/sets/fig-018341.jpg	2026-12-03	L0002229-1
@@ -1805,6 +1805,8 @@ objet	10018250-1	10018250		Red Tile 1x1 Jibbitz	Gear	2026	https://cdn.rebrickabl
 objet	10018249-1	10018249		Spaceship Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10018249-1.jpg		
 objet	10018248-1	10018248		Red Tile 2x2 Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10018248-1.jpg		
 objet	10018247-1	10018247		Castle Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10018247-1.jpg		
+set	L0002243-1	L0002243-1		Sandcrawler	Star Wars	2026	https://cdn.rebrickable.com/media/sets/l0002243-1.jpg	2026-12-06	
+set	40904-1	40904-1		Festive Gingerbread Lantern	Creator	2026	https://cdn.rebrickable.com/media/sets/40904-1.jpg	2026-12-06	
 set	42248-1	42248-1		Ferrari F80	Technic	2027	https://cdn.rebrickable.com/media/sets/42248-1.jpg	2026-12-05	
 set	BRICKCON-1	BRICKCON-1		Pokéball	Promotional	2026	https://cdn.rebrickable.com/media/sets/brickcon-1.jpg	2026-12-05	
 set	60519-1	60519-1		Ice Cream Truck	City	2027	https://cdn.rebrickable.com/media/sets/60519-1.jpg	2026-12-04	
@@ -1828,8 +1830,8 @@ set	71055-14	71055-14		F1 Collectible Race Cars Series 2 - Sealed Box	Collectibl
 set	71055-0	71055-0		F1 Collectible Race Cars Series 2 - Random Box	Collectible Minifigures / Formula 1 Series 2	2027	https://cdn.rebrickable.com/media/sets/71055-0.jpg	2026-12-03	
 set	71054-14	71054-14		Series 30 - Sealed Box	Collectible Minifigures / Series 30 Minifigures	2027	https://cdn.rebrickable.com/media/sets/71054-14.jpg	2026-12-03	
 set	71054-0	71054-0		Series 30 - Random Box	Collectible Minifigures / Series 30 Minifigures	2027	https://cdn.rebrickable.com/media/sets/71054-0.jpg	2026-12-03	
-set	67022-1	67022-1		Spider-Man 3 Logo: 2in1	Super Heroes Marvel	2027	https://cdn.rebrickable.com/media/sets/67022-1.jpg	2026-12-03	
-set	67004-1	67004-1		Epic Battle: Spider-Man vs Green Goblin	Super Heroes Marvel	2027	https://cdn.rebrickable.com/media/sets/67004-1.jpg	2026-12-03	
+set	67022-1	67022-1		Spider-Man 3 Logo: 2in1	Super Heroes Marvel / Spider-Man	2027	https://cdn.rebrickable.com/media/sets/67022-1.jpg	2026-12-03	
+set	67004-1	67004-1		Epic Battle: Spider-Man vs Green Goblin	Super Heroes Marvel / Spider-Man	2027	https://cdn.rebrickable.com/media/sets/67004-1.jpg	2026-12-03	
 set	67002-1	67002-1		Scarlet Spider Mech vs. Lasher	Super Heroes Marvel / Spider-Man	2027	https://cdn.rebrickable.com/media/sets/67002-1.jpg	2026-12-03	
 set	67001-1	67001-1		Spider-Man vs. Demogoblin	Super Heroes Marvel / Spider-Man	2027	https://cdn.rebrickable.com/media/sets/67001-1.jpg	2026-12-03	
 set	60541-1	60541-1		Fire, Police & Construction Parade Truck	City	2027	https://cdn.rebrickable.com/media/sets/60541-1.jpg	2026-12-03	
@@ -2386,7 +2388,7 @@ set	66834-1	66834-1		Friendship Celebration Gift Set	Friends	2026	https://cdn.re
 set	66833-1	66833-1		Adventure Worlds Gift Set	Minecraft	2026	https://cdn.rebrickable.com/media/sets/66833-1.jpg		
 set	66832-1	66832-1		Action Vehicles Gift Set	Creator / Creator 3-in-1	2026	https://cdn.rebrickable.com/media/sets/66832-1.jpg		
 set	66823-1	66823-1		Cristiano Ronaldo-CR7 Collectors Set	Editions	2026	https://cdn.rebrickable.com/media/sets/66823-1.jpg		
-set	66822-1	66822-1		Haunted Halloween Set	Creator	2026	https://cdn.rebrickable.com/media/sets/66822-1.jpg		
+set	66822-1	66822-1		Haunted Halloween Set	Seasonal / Halloween	2026	https://cdn.rebrickable.com/media/sets/66822-1.jpg		
 set	66821-1	66821-1		Star Wars: Trooper & Droid Battle Pack	Star Wars	2026	https://cdn.rebrickable.com/media/sets/66821-1.jpg		
 set	66820-1	66820-1		Hogwarts Crest and Dobby Collector's Set	Harry Potter	2026	https://cdn.rebrickable.com/media/sets/66820-1.jpg		
 set	66818-1	66818-1		Lionel Messi – Collector's Set	Editions	2026	https://cdn.rebrickable.com/media/sets/66818-1.jpg		

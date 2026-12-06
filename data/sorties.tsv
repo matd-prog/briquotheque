@@ -1,4 +1,4 @@
-#date 2026-12-05
+#date 2026-12-06
 code	nom	theme	sous_theme	annee	sortie	fin	pieces	figurines	image
 21064-1	Paris - City of Love	Architecture	Iconic Landmarks	2026	2026-01-01	2028-12-31	958		https://images.brickset.com/sets/images/21064-1.jpg
 31218-1	Japanese Cherry Blossom Landscape	Art	Paintings	2026	2026-01-01	2028-12-31	1892		https://images.brickset.com/sets/images/31218-1.jpg
@@ -752,9 +752,12 @@ L0002296-1	Snowmobile	Technic	Magazine Gift	2026	2026-12-31		80		https://images.
 80123-1	Spring Festival Voyage	Seasonal	Chinese Traditional Festival	2027	2027-01-01		1529		https://images.brickset.com/sets/images/80123-1.jpg
 77280-1	Lamborghini Fenomeno	Speed Champions	Lamborghini	2027	2027-01-01		280		https://images.brickset.com/sets/images/77280-1.jpg
 30749-1	Boba Fett's Starship	Star Wars	Episode V	2027	2027-01-01		78		https://images.brickset.com/sets/images/30749-1.jpg
+75463-1	Luke Skywalker's X-wing Microfighter	Star Wars	Microfighters	2027	2027-01-01		120		https://images.brickset.com/sets/images/75463-1.jpg
+75464-1	Anakin Skywalker's Jedi Starfighter	Star Wars	The Clone Wars	2027	2027-01-01		160		https://images.brickset.com/sets/images/75464-1.jpg
 75466-1	Darth Vader 2 in 1 Wall Art	Star Wars	Miscellaneous	2027	2027-01-01		628		https://images.brickset.com/sets/images/75466-1.jpg
 75467-1	A New Hope Movie Poster	Star Wars	Episode IV	2027	2027-01-01		3209		https://images.brickset.com/sets/images/75467-1.jpg
 75470-1	Mustafar Duel	Star Wars	Episode III	2027	2027-01-01		372		https://images.brickset.com/sets/images/75470-1.jpg
+75476-1	Endor Battle Pack	Star Wars	Episode VI	2027	2027-01-01		168		https://images.brickset.com/sets/images/75476-1.jpg
 75478-1	Rebel Y-wing Starfighter	Star Wars	Episode IV	2027	2027-01-01		676		https://images.brickset.com/sets/images/75478-1.jpg
 75480-1	Duel on Bespin	Star Wars	Episode V	2027	2027-01-01		718		https://images.brickset.com/sets/images/75480-1.jpg
 75482-1	Up-Scaled Luke Skywalker Minifigure	Star Wars	Up-Scaled Minifigure	2027	2027-01-01		981		https://images.brickset.com/sets/images/75482-1.jpg
@@ -794,6 +797,7 @@ MINIF80-1	Mini Ferrari F80	Promotional	LEGO brand stores	2027	2027-01-13	2027-01
 42249-1	Monster Jam Grave Digger Wheelie	Technic	Monster Jam	2027	2027-03-01		410		https://images.brickset.com/sets/images/42249-1.jpg
 42250-1	BMW M 1000 RR	Technic	Licensed	2027	2027-03-01		675		https://images.brickset.com/sets/images/42250-1.jpg
 72119-1	LEGO SMART Play: Extra SMART Brick	SMART Play		2027	2027-04-01		1		
+ISBN9780241846001-1	LEGO Disney Visual Dictionary	Books	Dorling Kindersley	2027	2027-09-02		3		https://images.brickset.com/sets/images/ISBN9780241846001-1.jpg
 5010353-1	Desk Pets – Corgi	Books	Ameet	2026			55		https://images.brickset.com/sets/images/5010353-1.jpg
 5010354-1	Desk Pets – Pig	Books	Ameet	2026			43		https://images.brickset.com/sets/images/5010354-1.jpg
 5011178-1	Botanicals Colouring Book	Books	LEGO	2026					https://images.brickset.com/sets/images/5011178-1.jpg
@@ -816,6 +820,7 @@ ISBN9781837251957-1	Tiny Pets: Corgi	Books	Buster Books	2026					https://images.
 ISBN9781837251964-1	Tiny Pets: Pig	Books	Buster Books	2026					https://images.brickset.com/sets/images/ISBN9781837251964-1.jpg
 ISBN9781837252121-1	Tiny Pets: Koala	Books	Buster Books	2026					https://images.brickset.com/sets/images/ISBN9781837252121-1.jpg
 ISBN9781837252138-1	Tiny Pets: Panda	Books	Buster Books	2026					https://images.brickset.com/sets/images/ISBN9781837252138-1.jpg
+ISBN9781837252855-1	LEGO Star Wars: Celebrate the Galaxy – 50 Years of Star Wars History Reimagined in LEGO Form	Books	Buster Books	2027			2		
 ISBN9781971175010-1	The LEGO Parts Guide	Books	Brick Architect	2026					https://images.brickset.com/sets/images/ISBN9781971175010-1.jpg
 WORLDBUILDER-1	LEGO City: World Builder	Books	Dorling Kindersley	2026			129		https://images.brickset.com/sets/images/WORLDBUILDER-1.jpg
 6614216-1	Micro Cactus	Botanicals	Promotional	2026			39		https://images.brickset.com/sets/images/6614216-1.jpg
@@ -873,15 +878,15 @@ L0002325-1	Batman with Jetpack	DC Comics Super Heroes	Magazine Gift	2026			13		h
 43332-1	Zootopia's Judy & Nick	Disney	Zootopia	2027			560		https://images.brickset.com/sets/images/43332-1.jpg
 43340-1	Disney and Pixar Sulley, Mike & Boo Set	Disney	Monsters, Inc.	2027			1052		https://images.brickset.com/sets/images/43340-1.jpg
 L0002288-1	Mateo	Dreamzzz	Magazine Gift	2026			11	1	https://images.brickset.com/sets/images/L0002288-1.jpg
-11088-1	Princess Belle in the Enchanted Castle	Duplo		2026			40		https://images.brickset.com/sets/images/11088-1.jpg
-11091-1	Baby Farm Animal Nursery	Duplo		2026			15		https://images.brickset.com/sets/images/11091-1.jpg
-11092-1	Fire Station and Fire Truck with Ladder	Duplo		2026			80		https://images.brickset.com/sets/images/11092-1.jpg
-11093-1	F1 LEGO Racing F1 ACADEMY Race Cars	Duplo		2026			25		https://images.brickset.com/sets/images/11093-1.jpg
-11094-1	Farm Animals at the Barn with Tractor	Duplo		2026			47		https://images.brickset.com/sets/images/11094-1.jpg
-11096-1	3 in 1 Wild Animals with Babies	Duplo		2026			61		https://images.brickset.com/sets/images/11096-1.jpg
-11098-1	Hopsy Stacking Counting Tower	Duplo		2026			21		https://images.brickset.com/sets/images/11098-1.jpg
-11100-1	Bath Time Fun Animals in Floating Rings	Duplo		2026			16		https://images.brickset.com/sets/images/11100-1.jpg
-11102-1	Airport First Time Flying on an Airplane	Duplo		2026			23		https://images.brickset.com/sets/images/11102-1.jpg
+11088-1	Princess Belle in the Enchanted Castle	Duplo		2027			40		https://images.brickset.com/sets/images/11088-1.jpg
+11091-1	Baby Farm Animal Nursery	Duplo		2027			15		https://images.brickset.com/sets/images/11091-1.jpg
+11092-1	Fire Station and Fire Truck with Ladder	Duplo		2027			80		https://images.brickset.com/sets/images/11092-1.jpg
+11093-1	F1 LEGO Racing F1 ACADEMY Race Cars	Duplo		2027			25		https://images.brickset.com/sets/images/11093-1.jpg
+11094-1	Farm Animals at the Barn with Tractor	Duplo		2027			47		https://images.brickset.com/sets/images/11094-1.jpg
+11096-1	3 in 1 Wild Animals with Babies	Duplo		2027			61		https://images.brickset.com/sets/images/11096-1.jpg
+11098-1	Hopsy Stacking Counting Tower	Duplo		2027			21		https://images.brickset.com/sets/images/11098-1.jpg
+11100-1	Bath Time Fun Animals in Floating Rings	Duplo		2027			16		https://images.brickset.com/sets/images/11100-1.jpg
+11102-1	Airport First Time Flying on an Airplane	Duplo		2027			23		https://images.brickset.com/sets/images/11102-1.jpg
 30737-1	My Cute Yellow Duck	Duplo	My First	2027			8		https://images.brickset.com/sets/images/30737-1.jpg
 LANDDUCK-1	M&T Land Duck	Duplo		2026			6		https://images.brickset.com/sets/images/LANDDUCK-1.jpg
 PONDDUCK-1	M&T Pond Duck	Duplo		2026			7		https://images.brickset.com/sets/images/PONDDUCK-1.jpg
@@ -1082,8 +1087,7 @@ SWSTICKERS-1	Star Wars Target Stickers	Gear	Stickers	2026					https://images.bri
 122506-1	Raptor Breakout	Jurassic World	Magazine Gift	2026			13		https://images.brickset.com/sets/images/122506-1.jpg
 122507-1	Raptor Feeding	Jurassic World	Magazine Gift	2026			21	1	https://images.brickset.com/sets/images/122507-1.jpg
 122509-1	Ranger with Laboratory	Jurassic World	Magazine Gift	2026			28	1	https://images.brickset.com/sets/images/122509-1.jpg
-951351-1	Guard and Raptor	Jurassic World	Magazine Gift	2026					
-L0002261-1	Raptor and Volcano	Jurassic World	Magazine Gift	2026					
+L0002261-1	Raptor and Volcano	Jurassic World	Magazine Gift	2026			28		https://images.brickset.com/sets/images/L0002261-1.jpg
 L0002262-1	Raptor in Enclosure	Jurassic World	Magazine Gift	2026			16		https://images.brickset.com/sets/images/L0002262-1.jpg
 11222-1	Spidey Monster Truck vs. Green Goblin	Marvel Super Heroes	Spidey and His Amazing Friends	2027			86		https://images.brickset.com/sets/images/11222-1.jpg
 11223-1	Spidey Helicopter, Hulk & Electro's Car	Marvel Super Heroes	Spidey and His Amazing Friends	2027			114		https://images.brickset.com/sets/images/11223-1.jpg
@@ -1126,8 +1130,8 @@ L0002260-1	Magma Cube	Minecraft	Magazine Gift	2026			39		https://images.brickset
 MCPIG-1	Minecraft M&T - Pig	Minecraft	Promotional	2026					https://images.brickset.com/sets/images/MCPIG-1.jpg
 12015-1	LEGO Christmas Ideas parts	Miscellaneous	Book Parts	2026			50		https://images.brickset.com/sets/images/12015-1.jpg
 4000049-1	Vintage LEGO Logo	Miscellaneous	LEGO Inside Tour Exclusive	2026			1614		https://images.brickset.com/sets/images/4000049-1.jpg
-4000050-1	LEGO Mexico Operations	Miscellaneous	LEGO internal	2026					
-4002026-1	{Employee gift 2026}	Miscellaneous	Employee gift	2026			1004		
+4000050-1	LEGO Mexico Operations	Miscellaneous	LEGO internal	2026			545		https://images.brickset.com/sets/images/4000050-1.jpg
+4002026-1	{Employee gift 2026}	Miscellaneous	Employee gift	2026			1176		
 5010057-1	Emmy Award	Miscellaneous		2026			101		https://images.brickset.com/sets/images/5010057-1.jpg
 EG00173-1	White Road Bike parts	Miscellaneous	Pick a Brick parts pack	2026			261		https://images.brickset.com/sets/images/EG00173-1.jpg
 112601-1	Lloyd vs. Dragonian Warrior	Ninjago	Magazine Gift	2026			14	2	https://images.brickset.com/sets/images/112601-1.jpg
@@ -1250,9 +1254,6 @@ WEBGOAL-1	Web Goal Challenge	Promotional	Miscellaneous	2026					https://images.b
 80118-1	Fortune Firecracker	Seasonal	Chinese Traditional Festival	2026			1039	6	https://images.brickset.com/sets/images/80118-1.jpg
 80119-1	Galloping Horse Canvas	Seasonal	Chinese Traditional Festival	2026			1650	2	https://images.brickset.com/sets/images/80119-1.jpg
 5010391-1	Bo Katan	Star Wars	Promotional	2026			133		https://images.brickset.com/sets/images/5010391-1.jpg
-75463-1	Luke Skywalker's X-wing Microfighter	Star Wars	Microfighters	2027			120		https://images.brickset.com/sets/images/75463-1.jpg
-75464-1	Anakin Skywalker's Jedi Starfighter	Star Wars	Episode III	2027			160		https://images.brickset.com/sets/images/75464-1.jpg
-75476-1	Endor Battle Pack	Star Wars	Episode VI	2027			168		https://images.brickset.com/sets/images/75476-1.jpg
 L0002232-1	Night Trooper	Star Wars	Magazine Gift	2026			5	1	https://images.brickset.com/sets/images/L0002232-1.jpg
 L0002233-1	Phase 2 Clone Pilot	Star Wars	Magazine Gift	2026			5	1	https://images.brickset.com/sets/images/L0002233-1.jpg
 L0002234-1	Anakin Skywalker	Star Wars	Magazine Gift	2026			6	1	https://images.brickset.com/sets/images/L0002234-1.jpg
