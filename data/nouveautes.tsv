@@ -1,4 +1,4 @@
-#date 2026-12-06
+#date 2026-12-07
 type	code	bricklink	ressemblance	nom	theme	annee	image	vu_le	sets
 figurine	fig-018342		0.46	Criminal, White Torso, Orange Legs, Dark Bluish Gray Hat	City / Police	2026	https://cdn.rebrickable.com/media/sets/fig-018342.jpg	2026-12-03	L0002229-1
 figurine	fig-018341		0.48	Police Officer, Bright Light Blue Torso, Dark Blue Legs, Dark Blue Cap	City / Police	2026	https://cdn.rebrickable.com/media/sets/fig-018341.jpg	2026-12-03	L0002229-1
@@ -1805,11 +1805,14 @@ objet	10018250-1	10018250		Red Tile 1x1 Jibbitz	Gear	2026	https://cdn.rebrickabl
 objet	10018249-1	10018249		Spaceship Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10018249-1.jpg		
 objet	10018248-1	10018248		Red Tile 2x2 Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10018248-1.jpg		
 objet	10018247-1	10018247		Castle Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10018247-1.jpg		
+set	42243-10	42243-10		Mighty Machines Series 1 - Sealed Box	Technic	2027	https://cdn.rebrickable.com/media/sets/42243-10.jpg	2026-12-07	
+set	BRICKCON-2	BRICKCON-2		Premier Ball	Promotional	2026	https://cdn.rebrickable.com/media/sets/brickcon-2.jpg	2026-12-07	
+set	4000050-1	4000050-1		LEGO Operaciones de México	LEGO Exclusive	2026	https://cdn.rebrickable.com/media/sets/4000050-1.jpg	2026-12-07	
 set	L0002243-1	L0002243-1		Sandcrawler	Star Wars	2026	https://cdn.rebrickable.com/media/sets/l0002243-1.jpg	2026-12-06	
 set	40904-1	40904-1		Festive Gingerbread Lantern	Creator	2026	https://cdn.rebrickable.com/media/sets/40904-1.jpg	2026-12-06	
 set	42248-1	42248-1		Ferrari F80	Technic	2027	https://cdn.rebrickable.com/media/sets/42248-1.jpg	2026-12-05	
 set	BRICKCON-1	BRICKCON-1		Pokéball	Promotional	2026	https://cdn.rebrickable.com/media/sets/brickcon-1.jpg	2026-12-05	
-set	60519-1	60519-1		Ice Cream Truck	City	2027	https://cdn.rebrickable.com/media/sets/60519-1.jpg	2026-12-04	
+set	60519-1	60519-1		Ice Cream Truck	City / Traffic	2027	https://cdn.rebrickable.com/media/sets/60519-1.jpg	2026-12-04	
 set	77280-1	77280-1		Lamborghini Fenomeno Super Sports Car	Speed Champions	2027	https://cdn.rebrickable.com/media/sets/77280-1.jpg	2026-12-03	
 set	76483-1	76483-1		First Year at Hogwarts Castle	Harry Potter	2027	https://cdn.rebrickable.com/media/sets/76483-1.jpg	2026-12-03	
 set	76479-1	76479-1		Harry Meets Dobby	Harry Potter	2027	https://cdn.rebrickable.com/media/sets/76479-1.jpg	2026-12-03	
@@ -1834,25 +1837,25 @@ set	67022-1	67022-1		Spider-Man 3 Logo: 2in1	Super Heroes Marvel / Spider-Man	20
 set	67004-1	67004-1		Epic Battle: Spider-Man vs Green Goblin	Super Heroes Marvel / Spider-Man	2027	https://cdn.rebrickable.com/media/sets/67004-1.jpg	2026-12-03	
 set	67002-1	67002-1		Scarlet Spider Mech vs. Lasher	Super Heroes Marvel / Spider-Man	2027	https://cdn.rebrickable.com/media/sets/67002-1.jpg	2026-12-03	
 set	67001-1	67001-1		Spider-Man vs. Demogoblin	Super Heroes Marvel / Spider-Man	2027	https://cdn.rebrickable.com/media/sets/67001-1.jpg	2026-12-03	
-set	60541-1	60541-1		Fire, Police & Construction Parade Truck	City	2027	https://cdn.rebrickable.com/media/sets/60541-1.jpg	2026-12-03	
-set	60539-1	60539-1		Interstellar Space Shuttle	City	2027	https://cdn.rebrickable.com/media/sets/60539-1.jpg	2026-12-03	
-set	60536-1	60536-1		High Speed Electric Passenger Train	City	2027	https://cdn.rebrickable.com/media/sets/60536-1.jpg	2026-12-03	
+set	60541-1	60541-1		Fire, Police & Construction Parade Truck	City / Traffic	2027	https://cdn.rebrickable.com/media/sets/60541-1.jpg	2026-12-03	
+set	60539-1	60539-1		Interstellar Space Shuttle	City / Space	2027	https://cdn.rebrickable.com/media/sets/60539-1.jpg	2026-12-03	
+set	60536-1	60536-1		High Speed Electric Passenger Train	City / Trains	2027	https://cdn.rebrickable.com/media/sets/60536-1.jpg	2026-12-03	
 set	60535-1	60535-1		Modular Police Station with Police Car	City	2027	https://cdn.rebrickable.com/media/sets/60535-1.jpg	2026-12-03	
-set	60534-1	60534-1		Police Truck & Undercover Police Car	City	2027	https://cdn.rebrickable.com/media/sets/60534-1.jpg	2026-12-03	
-set	60533-1	60533-1		Police Helicopter Prison Break	City	2027	https://cdn.rebrickable.com/media/sets/60533-1.jpg	2026-12-03	
-set	60532-1	60532-1		Police Car Chase	City	2027	https://cdn.rebrickable.com/media/sets/60532-1.jpg	2026-12-03	
+set	60534-1	60534-1		Police Truck & Undercover Police Car	City / Police	2027	https://cdn.rebrickable.com/media/sets/60534-1.jpg	2026-12-03	
+set	60533-1	60533-1		Police Helicopter Prison Break	City / Police	2027	https://cdn.rebrickable.com/media/sets/60533-1.jpg	2026-12-03	
+set	60532-1	60532-1		Police Car Chase	City / Police	2027	https://cdn.rebrickable.com/media/sets/60532-1.jpg	2026-12-03	
 set	60530-1	60530-1		F1 Driver with Mercedes-AMG Race Car	City	2027	https://cdn.rebrickable.com/media/sets/60530-1.jpg	2026-12-03	
 set	60528-1	60528-1		F1 Truck with RB22, VCARB & Haas F1 Race Cars	City	2027	https://cdn.rebrickable.com/media/sets/60528-1.jpg	2026-12-03	
 set	60527-1	60527-1		F1 Pit Wall & Williams & Aston Martin F1 Race Cars	City	2027	https://cdn.rebrickable.com/media/sets/60527-1.jpg	2026-12-03	
 set	60526-1	60526-1		F1 Alpine & Cadillac Race Cars	City	2027	https://cdn.rebrickable.com/media/sets/60526-1.jpg	2026-12-03	
 set	60521-1	60521-1		Race Car vs. Speed Boat	City	2027	https://cdn.rebrickable.com/media/sets/60521-1.jpg	2026-12-03	
-set	60520-1	60520-1		Panda Tour Bus	City	2027	https://cdn.rebrickable.com/media/sets/60520-1.jpg	2026-12-03	
-set	60518-1	60518-1		Off-Road Truck	City	2027	https://cdn.rebrickable.com/media/sets/60518-1.jpg	2026-12-03	
-set	60517-1	60517-1		Dump Truck, Bulldozer & Cement Mixer	City	2027	https://cdn.rebrickable.com/media/sets/60517-1.jpg	2026-12-03	
-set	60516-1	60516-1		Green Stunt Plane	City	2027	https://cdn.rebrickable.com/media/sets/60516-1.jpg	2026-12-03	
-set	60515-1	60515-1		Popcorn Tuk-Tuk	City	2027	https://cdn.rebrickable.com/media/sets/60515-1.jpg	2026-12-03	
-set	60514-1	60514-1		Rides - Garbage Recycling Truck	City	2027	https://cdn.rebrickable.com/media/sets/60514-1.jpg	2026-12-03	
-set	60513-1	60513-1		Rides - The LEGO Van	City	2027	https://cdn.rebrickable.com/media/sets/60513-1.jpg	2026-12-03	
+set	60520-1	60520-1		Panda Tour Bus	City / Traffic	2027	https://cdn.rebrickable.com/media/sets/60520-1.jpg	2026-12-03	
+set	60518-1	60518-1		Off-Road Truck	City / Off-Road	2027	https://cdn.rebrickable.com/media/sets/60518-1.jpg	2026-12-03	
+set	60517-1	60517-1		Dump Truck, Bulldozer & Cement Mixer	City / Construction	2027	https://cdn.rebrickable.com/media/sets/60517-1.jpg	2026-12-03	
+set	60516-1	60516-1		Green Stunt Plane	City / Airport	2027	https://cdn.rebrickable.com/media/sets/60516-1.jpg	2026-12-03	
+set	60515-1	60515-1		Popcorn Tuk-Tuk	City / Traffic	2027	https://cdn.rebrickable.com/media/sets/60515-1.jpg	2026-12-03	
+set	60514-1	60514-1		Rides - Garbage Recycling Truck	City / Traffic	2027	https://cdn.rebrickable.com/media/sets/60514-1.jpg	2026-12-03	
+set	60513-1	60513-1		Rides - The LEGO Van	City / Traffic	2027	https://cdn.rebrickable.com/media/sets/60513-1.jpg	2026-12-03	
 set	43340-1	43340-1		Sulley, Mike & Boo	Disney	2027	https://cdn.rebrickable.com/media/sets/43340-1.jpg	2026-12-03	
 set	43332-1	43332-1		Zootopia's Judy & Nick	Disney	2027	https://cdn.rebrickable.com/media/sets/43332-1.jpg	2026-12-03	
 set	43324-1	43324-1		Lady and the Tramp	Disney	2027	https://cdn.rebrickable.com/media/sets/43324-1.jpg	2026-12-03	

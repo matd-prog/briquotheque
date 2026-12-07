@@ -1,4 +1,4 @@
-#date 2026-12-06
+#date 2026-12-07
 code	nom	theme	sous_theme	annee	sortie	fin	pieces	figurines	image
 21064-1	Paris - City of Love	Architecture	Iconic Landmarks	2026	2026-01-01	2028-12-31	958		https://images.brickset.com/sets/images/21064-1.jpg
 31218-1	Japanese Cherry Blossom Landscape	Art	Paintings	2026	2026-01-01	2028-12-31	1892		https://images.brickset.com/sets/images/31218-1.jpg
@@ -475,7 +475,7 @@ ISBN9780241788059-1	LEGO Marvel: Secrets of the Avengers	Books	Dorling Kindersle
 ISBN9780241788080-1	LEGO DC Batman: Adventures in Gotham City	Books	Dorling Kindersley	2026	2026-07-02		5		https://images.brickset.com/sets/images/ISBN9780241788080-1.jpg
 ISBN9780241789926-1	LEGO Disney: Character Guide	Books	Dorling Kindersley	2026	2026-07-02		4		https://images.brickset.com/sets/images/ISBN9780241789926-1.jpg
 6614229-2	Ninjago Green Mask	Ninjago	Promotional	2026	2026-07-02		39		https://images.brickset.com/sets/images/GREENMASK-1.jpg
-40912-1	Sea Serpent	Ideas	Promotional	2026	2026-07-07	2026-12-31	241		https://images.brickset.com/sets/images/40912-1.jpg
+40912-1	Sea Serpent	Ideas	Promotional	2026	2026-07-07	2026-12-31	241	2	https://images.brickset.com/sets/images/40912-1.jpg
 77059-1	Timmy & Tommy's Fun Day Out	Animal Crossing	Sculptures	2026	2026-08-01	2027-07-31	513		https://images.brickset.com/sets/images/77059-1.jpg
 21067-1	Tower Bridge	Architecture	Landmark Series	2026	2026-08-01	2028-12-31	3745		https://images.brickset.com/sets/images/21067-1.jpg
 31221-1	Gustav Klimt - The Kiss	Art	Paintings	2026	2026-08-01	2028-12-31	4000		https://images.brickset.com/sets/images/31221-1.jpg
@@ -635,9 +635,9 @@ ISBN9780241789940-1	LEGO NINJAGO: Visual Dictionary, Updated Edition	Books	Dorli
 40889-1	Build, Paint and Play!	Ideas	Promotional	2026	2026-10-28	2026-12-31	158	1	https://images.brickset.com/sets/images/40889-1.jpg
 21065-1	Sagrada Família	Architecture	Landmark Series	2026	2026-11-01	2028-12-31	12060		https://images.brickset.com/sets/images/21065-1.jpg
 10371-1	Cosy Plants	Botanicals	Happy Plants	2026	2026-11-01		248		https://images.brickset.com/sets/images/10371-1.jpg
-910064-1	Dustmark Keep	BrickLink	Designer Program Series 8	2026	2026-11-01	2026-12-31	3960	1	https://images.brickset.com/sets/images/910064-1.jpg
-910066-1	Brick Railroad Locomotive	BrickLink	Designer Program Series 8	2026	2026-11-01	2026-12-31	1348		https://images.brickset.com/sets/images/910066-1.jpg
-910067-1	Hot Air Balloon	BrickLink	Designer Program Series 8	2026	2026-11-01	2026-12-31	883		https://images.brickset.com/sets/images/910067-1.jpg
+910064-1	Dustmark Keep	BrickLink	Designer Program Series 8	2026	2026-11-01	2026-12-31	3960	20	https://images.brickset.com/sets/images/910064-1.jpg
+910066-1	Brick Railroad Locomotive	BrickLink	Designer Program Series 8	2026	2026-11-01	2026-12-31	1348	1	https://images.brickset.com/sets/images/910066-1.jpg
+910067-1	Hot Air Balloon	BrickLink	Designer Program Series 8	2026	2026-11-01	2026-12-31	883	1	https://images.brickset.com/sets/images/910067-1.jpg
 11388-1	Venetian Neighbourhood	Icons	Miscellaneous	2026	2026-11-01		5682		https://images.brickset.com/sets/images/11388-1.jpg
 11390-1	Dragon Ball: Shenron & Goku	Icons	Dragon Ball	2026	2026-11-01	2028-12-31	1764		https://images.brickset.com/sets/images/11390-1.jpg
 40898-1	Venetian Water Taxi	Icons	Promotional	2026	2026-11-01	2026-12-31	322		https://images.brickset.com/sets/images/40898-1.jpg
@@ -727,6 +727,8 @@ L0002296-1	Snowmobile	Technic	Magazine Gift	2026	2026-12-31		80		https://images.
 67008-1	Batman Returns Batmobile & Duck	DC Comics Super Heroes	Legendary Batmobile Collection	2027	2027-01-01		672		https://images.brickset.com/sets/images/67008-1.jpg
 67009-1	Arkham Batman Batmobile	DC Comics Super Heroes	Legendary Batmobile Collection	2027	2027-01-01		317		https://images.brickset.com/sets/images/67009-1.jpg
 30745-1	Anna's Sandwich Stand Visit	Disney	Frozen	2027	2027-01-01		38		https://images.brickset.com/sets/images/30745-1.jpg
+43324-1	Lady and the Tramp	Disney	Lady and the Tramp	2027	2027-01-01		1044		https://images.brickset.com/sets/images/43324-1.jpg
+43340-1	Sulley, Mike & Boo	Disney	Monsters, Inc.	2027	2027-01-01		1052		https://images.brickset.com/sets/images/43340-1.jpg
 77084-1	P-1000	Fortnite	Sculptures	2027	2027-01-01		1103		https://images.brickset.com/sets/images/77084-1.jpg
 77088-1	Guaco's Tacos	Fortnite	Sculptures	2027	2027-01-01		193		https://images.brickset.com/sets/images/77088-1.jpg
 30747-1	Liann's Car & Puppy	Friends		2027	2027-01-01		65		https://images.brickset.com/sets/images/30747-1.jpg
@@ -737,6 +739,8 @@ L0002296-1	Snowmobile	Technic	Magazine Gift	2026	2026-12-31		80		https://images.
 76482-1	Gryffindor Common Room	Harry Potter	HBO Original Series 1	2027	2027-01-01		738		https://images.brickset.com/sets/images/76482-1.jpg
 76483-1	First Year at Hogwarts Castle	Harry Potter	Philosopher's Stone	2027	2027-01-01		773		https://images.brickset.com/sets/images/76483-1.jpg
 76487-1	Hogwarts Express & Platform 9¾	Harry Potter	HBO Original Series 1	2027	2027-01-01		771		https://images.brickset.com/sets/images/76487-1.jpg
+11391-1	Clock Tower	Icons	Modular Buildings Collection	2027	2027-01-01		3264		https://images.brickset.com/sets/images/11391-1.jpg
+11392-1	Dune: Shai-Hulud - Sandworm of Arrakis	Icons	Dune	2027	2027-01-01		1837		https://images.brickset.com/sets/images/11392-1.jpg
 30753-1	Thor's Goat Boat	Marvel Super Heroes	Thor: Love and Thunder	2027	2027-01-01		59		https://images.brickset.com/sets/images/30753-1.jpg
 67005-1	Marvel What If...? Doctor Strange Supreme	Marvel Super Heroes	What If...?	2027	2027-01-01		814		https://images.brickset.com/sets/images/67005-1.jpg
 67006-1	The Marvel Skyline	Marvel Super Heroes	Miscellaneous	2027	2027-01-01		1261		https://images.brickset.com/sets/images/67006-1.jpg
@@ -745,7 +749,15 @@ L0002296-1	Snowmobile	Technic	Magazine Gift	2026	2026-12-31		80		https://images.
 30748-1	Ras' Tiger Speedor	Ninjago	Dragons Rising Season 5: Dragons' Fury	2027	2027-01-01		47		https://images.brickset.com/sets/images/30748-1.jpg
 71873-1	Cole vs. Evil Cole Spinner	Ninjago	Spinner Battle	2027	2027-01-01		58		https://images.brickset.com/sets/images/71873-1.jpg
 71875-1	Lloyd vs. Ras Spinner Battle	Ninjago	Spinner Battle	2027	2027-01-01		153		https://images.brickset.com/sets/images/71875-1.jpg
+71876-1	Kai's Red Fire Dragon	Ninjago	Dragons Rising Season 5: Dragons' Fury	2027	2027-01-01		191		https://images.brickset.com/sets/images/71876-1.jpg
+71877-1	Jay's Transforming Jet	Ninjago	Dragons Rising Season 5: Dragons' Fury	2027	2027-01-01		365		https://images.brickset.com/sets/images/71877-1.jpg
+71879-1	Zane's Transforming Mech	Ninjago	Dragons Rising Season 5: Dragons' Fury	2027	2027-01-01		491		https://images.brickset.com/sets/images/71879-1.jpg
+71880-1	Arin's Transforming Bike	Ninjago	Dragons Rising Season 5: Dragons' Fury	2027	2027-01-01		108		https://images.brickset.com/sets/images/71880-1.jpg
+71881-1	Kai's Dual Pull-Back Racers	Ninjago	Dragons Rising Season 5: Dragons' Fury	2027	2027-01-01		370		https://images.brickset.com/sets/images/71881-1.jpg
+71882-1	Gardoz the Transforming Dragon	Ninjago	Dragons Rising Season 5: Dragons' Fury	2027	2027-01-01		757		https://images.brickset.com/sets/images/71882-1.jpg
+71883-1	Destiny's Bounty	Ninjago	Dragons Rising Season 5: Dragons' Fury	2027	2027-01-01		1282		https://images.brickset.com/sets/images/71883-1.jpg
 71888-1	Ivo's Ninja Dojo	Ninjago	Legends	2027	2027-01-01		3495		https://images.brickset.com/sets/images/71888-1.jpg
+71889-1	Earth Mech Battle Unit	Ninjago	Legends	2027	2027-01-01		733		https://images.brickset.com/sets/images/71889-1.jpg
 40976-1	Prosperity Lion	Seasonal	Chinese Traditional Festival	2027	2027-01-01		411		https://images.brickset.com/sets/images/40976-1.jpg
 40977-1	Hearts of Love	Seasonal	Valentine's Day	2027	2027-01-01		158		https://images.brickset.com/sets/images/40977-1.jpg
 80122-1	Auspicious Pixiu Under Fortune Tree	Seasonal	Chinese Traditional Festival	2027	2027-01-01		879		https://images.brickset.com/sets/images/80122-1.jpg
@@ -780,8 +792,10 @@ L0002296-1	Snowmobile	Technic	Magazine Gift	2026	2026-12-31		80		https://images.
 42254-1	Solar System Planets in Orbit	Technic	Space	2027	2027-01-01		572		https://images.brickset.com/sets/images/42254-1.jpg
 MINIF80-1	Mini Ferrari F80	Promotional	LEGO brand stores	2027	2027-01-13	2027-01-24			https://images.brickset.com/sets/images/MINIF80-1.jpg
 50090-1	LEGOLAND Park Adventure	Promotional	LEGOLAND	2027	2027-02-01		1578		
+43332-1	Zootopia's Judy & Nick	Disney	Zootopia	2027	2027-03-01		560		https://images.brickset.com/sets/images/43332-1.jpg
 43058-1	Ferrari SF-26 F1 Car	Editions	Formula 1	2027	2027-03-01		740		https://images.brickset.com/sets/images/43058-1.jpg
 43059-1	Cadillac MAC-26 F1 Car	Editions	Formula 1	2027	2027-03-01		712		https://images.brickset.com/sets/images/43059-1.jpg
+71887-1	Oni Demon Mech	Ninjago	Legends	2027	2027-03-01		1326		https://images.brickset.com/sets/images/71887-1.jpg
 77267-1	Ferrari SF-26 F1 Race Car	Speed Champions	Formula 1	2027	2027-03-01		230		https://images.brickset.com/sets/images/77267-1.jpg
 77268-1	Oracle Red Bull Racing RB22 F1 Race Car	Speed Champions	Formula 1	2027	2027-03-01		203		https://images.brickset.com/sets/images/77268-1.jpg
 77269-1	McLaren Mastercard MCL40 F1 Race Car	Speed Champions	Formula 1	2027	2027-03-01		198		https://images.brickset.com/sets/images/77269-1.jpg
@@ -866,7 +880,7 @@ L0002229-1	Policeman and Robber	City	Magazine Gift	2026
 L0002271-1	Batman	DC Comics Super Heroes	Magazine Gift	2026			10	1	https://images.brickset.com/sets/images/L0002271-1.jpg
 L0002272-1	Bane with Prison Cell	DC Comics Super Heroes	Magazine Gift	2026			27	1	https://images.brickset.com/sets/images/L0002272-1.jpg
 L0002273-1	The Riddler	DC Comics Super Heroes	Magazine Gift	2026				1	https://images.brickset.com/sets/images/L0002273-1.jpg
-L0002325-1	Batman with Jetpack	DC Comics Super Heroes	Magazine Gift	2026			13		https://images.brickset.com/sets/images/L0002325-1.jpg
+L0002325-1	Batman with Jetpack	DC Comics Super Heroes	Magazine Gift	2026			13	1	https://images.brickset.com/sets/images/L0002325-1.jpg
 43308-1	Twirling Elsa & Snowgies	Disney	Frozen	2027			98		https://images.brickset.com/sets/images/43308-1.jpg
 43309-1	Twirling Olaf & Bruni	Disney	Frozen II	2027			97		https://images.brickset.com/sets/images/43309-1.jpg
 43310-1	Aurora's Mini Castle	Disney	Sleeping Beauty	2027			132		https://images.brickset.com/sets/images/43310-1.jpg
@@ -874,9 +888,6 @@ L0002325-1	Batman with Jetpack	DC Comics Super Heroes	Magazine Gift	2026			13		h
 43313-1	Ariel's Magical Underwater Palace	Disney	The Little Mermaid	2027			117		https://images.brickset.com/sets/images/43313-1.jpg
 43314-1	Cats and Dogs Magical Castle Fun	Disney		2027			283		https://images.brickset.com/sets/images/43314-1.jpg
 43315-1	Elsa and The Nokk's Adventure	Disney	Frozen II	2027			97		https://images.brickset.com/sets/images/43315-1.jpg
-43324-1	Lady and the Tramp	Disney	Lady and the Tramp	2027			1044		https://images.brickset.com/sets/images/43324-1.jpg
-43332-1	Zootopia's Judy & Nick	Disney	Zootopia	2027			560		https://images.brickset.com/sets/images/43332-1.jpg
-43340-1	Disney and Pixar Sulley, Mike & Boo Set	Disney	Monsters, Inc.	2027			1052		https://images.brickset.com/sets/images/43340-1.jpg
 L0002288-1	Mateo	Dreamzzz	Magazine Gift	2026			11	1	https://images.brickset.com/sets/images/L0002288-1.jpg
 11088-1	Princess Belle in the Enchanted Castle	Duplo		2027			40		https://images.brickset.com/sets/images/11088-1.jpg
 11091-1	Baby Farm Animal Nursery	Duplo		2027			15		https://images.brickset.com/sets/images/11091-1.jpg
@@ -1082,8 +1093,8 @@ LOTRPOSTER-1	Minas Tirith Art Print	Gear	Posters	2026					https://images.brickse
 LOTRSTICKER-1	Minas Tirith Stickers	Gear	Stickers	2026					https://images.brickset.com/sets/images/LOTRSTICKER-1.jpg
 RECREATEHB-1	Recreate Activity Cards: Happy Birthday	Gear	Games	2026					https://images.brickset.com/sets/images/RECREATEHB-1.jpg
 SWSTICKERS-1	Star Wars Target Stickers	Gear	Stickers	2026					https://images.brickset.com/sets/images/SWSTICKERS-1.jpg
+12022-1	LEGO Harry Potter: Ideas Book parts	Harry Potter	Book Parts	2026			55		https://images.brickset.com/sets/images/12022-1.jpg
 66820-1	Hogwarts Crest and Dobby Collector's Set	Harry Potter	Product collection	2026			924		https://images.brickset.com/sets/images/66820-1.jpg
-11392-1	Shai-Hulud - Sandworm of Arrakis	Icons	Dune	2027					https://images.brickset.com/sets/images/11392-1.jpg
 122506-1	Raptor Breakout	Jurassic World	Magazine Gift	2026			13		https://images.brickset.com/sets/images/122506-1.jpg
 122507-1	Raptor Feeding	Jurassic World	Magazine Gift	2026			21	1	https://images.brickset.com/sets/images/122507-1.jpg
 122509-1	Ranger with Laboratory	Jurassic World	Magazine Gift	2026			28	1	https://images.brickset.com/sets/images/122509-1.jpg
@@ -1106,8 +1117,8 @@ L0002283-1	Spider-Man with Spider-Crawler	Marvel Super Heroes	Magazine Gift	2026
 L0002284-1	Anti-Venom	Marvel Super Heroes	Magazine Gift	2026			10	1	https://images.brickset.com/sets/images/L0002284-1.jpg
 L0002285-1	Spider-Man	Marvel Super Heroes	Magazine Gift	2026			7	1	https://images.brickset.com/sets/images/L0002285-1.jpg
 L0002285-2	Spider-Man	Marvel Super Heroes	Magazine Gift	2026			7	1	https://images.brickset.com/sets/images/L0002285-2.jpg
-L0002286-1	Hobgoblin	Marvel Super Heroes	Magazine Gift	2026			18		https://images.brickset.com/sets/images/L0002286-1.jpg
-L0002287-1	Miles Morales & Spider-Woman	Marvel Super Heroes	Magazine Gift	2026			8		https://images.brickset.com/sets/images/L0002287-1.jpg
+L0002286-1	Hobgoblin	Marvel Super Heroes	Magazine Gift	2026			18	1	https://images.brickset.com/sets/images/L0002286-1.jpg
+L0002287-1	Miles Morales & Spider-Woman	Marvel Super Heroes	Magazine Gift	2026			8	2	https://images.brickset.com/sets/images/L0002287-1.jpg
 21599-1	The Forest Attack	Minecraft		2027			66		https://images.brickset.com/sets/images/21599-1.jpg
 21600-1	The Jungle Fort Skeleton Attack	Minecraft		2027			175		https://images.brickset.com/sets/images/21600-1.jpg
 21601-1	The Baby Wolf House	Minecraft		2027			205		https://images.brickset.com/sets/images/21601-1.jpg
@@ -1133,18 +1144,10 @@ MCPIG-1	Minecraft M&T - Pig	Minecraft	Promotional	2026					https://images.bricks
 4000050-1	LEGO Mexico Operations	Miscellaneous	LEGO internal	2026			545		https://images.brickset.com/sets/images/4000050-1.jpg
 4002026-1	{Employee gift 2026}	Miscellaneous	Employee gift	2026			1176		
 5010057-1	Emmy Award	Miscellaneous		2026			101		https://images.brickset.com/sets/images/5010057-1.jpg
+5011308-1	BDP Designer Trophy	Miscellaneous		2026					https://images.brickset.com/sets/images/5011308-1.jpg
 EG00173-1	White Road Bike parts	Miscellaneous	Pick a Brick parts pack	2026			261		https://images.brickset.com/sets/images/EG00173-1.jpg
 112601-1	Lloyd vs. Dragonian Warrior	Ninjago	Magazine Gift	2026			14	2	https://images.brickset.com/sets/images/112601-1.jpg
 6614227-1	Dragon of Life	Ninjago	Promotional	2026			40		https://images.brickset.com/sets/images/6614227-1.jpg
-71876-1	Kai's Red Fire Dragon	Ninjago	Dragons Rising Season 5: Dragons' Fury	2027			191		https://images.brickset.com/sets/images/71876-1.jpg
-71877-1	Jay's Transforming Jet	Ninjago	Dragons Rising Season 5: Dragons' Fury	2027			365		https://images.brickset.com/sets/images/71877-1.jpg
-71879-1	Zane's Transforming Mech	Ninjago	Dragons Rising Season 5: Dragons' Fury	2027			491		https://images.brickset.com/sets/images/71879-1.jpg
-71880-1	Arin's Transforming Bike	Ninjago	Dragons Rising Season 5: Dragons' Fury	2027			108		https://images.brickset.com/sets/images/71880-1.jpg
-71881-1	Kai's Dual Pull-Back Racers	Ninjago	Dragons Rising Season 5: Dragons' Fury	2027			370		https://images.brickset.com/sets/images/71881-1.jpg
-71882-1	Gardoz the Transforming Dragon	Ninjago	Dragons Rising Season 5: Dragons' Fury	2027			757		https://images.brickset.com/sets/images/71882-1.jpg
-71883-1	Destiny's Bounty	Ninjago	Dragons Rising Season 5: Dragons' Fury	2027			1282		https://images.brickset.com/sets/images/71883-1.jpg
-71887-1	Oni Demon Mech	Ninjago	Legends	2027			1326		https://images.brickset.com/sets/images/71887-1.jpg
-71889-1	Earth Mech Battle Unit	Ninjago	Legends	2027			733		https://images.brickset.com/sets/images/71889-1.jpg
 951466-1	Kai with Motorcycle	Ninjago	FunPack	2026			35		https://images.brickset.com/sets/images/951466-1.jpg
 951467-1	Lloyd with Mech	Ninjago	FunPack	2026			45		https://images.brickset.com/sets/images/951467-1.jpg
 L0002199-1	Kur	Ninjago	Magazine Gift	2026			10	1	https://images.brickset.com/sets/images/L0002199-1.jpg
@@ -1162,7 +1165,7 @@ L0002213-1	Kai vs. Rox	Ninjago	Magazine Gift	2026			13	2
 L0002214-1	Jay vs. Tentacle Monster	Ninjago	Magazine Gift	2026			25	2	https://images.brickset.com/sets/images/L0002214-1.jpg
 L0002215-1	Nya and Grimfax	Ninjago	Magazine Gift	2026			9	2	
 L0002216-1	Zane vs. Loyalist Leader	Ninjago	Magazine Gift	2026			8	2	
-L0002217-1	Lloyd and Garmadon	Ninjago	Magazine Gift	2026			5		
+L0002217-1	Lloyd and Garmadon	Ninjago	Magazine Gift	2026			5	2	
 6644880-1	Chopper's Hat	One Piece		2026			30		https://images.brickset.com/sets/images/6644880-1.jpg
 6644882-1	Human Human Fruit	One Piece	Promotional	2026			26		https://images.brickset.com/sets/images/6644882-1.jpg
 4000701-1	SMART Oran Berry Tag	Pokémon	Promotional	2026			1		https://images.brickset.com/sets/images/4000701-1.jpg
@@ -1198,6 +1201,9 @@ L0002217-1	Lloyd and Garmadon	Ninjago	Magazine Gift	2026			5
 5010905-1	I Love LEGO Store Renaissance Colony Tile	Promotional	LEGO brand stores	2026			1		
 5010907-1	I Love LEGO Store Lakeside	Promotional	LEGO brand stores	2026			1		https://images.brickset.com/sets/images/5010907-1.jpg
 5010954-1	I Love LEGO Store Lyon	Promotional	LEGO brand stores	2026			1		https://images.brickset.com/sets/images/5010954-1.jpg
+5011132-1	LNY ORANGE LION DANCER	Promotional	LEGO brand stores	2027					https://images.brickset.com/sets/images/5011132-1.jpg
+5011133-1	LNY MICRO SHEEP	Promotional	LEGO brand stores	2027					https://images.brickset.com/sets/images/5011133-1.jpg
+5011134-1	LNY RED LION DANCER	Promotional	LEGO brand stores	2027					https://images.brickset.com/sets/images/5011134-1.jpg
 5011164-1	Fig Beetle Garden	Promotional	Botanical Collection	2026			149		https://images.brickset.com/sets/images/5011164-1.jpg
 5011181-1	I Love LEGO Store Koshigaya Laketown Tile	Promotional	LEGO brand stores	2026			1		https://images.brickset.com/sets/images/5011181-1.jpg
 6593417-1	Mosaic	Promotional	LEGO brand stores	2026			181		https://images.brickset.com/sets/images/6593417-1.jpg
@@ -1233,7 +1239,7 @@ L0002217-1	Lloyd and Garmadon	Ninjago	Magazine Gift	2026			5
 6667469-1	Race Car	Promotional	LEGO brand stores	2026			54		https://images.brickset.com/sets/images/CAR-1.jpg
 6674871-1	Tall Ship	Promotional	LEGO brand stores	2026			45		https://images.brickset.com/sets/images/6674871-1.jpg
 6675226-1	Father's Day Frame	Promotional	LEGO brand stores	2027			27		https://images.brickset.com/sets/images/6675226-1.jpg
-6687605-1	Praha Tram	Promotional	LEGO brand stores	2026					
+6687605-1	Tram	Promotional	LEGO brand stores	2026			50		https://images.brickset.com/sets/images/6687605-1.jpg
 BGARDEN-1	Butterfly Garden	Promotional	Botanical Collection	2026			151		https://images.brickset.com/sets/images/BGARDEN-1.jpg
 DUCKY-1	M&T Ducky	Promotional	LEGO brand stores	2026					https://images.brickset.com/sets/images/DUCKY-1.jpg
 EASTEREGG-1	M&T Style Your Egg	Promotional	LEGO brand stores	2026			41		https://images.brickset.com/sets/images/EASTEREGG-1.jpg
@@ -1247,6 +1253,7 @@ PUMPKIN-1	Canada Pumpkin M&T	Promotional		2026					https://images.brickset.com/s
 SANTA-1	M&T Santa	Promotional	LEGO brand stores	2026			18		https://images.brickset.com/sets/images/SANTA-1.jpg
 STAR-1	Arena Star	Promotional	Miscellaneous	2026			42		https://images.brickset.com/sets/images/STAR-1.jpg
 TVREMOTE-1	TV Remote	Promotional	LEGO brand stores	2026					https://images.brickset.com/sets/images/TVREMOTE-1.jpg
+UGLYSWEATER-1	Ugly Sweater	Promotional	LEGO brand stores	2026			70		https://images.brickset.com/sets/images/UGLYSWEATER-1.jpg
 WEBGOAL-1	Web Goal Challenge	Promotional	Miscellaneous	2026					https://images.brickset.com/sets/images/WEBGOAL-1.jpg
 72118-1	LEGO SMART Play: All-in-One Activator	SMART Play		2027			81		https://images.brickset.com/sets/images/72118-1.jpg
 5010908-1	Witch's Flight	Seasonal	Halloween	2026			153		https://images.brickset.com/sets/images/WITCHPUMPKIN-1.jpg
