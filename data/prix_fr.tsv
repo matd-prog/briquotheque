@@ -1,4 +1,4 @@
-#date 2026-12-07
+#date 2026-12-08
 code	prix	meilleur	url	date	marchand	total
 1000858708-1				2026-12-05		
 1000858718-1				2026-12-05		
@@ -165,6 +165,7 @@ code	prix	meilleur	url	date	marchand	total
 11390-1	139.99		https://www.avenuedelabrique.com/lego-icons/11390-dragon-ball-shenron-goku/p12540	2026-12-05		
 11391-1	249.99	249.99	https://www.avenuedelabrique.com/lego-icons/11391-la-tour-de-l-horloge/p13993	2026-12-07	LEGO	249.99
 11392-1	149.99	149.99	https://www.avenuedelabrique.com/lego-icons/11392-dune-shai-hulud-le-ver-des-sables-d-arrakis/p13881	2026-12-01	LEGO	149.99
+11394-1	129.99	129.99	https://www.avenuedelabrique.com/lego-icons/11394-le-chiot-bouledogue-francais/p14008	2026-12-08	LEGO	129.99
 11501-1	59.99	42.99	https://www.avenuedelabrique.com/lego-botanicals/11501-le-bouquet-de-tulipes/p11238	2026-11-25	Amazon	42.99
 11502-1	59.99	41.99	https://www.avenuedelabrique.com/lego-botanicals/11502-le-bouquet-de-tournesols/p11504	2026-11-25	Amazon	41.99
 11503-1	89.99	89.99	https://www.avenuedelabrique.com/lego-botanicals/11503-le-mur-de-fleurs/p11491	2026-12-03	LEGO	89.99
@@ -179,11 +180,11 @@ code	prix	meilleur	url	date	marchand	total
 11512-1	59.99	59.99	https://www.avenuedelabrique.com/lego-botanicals/11512-pothos-dore-tombant/p12211	2026-12-03	LEGO	59.99
 11513-1	59.99	59.99	https://www.avenuedelabrique.com/lego-botanicals/11513-la-composition-florale-sombre/p12212	2026-12-03	LEGO	59.99
 11514-1	14.99	10.29	https://www.avenuedelabrique.com/lego-botanicals/11514-les-cosmos/p11736	2026-11-25	Alternate.fr	20.19
-11515-1	59.99	45.95	https://www.avenuedelabrique.com/lego-botanicals/11515-le-bouquet-de-pivoines/p13646	2026-11-30	Brickmo	55.90
-11516-1	29.99	25.49	https://www.avenuedelabrique.com/lego-botanicals/11516-les-branches-de-cerisier-en-fleur/p13647	2026-11-30	LToys	34.48
+11515-1	59.99	46.95	https://www.avenuedelabrique.com/lego-botanicals/11515-le-bouquet-de-pivoines/p13646	2026-12-08	Brickmo	56.90
+11516-1	29.99	25.49	https://www.avenuedelabrique.com/lego-botanicals/11516-les-branches-de-cerisier-en-fleur/p13647	2026-12-08	LToys	34.48
 11518-1	19.99		https://www.avenuedelabrique.com/lego-botanicals/11518-lovely-plants/p13904	2026-12-03		
-11519-1	59.99	46.95	https://www.avenuedelabrique.com/lego-botanicals/11519-l-orchidee-sauvage/p13648	2026-11-30	Brickmo	56.90
-11522-1	59.99	50.00	https://www.avenuedelabrique.com/lego-botanicals/11522-bouquet-de-fleurs-aux-couleurs-pastel/p13650	2026-11-30	LToys	58.99
+11519-1	59.99	50.99	https://www.avenuedelabrique.com/lego-botanicals/11519-l-orchidee-sauvage/p13648	2026-12-08	LToys	59.98
+11522-1	59.99	50.00	https://www.avenuedelabrique.com/lego-botanicals/11522-bouquet-de-fleurs-aux-couleurs-pastel/p13650	2026-12-08	LToys	58.99
 11532-1	4.99	4.24	https://www.avenuedelabrique.com/lego-botanicals/11532-boutons-d-or/p13655	2026-12-01	LToys	13.23
 11533-1	4.99	4.24	https://www.avenuedelabrique.com/lego-botanicals/11533-fleurs-de-mauve/p13656	2026-12-01	LToys	13.23
 11534-1	4.99	4.24	https://www.avenuedelabrique.com/lego-botanicals/11534-jacinthes-des-bois/p13657	2026-12-01	LToys	13.23
@@ -434,6 +435,7 @@ code	prix	meilleur	url	date	marchand	total
 31218-1	119.99	84.99	https://www.avenuedelabrique.com/lego-art/31218-les-cerisiers-en-fleurs/p11256	2026-11-26	Amazon	84.99
 31220-1	199.99	131.67	https://www.avenuedelabrique.com/lego-art/31220-claude-monet-le-bassin-aux-nympheas-harmonie-verte/p11533	2026-11-26	Alternate.fr	141.57
 31221-1	299.99	299.99	https://www.avenuedelabrique.com/lego-art/31221-gustav-klimt-le-baiser/p12298	2026-12-04	LEGO	299.99
+31222-1	219.99	219.99	https://www.avenuedelabrique.com/lego-art/31222-vincent-van-gogh-amandier-en-fleurs/p13996	2026-12-08	LEGO	219.99
 31376-1	9.99	7.09	https://www.avenuedelabrique.com/lego-creator/31376-l-adorable-hamster-et-la-fleur/p11301	2026-11-26	Alternate.fr	16.99
 31377-1	9.99	7.09	https://www.avenuedelabrique.com/lego-creator/31377-la-tortue-et-la-fleur-de-nenuphar/p11302	2026-11-26	Alternate.fr	16.99
 31378-1	34.99	34.99	https://www.avenuedelabrique.com/lego-creator/31378-le-telescope-d-exploration-spatiale/p11382	2026-12-04	JouéClub	39.98
@@ -681,7 +683,7 @@ code	prix	meilleur	url	date	marchand	total
 40972-1				2026-12-05		
 40973-1				2026-12-05		
 40975-1	39.99	39.99	https://www.avenuedelabrique.com/lego-harry-potter/40975-chateau-de-poudlard-miniature/p12458	2026-11-28	LEGO	45.94
-40976-1	29.99	29.99	https://www.avenuedelabrique.com/lego-chinese-festivals/40976-le-lion-de-la-prosperite/p13644	2026-11-30	LEGO	35.94
+40976-1	29.99	29.99	https://www.avenuedelabrique.com/lego-chinese-festivals/40976-le-lion-de-la-prosperite/p13644	2026-12-08	LEGO	35.94
 40977-1				2026-12-03		
 40992-1	24.99	24.99	https://www.avenuedelabrique.com/lego-brickheadz/40992-figurines-de-harry-drago-et-hagrid/p13790	2026-12-03	LEGO	30.94
 40993-1				2026-12-03		
@@ -883,15 +885,15 @@ code	prix	meilleur	url	date	marchand	total
 42705-1	99.99	87.98	https://www.avenuedelabrique.com/lego-friends/42705-la-cabane-chaleureuse-dans-la-foret/p11753	2026-12-06	Galaxus	87.98
 42706-1	9.99		https://www.avenuedelabrique.com/lego-friends/42706-baby-panda-playground/p13917	2026-12-03		
 42708-1	19.99		https://www.avenuedelabrique.com/lego-friends/42708-bunny-spring-picnic/p13919	2026-12-03		
-42709-1	49.99	37.65	https://www.avenuedelabrique.com/lego-friends/42709-le-centre-de-soins-et-de-loisirs-pour-les-animaux/p13520	2026-11-30	Brickmo	47.60
+42709-1	49.99	37.65	https://www.avenuedelabrique.com/lego-friends/42709-le-centre-de-soins-et-de-loisirs-pour-les-animaux/p13520	2026-12-08	Brickmo	47.60
 42711-1	9.99		https://www.avenuedelabrique.com/lego-friends/42711-handbag-accessories-shop/p13918	2026-12-03		
 42712-1	19.99		https://www.avenuedelabrique.com/lego-friends/42712-dog-fashion-show/p13916	2026-12-03		
 42713-1	19.99		https://www.avenuedelabrique.com/lego-friends/42713-yummy-doughnut-truck/p13915	2026-12-03		
 42714-1	19.99		https://www.avenuedelabrique.com/lego-friends/42714-birthday-party-cupcake/p13913	2026-12-03		
 42715-1	29.99		https://www.avenuedelabrique.com/lego-friends/42715-heartlake-city-chocolate-sweet-shop/p13914	2026-12-03		
 42717-1	39.99	30.15	https://www.avenuedelabrique.com/lego-friends/42717-la-maison-de-poupee-familiale/p13652	2026-12-04	Brickmo	40.10
-42718-1	59.99	45.20	https://www.avenuedelabrique.com/lego-friends/42718-le-bus-de-la-fete-de-l-amitie/p13518	2026-11-30	Brickmo	55.15
-42719-1	99.99	75.30	https://www.avenuedelabrique.com/lego-friends/42719-le-centre-commercial-de-heartlake-city/p13519	2026-11-30	Brickmo	85.25
+42718-1	59.99	46.95	https://www.avenuedelabrique.com/lego-friends/42718-le-bus-de-la-fete-de-l-amitie/p13518	2026-12-08	Brickmo	56.90
+42719-1	99.99	75.30	https://www.avenuedelabrique.com/lego-friends/42719-le-centre-commercial-de-heartlake-city/p13519	2026-12-08	Brickmo	85.25
 42726-1	29.99		https://www.avenuedelabrique.com/lego-friends/42726-birthday-pyjama-party/p13912	2026-12-03		
 42728-1	74.99		https://www.avenuedelabrique.com/lego-friends/42728-heartlake-city-art-design-school/p13911	2026-12-03		
 43008-1	99.99	99.99	https://www.avenuedelabrique.com/lego-nike/43008-nike-dunk-x-lego-set/p10935	2026-12-06	LEGO	99.99
@@ -1331,13 +1333,13 @@ code	prix	meilleur	url	date	marchand	total
 60502-1	99.99	69.99	https://www.avenuedelabrique.com/lego-city/60502-l-aeroport-et-l-avion/p11283	2026-12-07	Amazon	69.99
 60503-1	59.99	35.99	https://www.avenuedelabrique.com/lego-city/60503-l-helicoptere-des-garde-cotes/p11282	2026-12-07	Carrefour	37.98
 60504-1	109.99	77.08	https://www.avenuedelabrique.com/lego-city/60504-le-bateau-de-sauvetage-et-l-helicoptere-des-garde-cotes/p11281	2026-12-07	Amazon	77.08
-60505-1	69.99	49.90	https://www.avenuedelabrique.com/lego-city/60505-avion-camion-d-assistance-et-aeroglisseur-modulable/p11280	2026-11-21	Amazon	49.90
-60506-1	69.99	48.99	https://www.avenuedelabrique.com/lego-city/60506-le-tramway-de-bord-de-mer/p11717	2026-11-21	Amazon	48.99
-60508-1	199.99	128.00	https://www.avenuedelabrique.com/lego-city/60508-le-braquage-du-train-de-police/p11265	2026-11-21	Amazon	128.00
-60509-1	99.99	98.99	https://www.avenuedelabrique.com/lego-city/60509-le-train-de-marchandises-du-port-avec-grue-et-camion/p11818	2026-11-21	KidInn	101.98
+60505-1	69.99	49.89	https://www.avenuedelabrique.com/lego-city/60505-avion-camion-d-assistance-et-aeroglisseur-modulable/p11280	2026-12-08	Amazon	49.89
+60506-1	69.99	51.90	https://www.avenuedelabrique.com/lego-city/60506-le-tramway-de-bord-de-mer/p11717	2026-12-08	Alternate.fr	61.80
+60508-1	199.99	151.90	https://www.avenuedelabrique.com/lego-city/60508-le-braquage-du-train-de-police/p11265	2026-12-08	Alternate.fr	161.80
+60509-1	99.99	99.99	https://www.avenuedelabrique.com/lego-city/60509-le-train-de-marchandises-du-port-avec-grue-et-camion/p11818	2026-12-08	LEGO	99.99
 60510-1	26.99	29.69	https://www.avenuedelabrique.com/lego-city/60510-calendrier-de-l-avent-lego-city-2026/p11800	2026-11-28	Carrefour [Marketplace]	37.68
-60511-1	89.99	62.99	https://www.avenuedelabrique.com/lego-city/60511-le-train-a-vapeur-retro/p11718	2026-11-21	Amazon	62.99
-60512-1	19.99	19.99	https://www.avenuedelabrique.com/lego-city/60512-le-camping-car-d-aventures-et-ses-vtt/p11817	2026-11-21	LEGO	25.94
+60511-1	89.99	62.99	https://www.avenuedelabrique.com/lego-city/60511-le-train-a-vapeur-retro/p11718	2026-12-08	Amazon	62.99
+60512-1	19.99	15.09	https://www.avenuedelabrique.com/lego-city/60512-le-camping-car-d-aventures-et-ses-vtt/p11817	2026-12-08	E.Leclerc	19.99
 60513-1	9.99	8.49	https://www.avenuedelabrique.com/lego-city/60513-rides-the-lego-van/p13769	2026-12-03	LToys	17.48
 60514-1	9.99		https://www.avenuedelabrique.com/lego-city/60514-rides-recycling-truck/p13770	2026-12-03		
 60515-1	9.99		https://www.avenuedelabrique.com/lego-city/60515-popcorn-tuk-tuk/p13758	2026-12-03		
@@ -1358,83 +1360,84 @@ code	prix	meilleur	url	date	marchand	total
 60536-1	179.99		https://www.avenuedelabrique.com/lego-city/60536-high-speed-passenger-train/p13906	2026-12-03		
 60539-1	24.99		https://www.avenuedelabrique.com/lego-city/60539-interstellar-space-shuttle/p13760	2026-12-03		
 60541-1	29.99		https://www.avenuedelabrique.com/lego-city/60541-parade-truck/p13761	2026-12-03		
-6476261-1				2026-11-21		
-6485235-1				2026-11-21		
-6501726-1				2026-11-21		
-6508941-1				2026-11-21		
-6508942-1				2026-11-21		
-6509762-1				2026-11-21		
-6511213-1				2026-11-21		
-6513792-1				2026-11-21		
-6515332-1				2026-11-22		
-6520657-1				2026-11-22		
-6523825-1				2026-11-22		
-6527186-1				2026-11-22		
-6527192-1				2026-11-22		
-6528899-1				2026-11-22		
-6532688-1				2026-11-22		
-6532695-1				2026-11-22		
-6535735-1				2026-11-22		
-6538220-1				2026-11-22		
-6541140-1				2026-11-22		
-6545695-1				2026-11-22		
-6548650-1				2026-11-22		
-6550806-1				2026-11-22		
-6556842-1				2026-11-22		
-6557637-1				2026-11-22		
-6559432-1				2026-11-22		
-6562113-1				2026-11-22		
-6562115-1				2026-11-22		
-6562116-1				2026-11-22		
-6565144-1				2026-11-22		
-6565145-1				2026-11-22		
-6565155-1				2026-11-22		
-6565157-1				2026-11-22		
-6565158-1				2026-11-22		
-6565182-1				2026-11-22		
-6569161-1				2026-11-22		
-6573698-1				2026-11-22		
-6573699-1				2026-11-22		
-6575260-1				2026-11-22		
-6583586-1				2026-11-22		
-6583587-1				2026-11-22		
-6583588-1				2026-11-22		
+6476261-1				2026-12-08		
+6485235-1				2026-12-08		
+6501726-1				2026-12-08		
+6508941-1				2026-12-08		
+6508942-1				2026-12-08		
+6509762-1				2026-12-08		
+6511213-1				2026-12-08		
+6513792-1				2026-12-08		
+6515332-1				2026-12-08		
+6520657-1				2026-12-08		
+6523825-1				2026-12-08		
+6527186-1				2026-12-08		
+6527192-1				2026-12-08		
+6528899-1				2026-12-08		
+6532688-1				2026-12-08		
+6532695-1				2026-12-08		
+6535735-1				2026-12-08		
+6538220-1				2026-12-08		
+6541140-1				2026-12-08		
+6545695-1				2026-12-08		
+6548650-1				2026-12-08		
+6550806-1				2026-12-08		
+6556842-1				2026-12-08		
+6557637-1				2026-12-08		
+6559432-1				2026-12-08		
+6562113-1				2026-12-08		
+6562115-1				2026-12-08		
+6562116-1				2026-12-08		
+6565144-1				2026-12-08		
+6565145-1				2026-12-08		
+6565155-1				2026-12-08		
+6565157-1				2026-12-08		
+6565158-1				2026-12-08		
+6565182-1				2026-12-08		
+6569161-1				2026-12-08		
+6573698-1				2026-12-08		
+6573699-1				2026-12-08		
+6575260-1				2026-12-08		
+6583586-1				2026-12-08		
+6583587-1				2026-12-08		
+6583588-1				2026-12-08		
+6586965-1				2026-12-08		
 6593417-1				2026-12-05		
-6599702-1				2026-11-22		
-6601204-1				2026-11-22		
-6602387-1				2026-11-22		
-6602967-1				2026-11-22		
-6602968-1				2026-11-22		
+6599702-1				2026-12-08		
+6601204-1				2026-12-08		
+6602387-1				2026-12-08		
+6602967-1				2026-12-08		
+6602968-1				2026-12-08		
 6606295-1				2026-12-01		
 6608561-1				2026-12-05		
 6611591-1				2026-12-05		
 6611593-1				2026-12-05		
 6611595-1				2026-12-05		
 6611596-1				2026-12-05		
-6614204-1				2026-11-22		
+6614204-1				2026-12-08		
 6614211-1				2026-12-05		
 6614213-1				2026-12-05		
 6614214-1				2026-12-05		
 6614216-1				2026-12-05		
 6614217-1				2026-12-05		
-6614219-1				2026-11-22		
+6614219-1				2026-12-08		
 6614220-1				2026-12-05		
 6614222-1				2026-12-05		
-6614223-1				2026-11-22		
+6614223-1				2026-12-08		
 6614225-1				2026-12-05		
 6614227-1				2026-12-05		
-6614229-1				2026-11-22		
-6614229-2				2026-11-22		
-6614230-1				2026-11-22		
+6614229-1				2026-12-08		
+6614229-2				2026-12-08		
+6614230-1				2026-12-08		
 6618066-1				2026-12-05		
 6621906-1				2026-12-05		
-662402-1				2026-11-22		
-662407-1				2026-11-22		
-662411-1				2026-11-22		
-662504-1				2026-11-22		
-662509-1				2026-11-22		
-6626047-1				2026-11-22		
-6626049-1				2026-11-22		
+662402-1				2026-12-08		
+662407-1				2026-12-08		
+662411-1				2026-12-08		
+662504-1				2026-12-08		
+662509-1				2026-12-08		
+6626047-1				2026-12-08		
+6626049-1				2026-12-08		
 6626053-1				2026-12-05		
 6626055-1				2026-12-06		
 6626057-1				2026-12-05		
@@ -1443,10 +1446,10 @@ code	prix	meilleur	url	date	marchand	total
 6626067-1				2026-12-05		
 6626070-1				2026-12-05		
 6631373-1				2026-12-05		
-6636931-1				2026-11-22		
+6636931-1				2026-12-08		
 6643344-1				2026-12-05		
-6643541-1				2026-11-22		
-6644842-1				2026-11-22		
+6643541-1				2026-12-08		
+6644842-1				2026-12-08		
 6644846-1				2026-12-05		
 6644859-1				2026-12-07		
 6644864-1				2026-12-05		
@@ -1461,9 +1464,9 @@ code	prix	meilleur	url	date	marchand	total
 6644890-1				2026-12-06		
 6644894-1				2026-12-06		
 6644896-1				2026-12-06		
-6646739-1				2026-11-22		
-6646740-1				2026-11-22		
-6646741-1				2026-11-22		
+6646739-1				2026-12-08		
+6646740-1				2026-12-08		
+6646741-1				2026-12-08		
 6647174-1				2026-12-06		
 6649951-1				2026-12-05		
 6649952-1				2026-12-05		
@@ -1474,13 +1477,13 @@ code	prix	meilleur	url	date	marchand	total
 6649957-1				2026-12-05		
 6649958-1				2026-12-05		
 6649999-1				2026-12-05		
-6650266-1				2026-11-22		
+6650266-1				2026-12-08		
 6652991-1				2026-12-06		
-6657699-1				2026-11-22		
+6657699-1				2026-12-08		
 6659451-1				2026-12-06		
-6663053-1				2026-11-22		
+6663053-1				2026-12-08		
 6667469-1				2026-12-06		
-6668941-1				2026-11-22		
+6668941-1				2026-12-08		
 6670939-1				2026-12-01		
 6671142-1				2026-11-17		
 6671145-1				2026-11-20		
@@ -1490,8 +1493,8 @@ code	prix	meilleur	url	date	marchand	total
 6677056-2				2026-12-06		
 6677056-3				2026-12-06		
 6677056-4				2026-12-06		
-6680480-1				2026-11-22		
-6680481-1				2026-11-22		
+6680480-1				2026-12-08		
+6680481-1				2026-12-08		
 66815-1				2026-10-26		
 66820-1				2026-12-05		
 66821-1				2026-10-26		
@@ -1504,17 +1507,17 @@ code	prix	meilleur	url	date	marchand	total
 67001-1	9.99	8.49	https://www.avenuedelabrique.com/lego-marvel-super-heroes/67001-spider-man-contre-demogoblin/p13853	2026-12-01	LToys	17.48
 67002-1	14.99	14.99	https://www.avenuedelabrique.com/lego-marvel-super-heroes/67002-scarlet-spider-mech-vs-lasher/p13854	2026-12-01	LEGO	20.94
 67004-1	29.99	25.49	https://www.avenuedelabrique.com/lego-marvel-super-heroes/67004-le-combat-legendaire-entre-spider-man-et-le-bouffon-vert/p13855	2026-12-01	LToys	34.48
-67005-1	99.99	76.80	https://www.avenuedelabrique.com/lego-marvel-super-heroes/67005-le-saint-des-saints-de-marvel-what-if-docteur-strange-supreme/p13517	2026-11-30	Brickmo	86.75
+67005-1	99.99	76.80	https://www.avenuedelabrique.com/lego-marvel-super-heroes/67005-le-saint-des-saints-de-marvel-what-if-docteur-strange-supreme/p13517	2026-12-08	Brickmo	86.75
 67006-1	99.99	79.95	https://www.avenuedelabrique.com/lego-marvel-super-heroes/67006-panorama-de-marvel/p13484	2026-12-05	Brickmo	89.90
 67008-1	59.99	46.05	https://www.avenuedelabrique.com/lego-dc-comics-super-heroes/67008-la-batmobile-et-le-canard-de-batman-le-defi/p13382	2026-12-05	Brickmo	56.00
 67009-1	29.99	23.99	https://www.avenuedelabrique.com/lego-dc-comics-super-heroes/67009-la-batmobile-de-batman-arkham/p13383	2026-12-05	Brickmo	33.94
 67012-1	169.99	136.30	https://www.avenuedelabrique.com/lego-dc-comics-super-heroes/67012-couverture-dc-comics-le-joker/p13384	2026-12-05	Brickmo	146.25
 67022-1	54.99	46.74	https://www.avenuedelabrique.com/lego-marvel-super-heroes/67022-logo-2-en-1-de-spider-man-3/p13856	2026-12-01	LToys	55.73
 67023-1	49.99	38.75	https://www.avenuedelabrique.com/lego-marvel-super-heroes/67023-marvel-rivals-jeff-le-requin-terrestre/p13786	2026-12-03	Brickmo	48.70
-682401-1				2026-11-22		
-682404-1				2026-11-22		
-682406-1				2026-11-22		
-682501-1				2026-11-22		
+682401-1				2026-12-08		
+682404-1				2026-12-08		
+682406-1				2026-12-08		
+682501-1				2026-12-08		
 71053-1		119.99	https://www.avenuedelabrique.com/lego-minifigures/71053-36-serie-shrek-boite-de-36/p12584	2026-10-26	LToys	119.99
 71053-10		119.99	https://www.avenuedelabrique.com/lego-minifigures/71053-36-serie-shrek-boite-de-36/p12584	2026-10-26	LToys	119.99
 71053-11		119.99	https://www.avenuedelabrique.com/lego-minifigures/71053-36-serie-shrek-boite-de-36/p12584	2026-10-26	LToys	119.99
@@ -1535,89 +1538,89 @@ code	prix	meilleur	url	date	marchand	total
 71055-1	3.99	3.99	https://www.avenuedelabrique.com/lego-minifigures/71055-voitures-f1-a-collectionner-serie-2/p13852	2026-12-01	LEGO	9.94
 71055-13	3.99	3.99	https://www.avenuedelabrique.com/lego-minifigures/71055-voitures-f1-a-collectionner-serie-2/p13852	2026-12-01	LEGO	9.94
 71055-14	3.99	3.99	https://www.avenuedelabrique.com/lego-minifigures/71055-voitures-f1-a-collectionner-serie-2/p13852	2026-12-01	LEGO	9.94
-71428-1	9.99	23.99	https://www.avenuedelabrique.com/lego-super-mario/71428-ensemble-d-extension-foret-de-yoshi/p9522	2026-11-22	Cultura	26.99
-71429-1	19.99	17.93	https://www.avenuedelabrique.com/lego-super-mario/71429-ensemble-d-extension-carottin-et-la-boutique-toad/p9496	2026-11-22	Deparkatre	22.01
-71430-1	13.99		https://www.avenuedelabrique.com/lego-super-mario/71430-ensemble-d-extension-aventure-dans-la-neige-pour-la-famille-pingouin/p9497	2026-11-22		
-71431-1	29.99	38.99	https://www.avenuedelabrique.com/lego-super-mario/71431-ensemble-d-extension-bolide-de-bowser/p9521	2026-11-22	Cultura	41.99
-71432-1	26.99		https://www.avenuedelabrique.com/lego-super-mario/71432-ensemble-d-extension-aventure-dans-l-epave-engloutie-avec-dorrie/p9523	2026-11-22		
-71433-1	14.99	14.99	https://www.avenuedelabrique.com/lego-super-mario/71433-terrain-de-jeu-des-goombas/p10065	2026-11-22	JouéClub	19.98
-71434-1	54.99	43.48	https://www.avenuedelabrique.com/lego-super-mario/71434-set-de-createur-jungle-cassis/p10068	2026-11-22	Amazon	43.48
-71435-1	64.99	81.99	https://www.avenuedelabrique.com/lego-super-mario/71435-combat-contre-roy-au-chateau-de-peach/p9926	2026-11-22	Deparkatre	88.17
-71436-1	74.99	95.99	https://www.avenuedelabrique.com/lego-super-mario/71436-le-manoir-hante-du-roi-boo/p9927	2026-11-22	Deparkatre	102.17
-71437-1	119.99	107.99	https://www.avenuedelabrique.com/lego-super-mario/71437-le-train-bowser-express/p9928	2026-11-22	Deparkatre	114.55
-71438-1	129.99	129.99	https://www.avenuedelabrique.com/lego-super-mario/71438-super-mario-world-mario-et-yoshi/p10231	2026-11-22	JouéClub	134.98
-71439-1	49.99	59.99	https://www.avenuedelabrique.com/lego-super-mario/71439-les-aventures-de-lego-mario-interactif/p10067	2026-11-22	Golden Brick	64.98
-71440-1	49.99	39.99	https://www.avenuedelabrique.com/lego-super-mario/71440-les-aventures-de-lego-luigi-interactif/p10066	2026-11-22	Carrefour	41.98
-71441-1	49.99	36.89	https://www.avenuedelabrique.com/lego-super-mario/71441-les-aventures-de-lego-peach-interactive/p10064	2026-11-22	Alternate.fr	46.79
-71471-1	5.99	9.29	https://www.avenuedelabrique.com/lego-dreamzzz/71471-la-voiture-tout-terrain-de-mateo/p9604	2026-11-22	Carrefour [Marketplace]	19.28
-71472-1	8.99	13.95	https://www.avenuedelabrique.com/lego-dreamzzz/71472-la-montgolfiere-narval-d-izzie/p9603	2026-11-22	Brickmo	23.90
-71475-1	17.99	24.99	https://www.avenuedelabrique.com/lego-dreamzzz/71475-la-voiture-de-l-espace-de-m-oz/p9602	2026-11-22	Lucky Bricks	34.98
-71476-1	29.99	46.49	https://www.avenuedelabrique.com/lego-dreamzzz/71476-zoey-et-zian-le-chat-hibou/p9601	2026-11-22	Carrefour [Marketplace]	56.48
-71477-1	89.99	63.04	https://www.avenuedelabrique.com/lego-dreamzzz/71477-la-tour-du-marchand-de-sable/p9600	2026-11-22	Amazon	63.04
-71478-1	99.99	60.99	https://www.avenuedelabrique.com/lego-dreamzzz/71478-le-corbeau-de-minuit-de-la-sorciere-des-cauchemars/p9978	2026-11-22	Cdiscount	70.98
-71479-1	13.99	18.59	https://www.avenuedelabrique.com/lego-dreamzzz/71479-le-chat-moto-de-zoey/p10015	2026-11-22	Carrefour [Marketplace]	28.58
-71480-1	29.99	29.99	https://www.avenuedelabrique.com/lego-dreamzzz/71480-logan-le-puissant-panda/p10014	2026-11-22	JouéClub	34.98
-71481-1	39.99	27.98	https://www.avenuedelabrique.com/lego-dreamzzz/71481-les-animaux-des-reves-d-izzie/p10016	2026-11-22	Amazon	31.97
-71483-1	44.99	41.84	https://www.avenuedelabrique.com/lego-dreamzzz/71483-les-creatures-de-la-sorciere-des-cauchemars/p10017	2026-11-22	Carrefour [Marketplace]	51.83
-71484-1	79.99	67.95	https://www.avenuedelabrique.com/lego-dreamzzz/71484-le-robot-dinosaure-c-rex-de-cooper/p9976	2026-11-22	Brickmo	77.90
-71485-1	129.99	96.99	https://www.avenuedelabrique.com/lego-dreamzzz/71485-mateo-et-z-blob-le-robot-chevalier/p9977	2026-11-22	Lucky Bricks	106.98
-71486-1	199.99	171.24	https://www.avenuedelabrique.com/lego-dreamzzz/71486-le-chateau-nocturnia/p10018	2026-11-22	Carrefour [Marketplace]	176.23
-71487-1	9.99	19.20	https://www.avenuedelabrique.com/lego-dreamzzz/71487-aventures-de-z-blob-robots-et-vehicules/p10528	2026-11-22	Cdiscount	24.19
-71488-1	6.99	9.99	https://www.avenuedelabrique.com/lego-dreamzzz/71488-aventures-de-bunchu-animaux-creatifs/p10529	2026-11-22	Cultura	12.99
-71489-1	13.99	19.99	https://www.avenuedelabrique.com/lego-dreamzzz/71489-l-avion-de-la-manette-de-cooper/p10576	2026-11-22	Brickmo	29.94
-71490-1	19.99	13.99	https://www.avenuedelabrique.com/lego-dreamzzz/71490-izzie-et-bunchurro-le-lapin-joueur/p10573	2026-11-22	Cdiscount	23.98
-71491-1	34.99	48.90	https://www.avenuedelabrique.com/lego-dreamzzz/71491-mateo-et-la-voiture-de-course-de-z-blob/p10578	2026-11-22	Galaxus	48.90
-71492-1	49.99	39.99	https://www.avenuedelabrique.com/lego-dreamzzz/71492-le-cameleon-cracheur-de-feu-de-mateo/p10872	2026-11-22	Amazon	39.99
-71494-1	29.99	29.99	https://www.avenuedelabrique.com/lego-dreamzzz/71494-le-hibou-temporel-de-zoey/p10871	2026-11-22	E.Leclerc	34.89
-71495-1	29.99	29.95	https://www.avenuedelabrique.com/lego-dreamzzz/71495-mateo-contre-le-robot-cyber-cerveau/p10873	2026-11-22	Brickmo	39.90
-71497-1	99.99	58.90	https://www.avenuedelabrique.com/lego-dreamzzz/71497-robot-tigre-de-cooper-et-bolide-de-zero/p10530	2026-11-22	Alternate.fr	68.80
-71499-1	99.99	72.55	https://www.avenuedelabrique.com/lego-dreamzzz/71499-le-camion-spray-de-peinture-de-mateo/p10874	2026-11-22	Carrefour [Marketplace]	77.54
-71500-1	139.99	106.90	https://www.avenuedelabrique.com/lego-dreamzzz/71500-le-sous-marin-requin-des-cauchemars/p10875	2026-11-22	Alternate.fr	116.80
-71508-1	79.99	69.39	https://www.avenuedelabrique.com/lego-dreamzzz/71508-le-gardien-robot-renard/p11318	2026-11-22	Galaxus	69.39
-71512-1	69.99	48.99	https://www.avenuedelabrique.com/lego-dreamzzz/71512-le-sous-marin-crocodile/p11319	2026-11-22	Amazon	48.99
-71513-1	49.99	44.95	https://www.avenuedelabrique.com/lego-dreamzzz/71513-la-pelleteuse-scorpion-des-cauchemars/p11320	2026-11-22	Brickmo	54.90
-71514-1	99.99	67.99	https://www.avenuedelabrique.com/lego-dreamzzz/71514-le-vaisseau-dino/p11321	2026-11-22	Amazon	67.99
-71515-1	139.99	109.99	https://www.avenuedelabrique.com/lego-dreamzzz/71515-le-char-requin-tigre/p11322	2026-11-22	Amazon	109.99
-71804-1	14.99	14.95	https://www.avenuedelabrique.com/lego-ninjago/71804-le-robot-de-combat-d-arin/p9582	2026-11-22	Brickmo	24.90
-71805-1	9.99	9.99	https://www.avenuedelabrique.com/lego-ninjago/71805-pack-de-combat-le-robot-de-jay/p9583	2026-11-22	Fnac [Marketplace]	19.49
-71806-1	19.99	40.95	https://www.avenuedelabrique.com/lego-ninjago/71806-le-robot-elementaire-de-la-terre-de-cole/p9584	2026-11-22	Amazon	40.95
-71807-1	13.99	29.99	https://www.avenuedelabrique.com/lego-ninjago/71807-le-robot-elementaire-de-la-technologie-de-sora/p9585	2026-11-22	Cultura	32.99
-71808-1	29.99	19.89	https://www.avenuedelabrique.com/lego-ninjago/71808-le-robot-elementaire-du-feu-de-kai/p9586	2026-11-22	Golden Brick	24.88
-71809-1	69.99	66.99	https://www.avenuedelabrique.com/lego-ninjago/71809-egalt-le-maitre-dragon/p9587	2026-11-22	Brickeez	66.99
-71810-1	14.99	19.52	https://www.avenuedelabrique.com/lego-ninjago/71810-le-jeune-dragon-riyu/p9816	2026-11-22	Carrefour [Marketplace]	29.51
-71811-1	49.99	46.49	https://www.avenuedelabrique.com/lego-ninjago/71811-le-buggy-tout-terrain-ninja-d-arin/p9815	2026-11-22	Carrefour [Marketplace]	56.48
-71812-1	69.99	105.90	https://www.avenuedelabrique.com/lego-ninjago/71812-le-robot-grimpeur-ninja-de-kai/p9814	2026-11-22	Amazon	105.90
-71813-1	83.99	122.99	https://www.avenuedelabrique.com/lego-ninjago/71813-le-dojo-de-l-ombre-au-masque-de-loup/p9817	2026-11-22	Brickeez	122.99
-71814-1	249.99	265.99	https://www.avenuedelabrique.com/lego-ninjago/71814-la-ville-au-temple-du-tournoi/p10111	2026-11-22	Technic Passion	265.99
-71815-1	37.99	35.33	https://www.avenuedelabrique.com/lego-ninjago/71815-la-bataille-du-dragon-source-de-kai/p9588	2026-11-22	Carrefour [Marketplace]	45.32
-71816-1	9.99	10.99	https://www.avenuedelabrique.com/lego-ninjago/71816-la-moto-de-glace-de-zane/p10112	2026-11-22	Carrefour [Marketplace]	18.98
-71817-1	19.99		https://www.avenuedelabrique.com/lego-ninjago/71817-le-robot-du-pouvoir-elementaire-de-lloyd/p9589	2026-11-22		
-71818-1	49.99	66.00	https://www.avenuedelabrique.com/lego-ninjago/71818-l-arene-de-combat-du-tournoi/p10042	2026-11-22	Amazon	66.00
-71819-1	119.99	101.99	https://www.avenuedelabrique.com/lego-ninjago/71819-le-sanctuaire-de-la-roche-du-dragon/p9813	2026-11-22	Brickeez	101.99
-71819-2	119.99	101.99	https://www.avenuedelabrique.com/lego-ninjago/71819-le-sanctuaire-de-la-roche-du-dragon/p9813	2026-11-22	Brickeez	101.99
-71820-1	89.99	79.99	https://www.avenuedelabrique.com/lego-ninjago/71820-le-vehicule-combine-de-l-equipe-des-ninjas/p10043	2026-11-22	Brickeez	79.99
-71821-1	99.99	99.99	https://www.avenuedelabrique.com/lego-ninjago/71821-le-dragon-titan-de-cole/p10044	2026-11-22	JouéClub	104.98
-71822-1	149.99	159.99	https://www.avenuedelabrique.com/lego-ninjago/71822-le-dragon-source-du-mouvement/p10113	2026-11-22	Brickeez	159.99
-71823-1	9.99	9.99	https://www.avenuedelabrique.com/lego-ninjago/71823-la-toupie-spinjitzu-du-dragon-de-kai/p10519	2026-11-22	Brickmo	19.94
-71824-1	9.99	9.99	https://www.avenuedelabrique.com/lego-ninjago/71824-la-toupie-spinjitzu-du-dragon-de-sora/p10554	2026-11-22	Brickmo	19.94
-71826-1	19.99	16.99	https://www.avenuedelabrique.com/lego-ninjago/71826-pack-de-combat-spinjitzu-du-dragon/p10511	2026-11-22	Brickmo	26.94
-71827-1	9.99	7.99	https://www.avenuedelabrique.com/lego-ninjago/71827-la-super-armure-robot-de-zane/p10512	2026-11-22	Joybuy	11.98
-71828-1	24.99	16.90	https://www.avenuedelabrique.com/lego-ninjago/71828-la-voiture-de-course-a-retrofriction-de-lloyd/p10513	2026-11-22	Cdiscount	19.89
-71829-1	19.99	13.89	https://www.avenuedelabrique.com/lego-ninjago/71829-le-dragon-vert-de-la-foret-de-lloyd/p10460	2026-11-22	Alternate.fr	23.79
-71830-1	49.99	36.29	https://www.avenuedelabrique.com/lego-ninjago/71830-la-moto-tempete-du-robot-de-kai/p10514	2026-11-22	Alternate.fr	46.19
-71831-1	39.99	31.95	https://www.avenuedelabrique.com/lego-ninjago/71831-le-temple-de-spinjitzu-des-ninjas/p10515	2026-11-22	Brickmo	41.90
-71832-1	74.99	90.89	https://www.avenuedelabrique.com/lego-ninjago/71832-croc-de-tonnerre-le-dragon-du-chaos/p10631	2026-11-22	Carrefour [Marketplace]	95.88
-71833-1	49.99	57.99	https://www.avenuedelabrique.com/lego-ninjago/71833-le-super-avion-tempete-de-ras-et-arin/p10516	2026-11-22	Cultura	57.99
-71834-1	99.99	72.90	https://www.avenuedelabrique.com/lego-ninjago/71834-le-robot-ultra-combo-de-zane/p10517	2026-11-22	Alternate.fr	82.80
-71836-1	99.99	72.00	https://www.avenuedelabrique.com/lego-ninjago/71836-arc-le-dragon-de-la-concentration/p10632	2026-11-22	Amazon	72.00
-71837-1	249.99	249.99	https://www.avenuedelabrique.com/lego-ninjago/71837-ateliers-ninjago-city/p10704	2026-11-22	LEGO	249.99
-71838-1	9.99	7.09	https://www.avenuedelabrique.com/lego-ninjago/71838-kai-et-la-course-de-motos/p10900	2026-11-22	Alternate.fr	16.99
-71839-1	19.99	13.89	https://www.avenuedelabrique.com/lego-ninjago/71839-le-robot-de-spinjitzu-d-arin/p10901	2026-11-22	Alternate.fr	23.79
-71840-1	19.99	19.99	https://www.avenuedelabrique.com/lego-ninjago/71840-le-duel-en-voitures-de-course-de-rogue-et-drix/p10897	2026-11-22	LEGO	25.94
-71841-1	39.99	43.00	https://www.avenuedelabrique.com/lego-ninjago/71841-le-village-de-la-tempete-draconique/p10518	2026-11-22	Brickmo	52.95
-71842-1	44.99	44.95	https://www.avenuedelabrique.com/lego-ninjago/71842-rontu-le-maitre-dragon/p10899	2026-11-22	Brickmo	54.90
-71843-1	69.99	65.09	https://www.avenuedelabrique.com/lego-ninjago/71843-le-robot-dragonnier-de-rogue/p10896	2026-11-22	Carrefour [Marketplace]	75.08
-71844-1	89.99	82.34	https://www.avenuedelabrique.com/lego-ninjago/71844-le-vehicule-de-combat-des-ninjas/p10898	2026-11-22	Carrefour [Marketplace]	82.34
+71428-1	9.99	17.31	https://www.avenuedelabrique.com/lego-super-mario/71428-ensemble-d-extension-foret-de-yoshi/p9522	2026-12-08	Amazon	17.31
+71429-1	19.99	18.71	https://www.avenuedelabrique.com/lego-super-mario/71429-ensemble-d-extension-carottin-et-la-boutique-toad/p9496	2026-12-08	Deparkatre	22.79
+71430-1	13.99		https://www.avenuedelabrique.com/lego-super-mario/71430-ensemble-d-extension-aventure-dans-la-neige-pour-la-famille-pingouin/p9497	2026-12-08		
+71431-1	29.99	45.00	https://www.avenuedelabrique.com/lego-super-mario/71431-ensemble-d-extension-bolide-de-bowser/p9521	2026-12-08	BrickPlus	49.40
+71432-1	26.99	149.97	https://www.avenuedelabrique.com/lego-super-mario/71432-ensemble-d-extension-aventure-dans-l-epave-engloutie-avec-dorrie/p9523	2026-12-08	Amazon	149.97
+71433-1	14.99	11.93	https://www.avenuedelabrique.com/lego-super-mario/71433-terrain-de-jeu-des-goombas/p10065	2026-12-08	Deparkatre	16.01
+71434-1	54.99	53.45	https://www.avenuedelabrique.com/lego-super-mario/71434-set-de-createur-jungle-cassis/p10068	2026-12-08	Amazon	53.45
+71435-1	64.99	53.31	https://www.avenuedelabrique.com/lego-super-mario/71435-combat-contre-roy-au-chateau-de-peach/p9926	2026-12-08	Deparkatre	59.49
+71436-1	74.99	166.46	https://www.avenuedelabrique.com/lego-super-mario/71436-le-manoir-hante-du-roi-boo/p9927	2026-12-08	Fnac [Marketplace]	166.46
+71437-1	119.99	97.99	https://www.avenuedelabrique.com/lego-super-mario/71437-le-train-bowser-express/p9928	2026-12-08	Deparkatre	104.55
+71438-1	129.99	129.99	https://www.avenuedelabrique.com/lego-super-mario/71438-super-mario-world-mario-et-yoshi/p10231	2026-12-08	JouéClub	134.98
+71439-1	49.99	48.21	https://www.avenuedelabrique.com/lego-super-mario/71439-les-aventures-de-lego-mario-interactif/p10067	2026-12-08	Deparkatre	52.72
+71440-1	49.99	40.00	https://www.avenuedelabrique.com/lego-super-mario/71440-les-aventures-de-lego-luigi-interactif/p10066	2026-12-08	Deparkatre	44.51
+71441-1	49.99	41.95	https://www.avenuedelabrique.com/lego-super-mario/71441-les-aventures-de-lego-peach-interactive/p10064	2026-12-08	Brickmo	51.90
+71471-1	5.99	9.29	https://www.avenuedelabrique.com/lego-dreamzzz/71471-la-voiture-tout-terrain-de-mateo/p9604	2026-12-08	Carrefour [Marketplace]	19.28
+71472-1	8.99	13.95	https://www.avenuedelabrique.com/lego-dreamzzz/71472-la-montgolfiere-narval-d-izzie/p9603	2026-12-08	Brickmo	23.90
+71475-1	17.99	26.38	https://www.avenuedelabrique.com/lego-dreamzzz/71475-la-voiture-de-l-espace-de-m-oz/p9602	2026-12-08	Deparkatre	35.73
+71476-1	29.99	46.49	https://www.avenuedelabrique.com/lego-dreamzzz/71476-zoey-et-zian-le-chat-hibou/p9601	2026-12-08	Carrefour [Marketplace]	56.48
+71477-1	89.99	74.95	https://www.avenuedelabrique.com/lego-dreamzzz/71477-la-tour-du-marchand-de-sable/p9600	2026-12-08	Brickmo	84.90
+71478-1	99.99	92.99	https://www.avenuedelabrique.com/lego-dreamzzz/71478-le-corbeau-de-minuit-de-la-sorciere-des-cauchemars/p9978	2026-12-08	Carrefour [Marketplace]	102.98
+71479-1	13.99	19.95	https://www.avenuedelabrique.com/lego-dreamzzz/71479-le-chat-moto-de-zoey/p10015	2026-12-08	Brickmo	29.90
+71480-1	29.99	42.20	https://www.avenuedelabrique.com/lego-dreamzzz/71480-logan-le-puissant-panda/p10014	2026-12-08	Amazon	42.20
+71481-1	39.99	30.99	https://www.avenuedelabrique.com/lego-dreamzzz/71481-les-animaux-des-reves-d-izzie/p10016	2026-12-08	Cultura	33.99
+71483-1	44.99	44.95	https://www.avenuedelabrique.com/lego-dreamzzz/71483-les-creatures-de-la-sorciere-des-cauchemars/p10017	2026-12-08	Brickmo	54.90
+71484-1	79.99	67.95	https://www.avenuedelabrique.com/lego-dreamzzz/71484-le-robot-dinosaure-c-rex-de-cooper/p9976	2026-12-08	Brickmo	77.90
+71485-1	129.99	96.99	https://www.avenuedelabrique.com/lego-dreamzzz/71485-mateo-et-z-blob-le-robot-chevalier/p9977	2026-12-08	Lucky Bricks	106.98
+71486-1	199.99	152.90	https://www.avenuedelabrique.com/lego-dreamzzz/71486-le-chateau-nocturnia/p10018	2026-12-08	Auchan	152.90
+71487-1	9.99	19.20	https://www.avenuedelabrique.com/lego-dreamzzz/71487-aventures-de-z-blob-robots-et-vehicules/p10528	2026-12-08	Cdiscount	24.19
+71488-1	6.99	9.99	https://www.avenuedelabrique.com/lego-dreamzzz/71488-aventures-de-bunchu-animaux-creatifs/p10529	2026-12-08	Cultura	12.99
+71489-1	13.99	19.89	https://www.avenuedelabrique.com/lego-dreamzzz/71489-l-avion-de-la-manette-de-cooper/p10576	2026-12-08	Amazon	23.88
+71490-1	19.99	16.99	https://www.avenuedelabrique.com/lego-dreamzzz/71490-izzie-et-bunchurro-le-lapin-joueur/p10573	2026-12-08	KidInn	19.98
+71491-1	34.99	49.00	https://www.avenuedelabrique.com/lego-dreamzzz/71491-mateo-et-la-voiture-de-course-de-z-blob/p10578	2026-12-08	Brickmo	58.95
+71492-1	49.99	39.99	https://www.avenuedelabrique.com/lego-dreamzzz/71492-le-cameleon-cracheur-de-feu-de-mateo/p10872	2026-12-08	Amazon	39.99
+71494-1	29.99	29.99	https://www.avenuedelabrique.com/lego-dreamzzz/71494-le-hibou-temporel-de-zoey/p10871	2026-12-08	E.Leclerc	34.89
+71495-1	29.99	27.89	https://www.avenuedelabrique.com/lego-dreamzzz/71495-mateo-contre-le-robot-cyber-cerveau/p10873	2026-12-08	Carrefour [Marketplace]	37.88
+71497-1	99.99	58.90	https://www.avenuedelabrique.com/lego-dreamzzz/71497-robot-tigre-de-cooper-et-bolide-de-zero/p10530	2026-12-08	Alternate.fr	68.80
+71499-1	99.99	72.90	https://www.avenuedelabrique.com/lego-dreamzzz/71499-le-camion-spray-de-peinture-de-mateo/p10874	2026-12-08	Alternate.fr	82.80
+71500-1	139.99	110.95	https://www.avenuedelabrique.com/lego-dreamzzz/71500-le-sous-marin-requin-des-cauchemars/p10875	2026-12-08	Brickmo	120.90
+71508-1	79.99	73.90	https://www.avenuedelabrique.com/lego-dreamzzz/71508-le-gardien-robot-renard/p11318	2026-12-08	Galaxus	73.90
+71512-1	69.99	63.00	https://www.avenuedelabrique.com/lego-dreamzzz/71512-le-sous-marin-crocodile/p11319	2026-12-08	Amazon	63.00
+71513-1	49.99	44.92	https://www.avenuedelabrique.com/lego-dreamzzz/71513-la-pelleteuse-scorpion-des-cauchemars/p11320	2026-12-08	Galaxus	44.92
+71514-1	99.99	67.99	https://www.avenuedelabrique.com/lego-dreamzzz/71514-le-vaisseau-dino/p11321	2026-12-08	Amazon	67.99
+71515-1	139.99	109.99	https://www.avenuedelabrique.com/lego-dreamzzz/71515-le-char-requin-tigre/p11322	2026-12-08	Amazon	109.99
+71804-1	14.99	14.95	https://www.avenuedelabrique.com/lego-ninjago/71804-le-robot-de-combat-d-arin/p9582	2026-12-08	Brickmo	24.90
+71805-1	9.99	9.99	https://www.avenuedelabrique.com/lego-ninjago/71805-pack-de-combat-le-robot-de-jay/p9583	2026-12-08	Fnac [Marketplace]	19.49
+71806-1	19.99	44.90	https://www.avenuedelabrique.com/lego-ninjago/71806-le-robot-elementaire-de-la-terre-de-cole/p9584	2026-12-08	Amazon	44.90
+71807-1	13.99	22.77	https://www.avenuedelabrique.com/lego-ninjago/71807-le-robot-elementaire-de-la-technologie-de-sora/p9585	2026-12-08	Amazon	26.76
+71808-1	29.99	26.99	https://www.avenuedelabrique.com/lego-ninjago/71808-le-robot-elementaire-du-feu-de-kai/p9586	2026-12-08	Conrad	33.98
+71809-1	69.99	69.95	https://www.avenuedelabrique.com/lego-ninjago/71809-egalt-le-maitre-dragon/p9587	2026-12-08	Brickmo	79.90
+71810-1	14.99	42.94	https://www.avenuedelabrique.com/lego-ninjago/71810-le-jeune-dragon-riyu/p9816	2026-12-08	Amazon	42.94
+71811-1	49.99	48.95	https://www.avenuedelabrique.com/lego-ninjago/71811-le-buggy-tout-terrain-ninja-d-arin/p9815	2026-12-08	Brickmo	58.90
+71812-1	69.99	107.03	https://www.avenuedelabrique.com/lego-ninjago/71812-le-robot-grimpeur-ninja-de-kai/p9814	2026-12-08	Amazon	107.03
+71813-1	83.99	129.95	https://www.avenuedelabrique.com/lego-ninjago/71813-le-dojo-de-l-ombre-au-masque-de-loup/p9817	2026-12-08	Brickmo	139.90
+71814-1	249.99	265.99	https://www.avenuedelabrique.com/lego-ninjago/71814-la-ville-au-temple-du-tournoi/p10111	2026-12-08	Technic Passion	265.99
+71815-1	37.99	35.33	https://www.avenuedelabrique.com/lego-ninjago/71815-la-bataille-du-dragon-source-de-kai/p9588	2026-12-08	Carrefour [Marketplace]	45.32
+71816-1	9.99	10.99	https://www.avenuedelabrique.com/lego-ninjago/71816-la-moto-de-glace-de-zane/p10112	2026-12-08	Carrefour [Marketplace]	18.98
+71817-1	19.99		https://www.avenuedelabrique.com/lego-ninjago/71817-le-robot-du-pouvoir-elementaire-de-lloyd/p9589	2026-12-08		
+71818-1	49.99	72.26	https://www.avenuedelabrique.com/lego-ninjago/71818-l-arene-de-combat-du-tournoi/p10042	2026-12-08	Amazon	72.26
+71819-1	119.99	114.99	https://www.avenuedelabrique.com/lego-ninjago/71819-le-sanctuaire-de-la-roche-du-dragon/p9813	2026-12-08	The Place 2 Brick	119.98
+71819-2	119.99	114.99	https://www.avenuedelabrique.com/lego-ninjago/71819-le-sanctuaire-de-la-roche-du-dragon/p9813	2026-12-08	The Place 2 Brick	119.98
+71820-1	89.99	98.99	https://www.avenuedelabrique.com/lego-ninjago/71820-le-vehicule-combine-de-l-equipe-des-ninjas/p10043	2026-12-08	Vertbaudet	106.98
+71821-1	99.99	99.99	https://www.avenuedelabrique.com/lego-ninjago/71821-le-dragon-titan-de-cole/p10044	2026-12-08	JouéClub	104.98
+71822-1	149.99	149.99	https://www.avenuedelabrique.com/lego-ninjago/71822-le-dragon-source-du-mouvement/p10113	2026-12-08	JouéClub	154.98
+71823-1	9.99	7.99	https://www.avenuedelabrique.com/lego-ninjago/71823-la-toupie-spinjitzu-du-dragon-de-kai/p10519	2026-12-08	Cultura	10.99
+71824-1	9.99	9.99	https://www.avenuedelabrique.com/lego-ninjago/71824-la-toupie-spinjitzu-du-dragon-de-sora/p10554	2026-12-08	Brickmo	19.94
+71826-1	19.99	16.99	https://www.avenuedelabrique.com/lego-ninjago/71826-pack-de-combat-spinjitzu-du-dragon/p10511	2026-12-08	Brickmo	26.94
+71827-1	9.99	9.99	https://www.avenuedelabrique.com/lego-ninjago/71827-la-super-armure-robot-de-zane/p10512	2026-12-08	LToys	18.98
+71828-1	24.99	15.99	https://www.avenuedelabrique.com/lego-ninjago/71828-la-voiture-de-course-a-retrofriction-de-lloyd/p10513	2026-12-08	Amazon	19.98
+71829-1	19.99	17.03	https://www.avenuedelabrique.com/lego-ninjago/71829-le-dragon-vert-de-la-foret-de-lloyd/p10460	2026-12-08	Galaxus	20.93
+71830-1	49.99	44.95	https://www.avenuedelabrique.com/lego-ninjago/71830-la-moto-tempete-du-robot-de-kai/p10514	2026-12-08	Brickmo	54.90
+71831-1	39.99	29.29	https://www.avenuedelabrique.com/lego-ninjago/71831-le-temple-de-spinjitzu-des-ninjas/p10515	2026-12-08	Alternate.fr	39.19
+71832-1	74.99	118.91	https://www.avenuedelabrique.com/lego-ninjago/71832-croc-de-tonnerre-le-dragon-du-chaos/p10631	2026-12-08	Cdiscount	128.91
+71833-1	49.99	84.65	https://www.avenuedelabrique.com/lego-ninjago/71833-le-super-avion-tempete-de-ras-et-arin/p10516	2026-12-08	Amazon	84.65
+71834-1	99.99	89.99	https://www.avenuedelabrique.com/lego-ninjago/71834-le-robot-ultra-combo-de-zane/p10517	2026-12-08	JouéClub	94.98
+71836-1	99.99	84.60	https://www.avenuedelabrique.com/lego-ninjago/71836-arc-le-dragon-de-la-concentration/p10632	2026-12-08	Galaxus	84.60
+71837-1	249.99	249.00	https://www.avenuedelabrique.com/lego-ninjago/71837-ateliers-ninjago-city/p10704	2026-12-08	Galaxus	249.00
+71838-1	9.99	7.81	https://www.avenuedelabrique.com/lego-ninjago/71838-kai-et-la-course-de-motos/p10900	2026-12-08	Deparkatre	11.89
+71839-1	19.99	17.99	https://www.avenuedelabrique.com/lego-ninjago/71839-le-robot-de-spinjitzu-d-arin/p10901	2026-12-08	Conrad	24.98
+71840-1	19.99	19.99	https://www.avenuedelabrique.com/lego-ninjago/71840-le-duel-en-voitures-de-course-de-rogue-et-drix/p10897	2026-12-08	LEGO	25.94
+71841-1	39.99	44.95	https://www.avenuedelabrique.com/lego-ninjago/71841-le-village-de-la-tempete-draconique/p10518	2026-12-08	Brickmo	54.90
+71842-1	44.99	44.95	https://www.avenuedelabrique.com/lego-ninjago/71842-rontu-le-maitre-dragon/p10899	2026-12-08	Brickmo	54.90
+71843-1	69.99	74.95	https://www.avenuedelabrique.com/lego-ninjago/71843-le-robot-dragonnier-de-rogue/p10896	2026-12-08	Brickmo	84.90
+71844-1	89.99	83.69	https://www.avenuedelabrique.com/lego-ninjago/71844-le-vehicule-de-combat-des-ninjas/p10898	2026-12-08	Carrefour [Marketplace]	93.68
 71845-1	99.99	84.99	https://www.avenuedelabrique.com/lego-ninjago/71845-l-avion-robot-de-lloyd/p10892	2026-11-22	JouéClub	89.98
 71846-1	119.99	85.00	https://www.avenuedelabrique.com/lego-ninjago/71846-le-robot-du-chevalier-de-feu/p10894	2026-11-22	E.Leclerc	89.90
 71847-1	149.99	104.99	https://www.avenuedelabrique.com/lego-ninjago/71847-le-dragon-gardien/p10895	2026-11-22	Amazon	104.99
@@ -1655,7 +1658,7 @@ code	prix	meilleur	url	date	marchand	total
 71882-1	89.99	89.99	https://www.avenuedelabrique.com/lego-ninjago/71882-gardoz-le-dragon-metamorphe/p13933	2026-12-03	LEGO	89.99
 71883-1	139.99	139.99	https://www.avenuedelabrique.com/lego-ninjago/71883-le-bounty/p13931	2026-12-03	LEGO	139.99
 71887-1	129.99	110.49	https://www.avenuedelabrique.com/lego-ninjago/71887-le-robot-demon-oni/p13857	2026-12-01	LToys	110.49
-71888-1	279.99	279.99	https://www.avenuedelabrique.com/lego-ninjago/71888-le-dojo-ninja-d-ivo/p13645	2026-11-30	LEGO	279.99
+71888-1	279.99	279.99	https://www.avenuedelabrique.com/lego-ninjago/71888-le-dojo-ninja-d-ivo/p13645	2026-12-08	LEGO	279.99
 71889-1	69.99	69.99	https://www.avenuedelabrique.com/lego-ninjago/71889-le-robot-de-combat-terrestre/p13930	2026-12-03	LEGO	69.99
 72031-1	14.99	14.95	https://www.avenuedelabrique.com/lego-super-mario/72031-mario-kart-yoshimoto/p10263	2026-11-22	Brickmo	24.90
 72032-1	19.99	17.95	https://www.avenuedelabrique.com/lego-super-mario/72032-mario-kart-kart-standard/p10264	2026-11-22	Brickmo	27.90
@@ -1694,19 +1697,19 @@ code	prix	meilleur	url	date	marchand	total
 72156-1	29.99	24.99	https://www.avenuedelabrique.com/lego-pokemon/72156-smart-play-l-aventure-de-carapuce-avec-le-buggy-du-dresseur/p11870	2026-12-07	Carrefour	26.98
 72157-1	19.99	13.99	https://www.avenuedelabrique.com/lego-pokemon/72157-smart-play-salameche-et-racaillou-le-combat-dans-la-grotte/p11861	2026-12-07	Amazon	17.98
 72158-1	34.99	34.99	https://www.avenuedelabrique.com/lego-pokemon/72158-smart-play-combat-entre-poussacha-chochodile-et-coiffeton/p11872	2026-12-07	LEGO	40.94
-72159-1	14.99	9.99	https://www.avenuedelabrique.com/lego-pokemon/72159-smart-play-le-concert-de-rondoudou/p11871	2026-11-21	Carrefour	11.98
+72159-1	14.99	9.99	https://www.avenuedelabrique.com/lego-pokemon/72159-smart-play-le-concert-de-rondoudou/p11871	2026-12-08	Carrefour	11.98
 72160-1	99.99	69.99	https://www.avenuedelabrique.com/lego-pokemon/72160-arcanin/p12247	2026-11-23	Amazon	69.99
-72161-1	49.99	34.99	https://www.avenuedelabrique.com/lego-pokemon/72161-smart-play-recherche-de-mew-fabuleux-en-drone/p11869	2026-11-21	Cdiscount	34.99
-72162-1	59.99	39.99	https://www.avenuedelabrique.com/lego-pokemon/72162-smart-play-chasse-au-tresor-d-evoli-et-lokhlass/p11867	2026-11-21	Amazon	39.99
-72163-1	69.99	55.99	https://www.avenuedelabrique.com/lego-pokemon/72163-smart-play-l-evasion-du-labo-de-mewtwo/p11864	2026-11-21	Carrefour	55.99
-72164-1	69.99	48.99	https://www.avenuedelabrique.com/lego-pokemon/72164-smart-play-pikachu-et-la-cabane-d-entrainement/p11862	2026-11-21	Amazon	48.99
-72165-1	79.99	55.99	https://www.avenuedelabrique.com/lego-pokemon/72165-smart-play-le-combat-entre-noctali-et-carchacrok/p11865	2026-11-21	Amazon	55.99
+72161-1	49.99	34.99	https://www.avenuedelabrique.com/lego-pokemon/72161-smart-play-recherche-de-mew-fabuleux-en-drone/p11869	2026-12-08	Cdiscount	34.99
+72162-1	59.99	39.99	https://www.avenuedelabrique.com/lego-pokemon/72162-smart-play-chasse-au-tresor-d-evoli-et-lokhlass/p11867	2026-12-08	Amazon	39.99
+72163-1	69.99	55.99	https://www.avenuedelabrique.com/lego-pokemon/72163-smart-play-l-evasion-du-labo-de-mewtwo/p11864	2026-12-08	Amazon	55.99
+72164-1	69.99	49.99	https://www.avenuedelabrique.com/lego-pokemon/72164-smart-play-pikachu-et-la-cabane-d-entrainement/p11862	2026-12-08	Amazon	49.99
+72165-1	79.99	55.99	https://www.avenuedelabrique.com/lego-pokemon/72165-smart-play-le-combat-entre-noctali-et-carchacrok/p11865	2026-12-08	Amazon	55.99
 72166-1	89.99	61.50	https://www.avenuedelabrique.com/lego-pokemon/72166-smart-play-l-affrontement-terrifiant-entre-osselait-et-ectoplasma/p11868	2026-11-27	Amazon	61.50
 72167-1	119.99	83.99	https://www.avenuedelabrique.com/lego-pokemon/72167-smart-play-le-combat-ultime-entre-dracaufeu-et-voltali/p11863	2026-11-27	Amazon	83.99
-72168-1	129.99	92.99	https://www.avenuedelabrique.com/lego-pokemon/72168-rayquaza/p12248	2026-11-21	Amazon	92.99
+72168-1	129.99	99.99	https://www.avenuedelabrique.com/lego-pokemon/72168-rayquaza/p12248	2026-12-08	Amazon	99.99
 72306-1	159.99	129.95	https://www.avenuedelabrique.com/lego-icons/72306-playstation/p12794	2026-11-27	Brickmo	139.90
 72423-1	119.99	85.00	https://www.avenuedelabrique.com/lego-icons/72423-shrek-l-ane-et-le-chat-potte/p11767	2026-11-23	BrickPlus	85.00
-72537-1	69.99	46.90	https://www.avenuedelabrique.com/lego-kpop-demon-hunters/72537-derpy-le-tigre-et-suzy-la-pie/p11913	2026-11-21	Amazon	46.90
+72537-1	69.99	46.90	https://www.avenuedelabrique.com/lego-kpop-demon-hunters/72537-derpy-le-tigre-et-suzy-la-pie/p11913	2026-12-08	Amazon	46.90
 75372-1	29.99	16.19	https://www.avenuedelabrique.com/lego-star-wars/75372-pack-de-combat-des-clone-troopers-et-droides-de-combat/p9577	2026-11-23	Carrefour	18.18
 75373-1	21.99	17.00	https://www.avenuedelabrique.com/lego-star-wars/75373-pack-de-combat-de-l-embuscade-sur-mandalore/p10077	2026-11-23	BrickPlus	21.40
 75374-1	139.99	124.95	https://www.avenuedelabrique.com/lego-star-wars/75374-le-onyx-cinder/p10244	2026-11-23	Brickmo	134.90
@@ -1821,7 +1824,7 @@ code	prix	meilleur	url	date	marchand	total
 75644-1	79.99	55.99	https://www.avenuedelabrique.com/lego-one-piece/75644-dorry-contre-brogy-les-geants-de-little-garden/p11696	2026-11-23	Amazon	55.99
 75645-1	99.99	69.99	https://www.avenuedelabrique.com/lego-one-piece/75645-bataille-au-chateau-de-drum/p11694	2026-11-23	Cdiscount	69.99
 75646-1	169.99	118.99	https://www.avenuedelabrique.com/lego-one-piece/75646-le-navire-de-la-marine-de-garp/p11697	2026-11-23	Amazon	118.99
-75647-1	69.99	69.99	https://www.avenuedelabrique.com/lego-one-piece/75647-fruit-du-gum-gum/p11574	2026-11-21	LEGO	69.99
+75647-1	69.99	69.99	https://www.avenuedelabrique.com/lego-one-piece/75647-fruit-du-gum-gum/p11574	2026-12-08	LEGO	69.99
 75680-1				2026-11-23		
 75681-1	20.99	20.99	https://www.avenuedelabrique.com/lego-wicked/75681-glinda-elphaba-et-nessarose-a-l-universite-de-shiz/p10254	2026-11-23	The Place 2 Brick	25.98
 75682-1	54.99	38.49	https://www.avenuedelabrique.com/lego-wicked/75682-figurines-d-elphaba-et-de-glinda/p10251	2026-11-23	JouéClub	43.48
@@ -2042,8 +2045,8 @@ code	prix	meilleur	url	date	marchand	total
 77094-1			https://www.avenuedelabrique.com/lego-zelda/77094-link-and-epona/p12849	2026-12-06		
 77117-1	9.99	8.25	https://www.avenuedelabrique.com/lego-sonic-the-hedgehog/77117-sonic-le-bolide-ultra-rapide/p11358	2026-11-24	Brickmo	18.20
 77118-1	39.99	29.49	https://www.avenuedelabrique.com/lego-sonic-the-hedgehog/77118-la-voiture-de-silver-contre-le-monster-truck-de-knuckles/p11357	2026-11-24	Alternate.fr	39.39
-77119-1	29.99	20.99	https://www.avenuedelabrique.com/lego-sonic-the-hedgehog/77119-le-tornado-1-de-tails/p11802	2026-11-21	Amazon	24.98
-77120-1	49.99	40.99	https://www.avenuedelabrique.com/lego-sonic-the-hedgehog/77120-le-robot-de-shadow-contre-le-g-u-n-trooper/p11812	2026-11-21	Cdiscount	40.99
+77119-1	29.99	20.99	https://www.avenuedelabrique.com/lego-sonic-the-hedgehog/77119-le-tornado-1-de-tails/p11802	2026-12-08	Alternate.fr	30.89
+77120-1	49.99	49.99	https://www.avenuedelabrique.com/lego-sonic-the-hedgehog/77120-le-robot-de-shadow-contre-le-g-u-n-trooper/p11812	2026-12-08	LEGO	55.94
 77237-1	26.99	16.99	https://www.avenuedelabrique.com/lego-speed-champions/77237-voiture-de-sport-dodge-challenger-srt-hellcat/p10797	2026-11-24	Amazon	20.98
 77238-1	49.99	31.44	https://www.avenuedelabrique.com/lego-speed-champions/77238-lamborghini-revuelto-et-huracan-sto/p10798	2026-11-24	Alternate.fr	41.34
 77239-1	26.99	16.99	https://www.avenuedelabrique.com/lego-speed-champions/77239-supercar-porsche-911-gt3-rs/p10799	2026-11-24	Amazon	20.98
@@ -2109,8 +2112,8 @@ code	prix	meilleur	url	date	marchand	total
 80119-1	99.99	99.99	https://www.avenuedelabrique.com/lego-saisonnier/80119-tableau-vivant-le-galop-des-chevaux/p11237	2026-12-06	LEGO	99.99
 80120-1	49.99	49.99	https://www.avenuedelabrique.com/lego-saisonnier/80120-saut-de-la-carpe-symbole-de-prosperite/p11793	2026-11-25	LEGO	55.94
 80121-1	109.99	109.99	https://www.avenuedelabrique.com/lego-saisonnier/80121-l-auberge-traditionnelle-du-clair-de-lune/p11794	2026-11-25	LEGO	109.99
-80122-1	69.99	59.49	https://www.avenuedelabrique.com/lego-chinese-festivals/80122-pixiu-de-bon-augure-sous-l-arbre-du-bonheur/p13651	2026-11-30	LToys	68.48
-80123-1	99.99	84.99	https://www.avenuedelabrique.com/lego-chinese-festivals/80123-le-voyage-de-la-fete-du-printemps/p13649	2026-11-30	LToys	93.98
+80122-1	69.99	59.49	https://www.avenuedelabrique.com/lego-chinese-festivals/80122-pixiu-de-bon-augure-sous-l-arbre-du-bonheur/p13651	2026-12-08	LToys	68.48
+80123-1	99.99	84.99	https://www.avenuedelabrique.com/lego-chinese-festivals/80123-le-voyage-de-la-fete-du-printemps/p13649	2026-12-08	LToys	93.98
 854326-1	5.99	5.99	https://www.avenuedelabrique.com/porte-cles-lego/854326-porte-cles-le-mandalorien/p11684	2026-12-05	LEGO	11.94
 854327-1	5.99	5.99	https://www.avenuedelabrique.com/porte-cles-lego/854327-porte-cles-simba/p11381	2026-12-05	LEGO	11.94
 854328-1	5.99	5.99	https://www.avenuedelabrique.com/porte-cles-lego/854328-porte-cles-dumbo/p11380	2026-12-05	LEGO	11.94
