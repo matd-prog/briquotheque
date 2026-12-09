@@ -1,4 +1,4 @@
-#date 2026-12-08
+#date 2026-12-09
 code	nom	theme	sous_theme	annee	sortie	fin	pieces	figurines	image
 21064-1	Paris - City of Love	Architecture	Iconic Landmarks	2026	2026-01-01	2028-12-31	958		https://images.brickset.com/sets/images/21064-1.jpg
 31218-1	Japanese Cherry Blossom Landscape	Art	Paintings	2026	2026-01-01	2028-12-31	1892		https://images.brickset.com/sets/images/31218-1.jpg
@@ -668,8 +668,9 @@ BOOKENDS-1	Minifigure Bookends	Gear	Housewares	2026	2026-11-26				https://images
 40903-1	Mini Poinsettias	Botanicals	Promotional	2026	2026-12-02		232		https://images.brickset.com/sets/images/40903-1.jpg
 6695501-1	Giftbox	Promotional	LEGO brand stores	2026	2026-12-02	2026-12-05	46		https://images.brickset.com/sets/images/6695501-1.jpg
 L0002243-1	Sandcrawler	Star Wars	Magazine Gift	2026	2026-12-04		74		https://images.brickset.com/sets/images/L0002243-1.jpg
-40904-1	Festive Gingerbread Lantern	Creator	Seasonal	2026	2026-12-09	2026-12-13	126		https://images.brickset.com/sets/images/40904-1.jpg
+40904-1	Festive Gingerbread Lantern	Creator	Seasonal	2026	2026-12-09	2026-12-16	126		https://images.brickset.com/sets/images/40904-1.jpg
 L0002296-1	Snowmobile	Technic	Magazine Gift	2026	2026-12-31		80		https://images.brickset.com/sets/images/L0002296-1.jpg
+31222-1	Vincent van Gogh - Almond Blossom	Art	Paintings	2027	2027-01-01		2903		https://images.brickset.com/sets/images/31222-1.jpg
 67012-1	The Joker Wall Art Comic Cover	Art	Licensed	2027	2027-01-01		1849		https://images.brickset.com/sets/images/67012-1.jpg
 11515-1	Peony Bouquet	Botanicals	Botanical Collection	2027	2027-01-01		633		https://images.brickset.com/sets/images/11515-1.jpg
 11516-1	Cherry Blossom Branches	Botanicals	Botanical Collection	2027	2027-01-01		405		https://images.brickset.com/sets/images/11516-1.jpg
@@ -729,6 +730,7 @@ L0002296-1	Snowmobile	Technic	Magazine Gift	2026	2026-12-31		80		https://images.
 30745-1	Anna's Sandwich Stand Visit	Disney	Frozen	2027	2027-01-01		38		https://images.brickset.com/sets/images/30745-1.jpg
 43324-1	Lady and the Tramp	Disney	Lady and the Tramp	2027	2027-01-01		1044		https://images.brickset.com/sets/images/43324-1.jpg
 43340-1	Sulley, Mike & Boo	Disney	Monsters, Inc.	2027	2027-01-01		1052		https://images.brickset.com/sets/images/43340-1.jpg
+43057-1	F1 Race Week Calendar 2027	Editions	Formula 1	2027	2027-01-01		1006		https://images.brickset.com/sets/images/43057-1.jpg
 77084-1	P-1000	Fortnite	Sculptures	2027	2027-01-01		1103		https://images.brickset.com/sets/images/77084-1.jpg
 77088-1	Guaco's Tacos	Fortnite	Sculptures	2027	2027-01-01		193		https://images.brickset.com/sets/images/77088-1.jpg
 30747-1	Liann's Car & Puppy	Friends		2027	2027-01-01		65		https://images.brickset.com/sets/images/30747-1.jpg
@@ -743,8 +745,10 @@ L0002296-1	Snowmobile	Technic	Magazine Gift	2026	2026-12-31		80		https://images.
 11392-1	Dune: Shai-Hulud - Sandworm of Arrakis	Icons	Dune	2027	2027-01-01		1837		https://images.brickset.com/sets/images/11392-1.jpg
 11394-1	French Bulldog Puppy	Icons	Pets	2027	2027-01-01		1417		https://images.brickset.com/sets/images/11394-1.jpg
 30753-1	Thor's Goat Boat	Marvel Super Heroes	Thor: Love and Thunder	2027	2027-01-01		59		https://images.brickset.com/sets/images/30753-1.jpg
+67002-1	Scarlet Spider Mech vs. Lasher	Marvel Super Heroes	Spider-Man	2027	2027-01-01		146		https://images.brickset.com/sets/images/67002-1.jpg
 67005-1	Marvel What If...? Doctor Strange Supreme	Marvel Super Heroes	What If...?	2027	2027-01-01		814		https://images.brickset.com/sets/images/67005-1.jpg
 67006-1	The Marvel Skyline	Marvel Super Heroes	Miscellaneous	2027	2027-01-01		1261		https://images.brickset.com/sets/images/67006-1.jpg
+67022-1	Spider-Man 3 Logo	Marvel Super Heroes	Spider-Man 3	2027	2027-01-01		480		https://images.brickset.com/sets/images/67022-1.jpg
 67023-1	Marvel Rivals: Jeff the Land Shark	Marvel Super Heroes	Marvel Rivals	2027	2027-01-01		495		https://images.brickset.com/sets/images/67023-1.jpg
 30757-1	The Desert Attack	Minecraft	Promotional	2027	2027-01-01		42		https://images.brickset.com/sets/images/30757-1.jpg
 30748-1	Ras' Tiger Speedor	Ninjago	Dragons Rising Season 5: Dragons' Fury	2027	2027-01-01		47		https://images.brickset.com/sets/images/30748-1.jpg
@@ -813,7 +817,6 @@ MINIF80-1	Mini Ferrari F80	Promotional	LEGO brand stores	2027	2027-01-13	2027-01
 42250-1	BMW M 1000 RR	Technic	Licensed	2027	2027-03-01		675		https://images.brickset.com/sets/images/42250-1.jpg
 72119-1	LEGO SMART Play: Extra SMART Brick	SMART Play		2027	2027-04-01		1		
 ISBN9780241846001-1	LEGO Disney Visual Dictionary	Books	Dorling Kindersley	2027	2027-09-02		3		https://images.brickset.com/sets/images/ISBN9780241846001-1.jpg
-31222-1	Vincent van Gogh - Almond Blossom	Art	Paintings	2027			2903		https://images.brickset.com/sets/images/31222-1.jpg
 5010353-1	Desk Pets – Corgi	Books	Ameet	2026			55		https://images.brickset.com/sets/images/5010353-1.jpg
 5010354-1	Desk Pets – Pig	Books	Ameet	2026			43		https://images.brickset.com/sets/images/5010354-1.jpg
 5011178-1	Botanicals Colouring Book	Books	LEGO	2026					https://images.brickset.com/sets/images/5011178-1.jpg
@@ -1105,9 +1108,7 @@ L0002262-1	Raptor in Enclosure	Jurassic World	Magazine Gift	2026			16		https://i
 11222-1	Spidey Monster Truck vs. Green Goblin	Marvel Super Heroes	Spidey and His Amazing Friends	2027			86		https://images.brickset.com/sets/images/11222-1.jpg
 11223-1	Spidey Helicopter, Hulk & Electro's Car	Marvel Super Heroes	Spidey and His Amazing Friends	2027			114		https://images.brickset.com/sets/images/11223-1.jpg
 67001-1	Spider-Man vs. Demo Goblin	Marvel Super Heroes	Spider-Man	2027			82		https://images.brickset.com/sets/images/67001-1.jpg
-67002-1	Scarlet Spider Mech vs. Lasher	Marvel Super Heroes	Spider-Man	2027					https://images.brickset.com/sets/images/67002-1.jpg
 67004-1	Epic Battle: Spider-Man vs. Green Goblin	Marvel Super Heroes	Spider-Man 2002	2027			240		https://images.brickset.com/sets/images/67004-1.jpg
-67022-1	Spider-Man 3 Logo	Marvel Super Heroes	Spider-Man 3	2027					https://images.brickset.com/sets/images/67022-1.jpg
 L0002276-1	Black Panther	Marvel Super Heroes	Magazine Gift	2026			23	1	https://images.brickset.com/sets/images/L0002276-1.jpg
 L0002277-1	Iron Man	Marvel Super Heroes	Magazine Gift	2026			22	1	https://images.brickset.com/sets/images/L0002277-1.jpg
 L0002277-2	Iron Man	Marvel Super Heroes	Magazine Gift	2026			22	1	https://images.brickset.com/sets/images/L0002277-2.jpg
@@ -1162,6 +1163,7 @@ L0002205-1	Dragon Zane	Ninjago	Magazine Gift	2026			12	1
 L0002206-1	Cole	Ninjago	Magazine Gift	2026			1	1	
 L0002207-1	Acid Monster	Ninjago	Magazine Gift	2026			5	1	
 L0002208-1	Arin	Ninjago	Magazine Gift	2026			6	1	https://images.brickset.com/sets/images/L0002208-1.jpg
+L0002210-1	Kai	Ninjago	Magazine Gift	2026					https://images.brickset.com/sets/images/L0002210-1.jpg
 L0002212-1	Zane-Mech	Ninjago	Magazine Gift	2026			99		https://images.brickset.com/sets/images/L0002212-1.jpg
 L0002213-1	Kai vs. Rox	Ninjago	Magazine Gift	2026			13	2	
 L0002214-1	Jay vs. Tentacle Monster	Ninjago	Magazine Gift	2026			25	2	https://images.brickset.com/sets/images/L0002214-1.jpg
@@ -1208,6 +1210,7 @@ L0002217-1	Lloyd and Garmadon	Ninjago	Magazine Gift	2026			5	2
 5011134-1	LNY RED LION DANCER	Promotional	LEGO brand stores	2027					https://images.brickset.com/sets/images/5011134-1.jpg
 5011164-1	Fig Beetle Garden	Promotional	Botanical Collection	2026			149		https://images.brickset.com/sets/images/5011164-1.jpg
 5011181-1	I Love LEGO Store Koshigaya Laketown Tile	Promotional	LEGO brand stores	2026			1		https://images.brickset.com/sets/images/5011181-1.jpg
+5011183-1	Family Fishing Game	Promotional	Insiders Reward	2026					https://images.brickset.com/sets/images/5011183-1.jpg
 6593417-1	Mosaic	Promotional	LEGO brand stores	2026			181		https://images.brickset.com/sets/images/6593417-1.jpg
 6608561-1	Lucky Money Bag	Promotional	LEGO brand stores	2026			49		https://images.brickset.com/sets/images/6608561-1.jpg
 6611591-1	Crescent Moon	Promotional	LEGO brand stores	2026			37		https://images.brickset.com/sets/images/6611591-1.jpg
@@ -1243,6 +1246,7 @@ L0002217-1	Lloyd and Garmadon	Ninjago	Magazine Gift	2026			5	2
 6675226-1	Father's Day Frame	Promotional	LEGO brand stores	2027			27		https://images.brickset.com/sets/images/6675226-1.jpg
 6687605-1	Tram	Promotional	LEGO brand stores	2026			50		https://images.brickset.com/sets/images/6687605-1.jpg
 BGARDEN-1	Butterfly Garden	Promotional	Botanical Collection	2026			151		https://images.brickset.com/sets/images/BGARDEN-1.jpg
+DREIDEL-1	Dreidel	Promotional	LEGO brand stores	2026					https://images.brickset.com/sets/images/DREIDEL-1.jpg
 DUCKY-1	M&T Ducky	Promotional	LEGO brand stores	2026					https://images.brickset.com/sets/images/DUCKY-1.jpg
 EASTEREGG-1	M&T Style Your Egg	Promotional	LEGO brand stores	2026			41		https://images.brickset.com/sets/images/EASTEREGG-1.jpg
 FIRETRUCK-1	City Firetruck	Promotional	LEGO brand stores	2026					https://images.brickset.com/sets/images/FIRETRUCK-1.jpg
@@ -1274,6 +1278,7 @@ L0002239-1	Death Trooper	Star Wars	Magazine Gift	2026			5	1	https://images.brick
 L0002240-1	332nd Clone Trooper	Star Wars	Magazine Gift	2026			5	1	https://images.brickset.com/sets/images/L0002240-1.jpg
 L0002241-1	K-2SO	Star Wars	Magazine Gift	2026			6	1	https://images.brickset.com/sets/images/L0002241-1.jpg
 L0002242-1	Crab Droid	Star Wars	Magazine Gift	2026			54		https://images.brickset.com/sets/images/L0002242-1.jpg
+L0002244-1	Mandalorian Super Commando	Star Wars	Magazine Gift	2026			8		https://images.brickset.com/sets/images/L0002244-1.jpg
 L0002245-1	Jango Fett	Star Wars	Magazine Gift	2026			8	1	https://images.brickset.com/sets/images/L0002245-1.jpg
 L0002245-2	Jango Fett	Star Wars	Magazine Gift	2026			8	1	https://images.brickset.com/sets/images/L0002245-2.jpg
 WORKSHOP-1	R2-D2 Level Up Workshop	Star Wars	Promotional	2026					https://images.brickset.com/sets/images/WORKSHOP-1.jpg
