@@ -1,4 +1,4 @@
-#date 2026-12-09
+#date 2026-12-10
 set	figurine	quantite	nom	bricklink	ressemblance
 0003977811-1	fig-001926	1	Kai (Legacy)	njo0492	0.85
 0011-2	fig-000225	1	Policeman, Black Suit with Pocket and Badge, White Hat (3626a Head)	cop001	0.48
@@ -23219,6 +23219,13 @@ Build-a-Mini-2026	fig-018318	1	Nya, Bright Light Blue Kimono	njo1059	0.93
 Build-a-Mini-2026	fig-018320	1	Dareth, Reddish Brown Robe	njo1061	0.89
 Build-a-Mini-2026	fig-018322	1	P.I.X.A.L., Dark Purple	njo1058	0.67
 Build-a-Mini-2026	fig-018330	1	Pink Reindeer Costume Fan	col472	0.4
+Build-a-Mini-2026	fig-018343	1	17th Century Soldier	lor162	0.3
+Build-a-Mini-2026	fig-018344	1	Pirate Surfer	sh1108	0.39
+Build-a-Mini-2026	fig-018345	1	Hip-Hop Fan	min251	0.33
+Build-a-Mini-2026	fig-018346	1	Tooth Fairy	colshr11	0.39
+Build-a-Mini-2026	fig-018347	1	Caveman	col003	0.48
+Build-a-Mini-2026	fig-018348	1	Farmer Kid	hol420	0.35
+Build-a-Mini-2026	fig-018349	1	Wildlife Rescuer	jw091	0.06
 CELEB2015-1	fig-001408	1	C-3PO, Pearl Gold, Colorful Wires, Plain Legs	sw0700	0.79
 CELEBVI-1	fig-001228	1	Boba Fett, Balaclava Head	sw0431	1.0
 CITYBOOK-1	fig-011559	1	Astronaut, Gold Visor, Goatee Beard	cty1755	0.6

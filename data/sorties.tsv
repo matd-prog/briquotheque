@@ -1,4 +1,4 @@
-#date 2026-12-09
+#date 2026-12-10
 code	nom	theme	sous_theme	annee	sortie	fin	pieces	figurines	image
 21064-1	Paris - City of Love	Architecture	Iconic Landmarks	2026	2026-01-01	2028-12-31	958		https://images.brickset.com/sets/images/21064-1.jpg
 31218-1	Japanese Cherry Blossom Landscape	Art	Paintings	2026	2026-01-01	2028-12-31	1892		https://images.brickset.com/sets/images/31218-1.jpg
@@ -671,7 +671,7 @@ L0002243-1	Sandcrawler	Star Wars	Magazine Gift	2026	2026-12-04		74		https://imag
 40904-1	Festive Gingerbread Lantern	Creator	Seasonal	2026	2026-12-09	2026-12-16	126		https://images.brickset.com/sets/images/40904-1.jpg
 L0002296-1	Snowmobile	Technic	Magazine Gift	2026	2026-12-31		80		https://images.brickset.com/sets/images/L0002296-1.jpg
 31222-1	Vincent van Gogh - Almond Blossom	Art	Paintings	2027	2027-01-01		2903		https://images.brickset.com/sets/images/31222-1.jpg
-67012-1	The Joker Wall Art Comic Cover	Art	Licensed	2027	2027-01-01		1849		https://images.brickset.com/sets/images/67012-1.jpg
+67012-1	The Joker Wall Art Comic Cover	Art	Comics, Cartoons, and Movies	2027	2027-01-01		1849		https://images.brickset.com/sets/images/67012-1.jpg
 11515-1	Peony Bouquet	Botanicals	Botanical Collection	2027	2027-01-01		633		https://images.brickset.com/sets/images/11515-1.jpg
 11516-1	Cherry Blossom Branches	Botanicals	Botanical Collection	2027	2027-01-01		405		https://images.brickset.com/sets/images/11516-1.jpg
 11518-1	Lovely Plants	Botanicals	Happy Plants	2027	2027-01-01		274		https://images.brickset.com/sets/images/11518-1.jpg
@@ -800,6 +800,7 @@ MINIF80-1	Mini Ferrari F80	Promotional	LEGO brand stores	2027	2027-01-13	2027-01
 43332-1	Zootopia's Judy & Nick	Disney	Zootopia	2027	2027-03-01		560		https://images.brickset.com/sets/images/43332-1.jpg
 43058-1	Ferrari SF-26 F1 Car	Editions	Formula 1	2027	2027-03-01		740		https://images.brickset.com/sets/images/43058-1.jpg
 43059-1	Cadillac MAC-26 F1 Car	Editions	Formula 1	2027	2027-03-01		712		https://images.brickset.com/sets/images/43059-1.jpg
+67021-1	Doctor Doom Collector's Edition	Marvel Super Heroes	Avengers: Doomsday	2027	2027-03-01		1421		https://images.brickset.com/sets/images/67021-1.jpg
 71887-1	Oni Demon Mech	Ninjago	Legends	2027	2027-03-01		1326		https://images.brickset.com/sets/images/71887-1.jpg
 77267-1	Ferrari SF-26 F1 Race Car	Speed Champions	Formula 1	2027	2027-03-01		230		https://images.brickset.com/sets/images/77267-1.jpg
 77268-1	Oracle Red Bull Racing RB22 F1 Race Car	Speed Champions	Formula 1	2027	2027-03-01		203		https://images.brickset.com/sets/images/77268-1.jpg
@@ -1163,7 +1164,7 @@ L0002205-1	Dragon Zane	Ninjago	Magazine Gift	2026			12	1
 L0002206-1	Cole	Ninjago	Magazine Gift	2026			1	1	
 L0002207-1	Acid Monster	Ninjago	Magazine Gift	2026			5	1	
 L0002208-1	Arin	Ninjago	Magazine Gift	2026			6	1	https://images.brickset.com/sets/images/L0002208-1.jpg
-L0002210-1	Kai	Ninjago	Magazine Gift	2026					https://images.brickset.com/sets/images/L0002210-1.jpg
+L0002210-1	Kai	Ninjago	Magazine Gift	2026			1		https://images.brickset.com/sets/images/L0002210-1.jpg
 L0002212-1	Zane-Mech	Ninjago	Magazine Gift	2026			99		https://images.brickset.com/sets/images/L0002212-1.jpg
 L0002213-1	Kai vs. Rox	Ninjago	Magazine Gift	2026			13	2	
 L0002214-1	Jay vs. Tentacle Monster	Ninjago	Magazine Gift	2026			25	2	https://images.brickset.com/sets/images/L0002214-1.jpg
@@ -1244,6 +1245,7 @@ L0002217-1	Lloyd and Garmadon	Ninjago	Magazine Gift	2026			5	2
 6667469-1	Race Car	Promotional	LEGO brand stores	2026			54		https://images.brickset.com/sets/images/CAR-1.jpg
 6674871-1	Tall Ship	Promotional	LEGO brand stores	2026			45		https://images.brickset.com/sets/images/6674871-1.jpg
 6675226-1	Father's Day Frame	Promotional	LEGO brand stores	2027			27		https://images.brickset.com/sets/images/6675226-1.jpg
+6685803-1	Ugly Sweater	Promotional	LEGO brand stores	2026			70		https://images.brickset.com/sets/images/UGLYSWEATER-1.jpg
 6687605-1	Tram	Promotional	LEGO brand stores	2026			50		https://images.brickset.com/sets/images/6687605-1.jpg
 BGARDEN-1	Butterfly Garden	Promotional	Botanical Collection	2026			151		https://images.brickset.com/sets/images/BGARDEN-1.jpg
 DREIDEL-1	Dreidel	Promotional	LEGO brand stores	2026					https://images.brickset.com/sets/images/DREIDEL-1.jpg
@@ -1259,7 +1261,6 @@ PUMPKIN-1	Canada Pumpkin M&T	Promotional		2026					https://images.brickset.com/s
 SANTA-1	M&T Santa	Promotional	LEGO brand stores	2026			18		https://images.brickset.com/sets/images/SANTA-1.jpg
 STAR-1	Arena Star	Promotional	Miscellaneous	2026			42		https://images.brickset.com/sets/images/STAR-1.jpg
 TVREMOTE-1	TV Remote	Promotional	LEGO brand stores	2026					https://images.brickset.com/sets/images/TVREMOTE-1.jpg
-UGLYSWEATER-1	Ugly Sweater	Promotional	LEGO brand stores	2026			70		https://images.brickset.com/sets/images/UGLYSWEATER-1.jpg
 WEBGOAL-1	Web Goal Challenge	Promotional	Miscellaneous	2026					https://images.brickset.com/sets/images/WEBGOAL-1.jpg
 72118-1	LEGO SMART Play: All-in-One Activator	SMART Play		2027			81		https://images.brickset.com/sets/images/72118-1.jpg
 5010908-1	Witch's Flight	Seasonal	Halloween	2026			153		https://images.brickset.com/sets/images/WITCHPUMPKIN-1.jpg

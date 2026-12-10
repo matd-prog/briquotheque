@@ -1,4 +1,4 @@
-#date 2026-12-09
+#date 2026-12-10
 code	nom	annee	theme	pieces	figurines
 0003977811-1	Ninjago: Book of Adventures	2022	Books / Activity Books with LEGO Parts	1	1
 001-1	Gears	1965	System / Samsonite	43	0
@@ -6382,6 +6382,7 @@ code	nom	annee	theme	pieces	figurines
 40901-1	Ministry Munchies & The Daily Prophet Stands	2026	Harry Potter	150	3
 40902-1	Tribute to Leonardo da Vinci	2026	Other	251	1
 40903-1	Mini Poinsettias	2026	Botanicals	232	0
+40904-1	Festive Gingerbread Lantern	2026	Creator	126	0
 40905-1	Birthday Cupcake	2026	Seasonal	174	1
 40906-1	Restaurants of the World: Japan	2026	Other	289	1
 40907-1	Restaurants of the World: Mexico	2026	Other	326	1
@@ -6395,7 +6396,7 @@ code	nom	annee	theme	pieces	figurines
 40915-1	Lion Dance	2026	Seasonal / Chinese (Lunar) New Year	480	4
 40916-1	Floral Picture Frame	2026	Botanicals	310	0
 40917-1	The Darksaber	2026	Star Wars	278	0
-40918-1	Winter Snow Globe	2026	Seasonal / Christmas	228	0
+40918-1	Winter Snow Globe	2026	Seasonal / Christmas	231	0
 40919-1	Gremlins Gizmo and Stripe Figures	2026	Brickheadz	230	0
 40920-1	Bugs Bunny	2026	Other	605	0
 40921-1	Up-Scaled Blue Astronaut Minifigure	2026	Other	793	1
@@ -11775,7 +11776,7 @@ code	nom	annee	theme	pieces	figurines
 6585063-1	Hangzhou Grand Opening	2025	LEGO Brand Store	146	3
 6585064-1	Disneyland Paris Grand Opening	2025	LEGO Brand Store	146	3
 6586-1	Polar Scout	2000	Town / Arctic	56	1
-6586965-1	Play Day 2025 - Duck Marionette	2025	LEGO Exclusive	86	0
+6586965-1	Play Day 2025 - Duck Marionette	2025	LEGO Exclusive	89	0
 6586973-1	I [Heart] LEGO Store Kraków Tile	2025	LEGO Brand Store	1	0
 6586975-1	Riyadh Grand Opening	2025	LEGO Brand Store	158	3
 6586987-1	Kraków Grand Opening	2025	LEGO Brand Store	158	3
@@ -11841,6 +11842,7 @@ code	nom	annee	theme	pieces	figurines
 6609-1	Race Car	1980	Town / Classic Town	17	1
 661-1	Spirit of St. Louis	1976	Legoland / Airport	50	0
 6610-1	Shell Petrol Pumps	1981	Town / Classic Town	29	1
+6610129-1	Penguin Holiday	2025	Seasonal / Christmas	25	0
 6610131-1	Toy Soldier	2025	Seasonal / Christmas	22	0
 6611-1	Fire Chief's Car	1981	Town / Classic Town	20	1
 6611591-1	Cresent Moon	2026	LEGO Brand Store	37	0
@@ -12079,6 +12081,7 @@ code	nom	annee	theme	pieces	figurines
 6680-1	Ambulance	1981	Town / Classic Town	63	2
 66802-1	Ultimate Formula 1 Collector's Pack	2025	Speed Champions	1	0
 6680477-1	Soap Box Racer	2026	Promotional	38	1
+6680479-1	Dreidal	2026	Promotional	44	0
 6680480-1	Jolly Roger Mosaic	2026	One Piece	52	0
 6680481-1	Baroque Works Mosaic	2026	One Piece	89	0
 6681-1	Police Van	1981	Town / Classic Town	81	1
@@ -12087,6 +12090,7 @@ code	nom	annee	theme	pieces	figurines
 6683-1	Burger Stand	1983	Town / Classic Town	69	2
 6684-1	Police Patrol Squad	1984	Town / Classic Town	81	2
 6685-1	Fire Copter 1	1982	Town / Classic Town	99	1
+6685803-1	Ugly Sweater	2026	Promotional	70	0
 6686-1	Backhoe	1984	Town / Classic Town	89	1
 6687-1	Turbo Prop I	1987	Town / Classic Town	78	2
 6687605-1	Praha Tram	2026	Promotional	50	0
@@ -19249,7 +19253,7 @@ Build-a-Mini-2022	2022 Build-A-Minifigure Station Exclusive Parts	2022	Other / D
 Build-a-Mini-2023	2023 Build-A-Minifigure Station Exclusive Parts	2023	Other / Database Sets	43	1
 Build-a-Mini-2024	2024 Build-A-Minifigure Station Exclusive Parts	2024	Other / Database Sets	52	0
 Build-a-Mini-2025	2025 Build-A-Minifigure Station Exclusive Parts	2025	Other / Database Sets	81	6
-Build-a-Mini-2026	2026 Build-A-Minifigure Station Exclusive Parts	2026	Other / Database Sets	98	13
+Build-a-Mini-2026	2026 Build-A-Minifigure Station Exclusive Parts	2026	Other / Database Sets	118	20
 C3PO-1	C-3PO	2020	Promotional	60	0
 C8500-1	Robotops (8500 + 8501 + 8502 + 8503)	1999	Technic / Throwbot Slizer	96	0
 C8504-1	Ultrarex (8504 + 8505 + 8506 + 8507)	1999	Technic / Throwbot Slizer	88	0
@@ -20180,7 +20184,6 @@ TerapiI-1	Therapy I	1965	Educational and Dacta	1	0
 TerapiI-2	Therapy I with Duplo	1969	Educational and Dacta / Duplo and Explore	1	0
 TerapiII-1	Therapy II	1965	Educational and Dacta	1	0
 TerapiIII-1	Therapy III	1965	Educational and Dacta	1	0
-UGLYSWEATER-1	Ugly Sweater	2026	Promotional	70	0
 UNICORN-1	Unicorn	2022	Other	38	0
 UNITY-1	Unity x Lego Minifigure	2021	Promotional	8	1
 VALENTINE-1	Valentine's Day Card	2019	Seasonal / Valentine	40	0
