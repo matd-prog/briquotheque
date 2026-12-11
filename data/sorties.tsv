@@ -1,4 +1,4 @@
-#date 2026-12-10
+#date 2026-12-11
 code	nom	theme	sous_theme	annee	sortie	fin	pieces	figurines	image
 21064-1	Paris - City of Love	Architecture	Iconic Landmarks	2026	2026-01-01	2028-12-31	958		https://images.brickset.com/sets/images/21064-1.jpg
 31218-1	Japanese Cherry Blossom Landscape	Art	Paintings	2026	2026-01-01	2028-12-31	1892		https://images.brickset.com/sets/images/31218-1.jpg
@@ -866,7 +866,7 @@ L0002225-1	Construction Worker with Roller	City	Magazine Gift	2026			34	1	https:
 L0002226-1	Beach Quad	City	Magazine Gift	2026			28	1	https://images.brickset.com/sets/images/L0002226-1.jpg
 L0002227-1	Firefighter with Helicopter	City	Magazine Gift	2026			23	1	https://images.brickset.com/sets/images/L0002227-1.jpg
 L0002228-1	Aircraft	City	Magazine Gift	2026			25	1	https://images.brickset.com/sets/images/L0002228-1.jpg
-L0002229-1	Policeman and Robber	City	Magazine Gift	2026					
+L0002229-1	Policeman and Robber	City	Magazine Gift	2026					https://images.brickset.com/sets/images/L0002229-1.jpg
 71054-1	LEGO Minifigures - Series 30 {Random pack}	Collectable Minifigures	Series 30	2027					
 71054-13	LEGO Minifigures - Series 30 - Complete	Collectable Minifigures	Series 30	2027					https://images.brickset.com/sets/images/71054-13.jpg
 71054-14	LEGO Minifigures - Series 30 - Sealed Box	Collectable Minifigures	Series 30	2027					
@@ -886,6 +886,7 @@ L0002229-1	Policeman and Robber	City	Magazine Gift	2026
 L0002271-1	Batman	DC Comics Super Heroes	Magazine Gift	2026			10	1	https://images.brickset.com/sets/images/L0002271-1.jpg
 L0002272-1	Bane with Prison Cell	DC Comics Super Heroes	Magazine Gift	2026			27	1	https://images.brickset.com/sets/images/L0002272-1.jpg
 L0002273-1	The Riddler	DC Comics Super Heroes	Magazine Gift	2026				1	https://images.brickset.com/sets/images/L0002273-1.jpg
+L0002275-1	Batmobile	DC Comics Super Heroes	Magazine Gift	2026			40		
 L0002325-1	Batman with Jetpack	DC Comics Super Heroes	Magazine Gift	2026			13	1	https://images.brickset.com/sets/images/L0002325-1.jpg
 43308-1	Twirling Elsa & Snowgies	Disney	Frozen	2027			98		https://images.brickset.com/sets/images/43308-1.jpg
 43309-1	Twirling Olaf & Bruni	Disney	Frozen II	2027			97		https://images.brickset.com/sets/images/43309-1.jpg
@@ -926,12 +927,11 @@ PONDDUCK-1	M&T Pond Duck	Duplo		2026			7		https://images.brickset.com/sets/image
 6614211-1	Treat Stand	Friends	Promotional	2026			36		https://images.brickset.com/sets/images/6614211-1.jpg
 6614214-1	First Friendship	Friends	Promotional	2026			30		https://images.brickset.com/sets/images/6614214-1.jpg
 66834-1	Friendship Celebration Gift Set	Friends	Product Collection	2026			428		https://images.brickset.com/sets/images/66834-1.jpg
-951345-1	Kitten and Vet's Office	Friends	Magazine gift	2026					
 951445-1	Horse stables	Friends	FunPack	2026			39		https://images.brickset.com/sets/images/951445-1.jpg
 951446-1	Valeria with Puppy	Friends	FunPack	2026			20		https://images.brickset.com/sets/images/951446-1.jpg
 L0002264-1	Cute Bunny with Bakery	Friends	Magazine gift	2026			26		https://images.brickset.com/sets/images/L0002264-1.jpg
 L0002265-1	Nugget at Veterinary Station	Friends	Magazine gift	2026			24		https://images.brickset.com/sets/images/L0002265-1.jpg
-L0002266-1	Waffles with Ice Cream Stand	Friends	Magazine gift	2026			16		
+L0002266-1	Waffles with Ice Cream Stand	Friends	Magazine gift	2026			16		https://images.brickset.com/sets/images/L0002266-1.jpg
 11227-1	Gabby's Dollhouse and Doozie's Doghouse	Gabby's Dollhouse	TV Series	2027			133		https://images.brickset.com/sets/images/11227-1.jpg
 1000858708-1	LEGO Batman: Legacy of the Dark Knight - PlayStation  5	Gear	Video Games/PS5	2026					https://images.brickset.com/sets/images/5010485-1.jpg
 1000858718-1	LEGO Batman: Legacy of the Dark Knight - Nintendo Switch 2	Gear	Video Games/Nintendo Switch 2	2026					https://images.brickset.com/sets/images/1000858718-1.jpg
@@ -1116,6 +1116,7 @@ L0002277-2	Iron Man	Marvel Super Heroes	Magazine Gift	2026			22	1	https://images
 L0002278-1	Hulk vs. Red Hulk	Marvel Super Heroes	Magazine Gift	2026			8	2	https://images.brickset.com/sets/images/L0002278-1.jpg
 L0002279-1	Iron Patriot	Marvel Super Heroes	Magazine Gift	2026			17		https://images.brickset.com/sets/images/L0002279-1.jpg
 L0002280-1	Doctor Strange	Marvel Super Heroes	Magazine Gift	2026					https://images.brickset.com/sets/images/L0002280-1.jpg
+L0002281-1	Ant-Man with Brick	Marvel Super Heroes	Magazine Gift	2026			16		
 L0002282-1	Venom with Mech	Marvel Super Heroes	Magazine Gift	2026			32	1	https://images.brickset.com/sets/images/L0002282-1.jpg
 L0002283-1	Spider-Man with Spider-Crawler	Marvel Super Heroes	Magazine Gift	2026			24	1	https://images.brickset.com/sets/images/L0002283-1.jpg
 L0002284-1	Anti-Venom	Marvel Super Heroes	Magazine Gift	2026			10	1	https://images.brickset.com/sets/images/L0002284-1.jpg
@@ -1160,17 +1161,17 @@ L0002201-1	Dragon Lloyd	Ninjago	Magazine Gift	2026			11	1	https://images.brickse
 L0002202-1	Earth Monster	Ninjago	Magazine Gift	2026			10	1	https://images.brickset.com/sets/images/L0002202-1.jpg
 L0002203-1	Dragon Nya	Ninjago	Magazine Gift	2026			11	1	https://images.brickset.com/sets/images/L0002203-1.jpg
 L0002204-1	Dragon Kai	Ninjago	Magazine Gift	2026			11	1	https://images.brickset.com/sets/images/L0002204-1.jpg
-L0002205-1	Dragon Zane	Ninjago	Magazine Gift	2026			12	1	
-L0002206-1	Cole	Ninjago	Magazine Gift	2026			1	1	
-L0002207-1	Acid Monster	Ninjago	Magazine Gift	2026			5	1	
+L0002205-1	Dragon Zane	Ninjago	Magazine Gift	2026			12	1	https://images.brickset.com/sets/images/L0002205-1.jpg
+L0002206-1	Cole	Ninjago	Magazine Gift	2026			1	1	https://images.brickset.com/sets/images/L0002206-1.jpg
+L0002207-1	Acid Monster	Ninjago	Magazine Gift	2026			5	1	https://images.brickset.com/sets/images/L0002207-1.jpg
 L0002208-1	Arin	Ninjago	Magazine Gift	2026			6	1	https://images.brickset.com/sets/images/L0002208-1.jpg
 L0002210-1	Kai	Ninjago	Magazine Gift	2026			1		https://images.brickset.com/sets/images/L0002210-1.jpg
 L0002212-1	Zane-Mech	Ninjago	Magazine Gift	2026			99		https://images.brickset.com/sets/images/L0002212-1.jpg
-L0002213-1	Kai vs. Rox	Ninjago	Magazine Gift	2026			13	2	
+L0002213-1	Kai vs. Rox	Ninjago	Magazine Gift	2026			13	2	https://images.brickset.com/sets/images/L0002213-1.jpg
 L0002214-1	Jay vs. Tentacle Monster	Ninjago	Magazine Gift	2026			25	2	https://images.brickset.com/sets/images/L0002214-1.jpg
-L0002215-1	Nya and Grimfax	Ninjago	Magazine Gift	2026			9	2	
-L0002216-1	Zane vs. Loyalist Leader	Ninjago	Magazine Gift	2026			8	2	
-L0002217-1	Lloyd and Garmadon	Ninjago	Magazine Gift	2026			5	2	
+L0002215-1	Nya and Grimfax	Ninjago	Magazine Gift	2026			9	2	https://images.brickset.com/sets/images/L0002215-1.jpg
+L0002216-1	Zane vs. Loyalist Leader	Ninjago	Magazine Gift	2026			8	2	https://images.brickset.com/sets/images/L0002216-1.jpg
+L0002217-1	Lloyd and Garmadon	Ninjago	Magazine Gift	2026			5	2	https://images.brickset.com/sets/images/L0002217-1.jpg
 6644880-1	Chopper's Hat	One Piece		2026			30		https://images.brickset.com/sets/images/6644880-1.jpg
 6644882-1	Human Human Fruit	One Piece	Promotional	2026			26		https://images.brickset.com/sets/images/6644882-1.jpg
 4000701-1	SMART Oran Berry Tag	Pokémon	Promotional	2026			1		https://images.brickset.com/sets/images/4000701-1.jpg
@@ -1242,23 +1243,23 @@ L0002217-1	Lloyd and Garmadon	Ninjago	Magazine Gift	2026			5	2
 6647174-1	Stadium	Promotional	LEGO brand stores	2026			17		https://images.brickset.com/sets/images/STADIUM-1.jpg
 6652991-1	Rock Guitar	Promotional	LEGO brand stores	2026			52		https://images.brickset.com/sets/images/GUITAR-1.jpg
 6659451-1	Quack & Roll	Promotional	Miscellaneous	2026			55		https://images.brickset.com/sets/images/6659451-1.jpg
+6662378-1	Gnome	Promotional	LEGO brand stores	2026			30		https://images.brickset.com/sets/images/6662378-1.jpg
 6667469-1	Race Car	Promotional	LEGO brand stores	2026			54		https://images.brickset.com/sets/images/CAR-1.jpg
 6674871-1	Tall Ship	Promotional	LEGO brand stores	2026			45		https://images.brickset.com/sets/images/6674871-1.jpg
 6675226-1	Father's Day Frame	Promotional	LEGO brand stores	2027			27		https://images.brickset.com/sets/images/6675226-1.jpg
+6679942-1	Santa	Promotional	LEGO brand stores	2026			29		https://images.brickset.com/sets/images/6679942-1.jpg
+6680479-1	Dreidel	Promotional	LEGO brand stores	2026			44		https://images.brickset.com/sets/images/6680479-1.jpg
 6685803-1	Ugly Sweater	Promotional	LEGO brand stores	2026			70		https://images.brickset.com/sets/images/UGLYSWEATER-1.jpg
 6687605-1	Tram	Promotional	LEGO brand stores	2026			50		https://images.brickset.com/sets/images/6687605-1.jpg
 BGARDEN-1	Butterfly Garden	Promotional	Botanical Collection	2026			151		https://images.brickset.com/sets/images/BGARDEN-1.jpg
-DREIDEL-1	Dreidel	Promotional	LEGO brand stores	2026					https://images.brickset.com/sets/images/DREIDEL-1.jpg
 DUCKY-1	M&T Ducky	Promotional	LEGO brand stores	2026					https://images.brickset.com/sets/images/DUCKY-1.jpg
 EASTEREGG-1	M&T Style Your Egg	Promotional	LEGO brand stores	2026			41		https://images.brickset.com/sets/images/EASTEREGG-1.jpg
 FIRETRUCK-1	City Firetruck	Promotional	LEGO brand stores	2026					https://images.brickset.com/sets/images/FIRETRUCK-1.jpg
 FOOTBALL-1	Football	Promotional	LEGO brand stores	2026					https://images.brickset.com/sets/images/FOOTBALL-1.jpg
-GNOME-1	Gnome M&T	Promotional	LEGO brand stores	2026					https://images.brickset.com/sets/images/GNOME-1.jpg
 LOUNGECHAIR-1	Lounge Chair	Promotional	LEGO brand stores	2026					https://images.brickset.com/sets/images/LOUNGECHAIR-1.jpg
 MOSAIC-1	M&T Mosaic	Promotional	LEGO brand stores	2026					https://images.brickset.com/sets/images/MOSAIC-1.jpg
 PETSHOW-1	Pet Show	Promotional	LEGO brand stores	2026			61		https://images.brickset.com/sets/images/PETSHOW-1.jpg
 PUMPKIN-1	Canada Pumpkin M&T	Promotional		2026					https://images.brickset.com/sets/images/PUMPKIN-1.jpg
-SANTA-1	M&T Santa	Promotional	LEGO brand stores	2026			18		https://images.brickset.com/sets/images/SANTA-1.jpg
 STAR-1	Arena Star	Promotional	Miscellaneous	2026			42		https://images.brickset.com/sets/images/STAR-1.jpg
 TVREMOTE-1	TV Remote	Promotional	LEGO brand stores	2026					https://images.brickset.com/sets/images/TVREMOTE-1.jpg
 WEBGOAL-1	Web Goal Challenge	Promotional	Miscellaneous	2026					https://images.brickset.com/sets/images/WEBGOAL-1.jpg

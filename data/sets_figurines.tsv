@@ -1,4 +1,4 @@
-#date 2026-12-10
+#date 2026-12-11
 set	figurine	quantite	nom	bricklink	ressemblance
 0003977811-1	fig-001926	1	Kai (Legacy)	njo0492	0.85
 0011-2	fig-000225	1	Policeman, Black Suit with Pocket and Badge, White Hat (3626a Head)	cop001	0.48
@@ -11228,6 +11228,8 @@ set	figurine	quantite	nom	bricklink	ressemblance
 6670-1	fig-000728	1	Man, Green Jacket, Blue Legs, Blue Cap, Blue Sunglasses	pck003	0.61
 6670939-1	fig-015529	1	Santa, Black Boots, 3626cpr3560 Head, 102264 Hat	hol381	0.59
 6671-1	fig-000720	1	Man, Blue Overalls, Blue Cap, 3626a Head	ovr013	0.44
+6671145-1	fig-018299	1	Elf, Green Torso, Bright Green Hat	hol393	0.69
+6671145-1	fig-018358	1	Santa Claus	idea194	0.85
 6672-1	fig-008837	1	Man, Blue Torso, Red Legs, Light Gray Cowboy Hat	pln039	0.73
 6672-1	fig-008838	1	Man, Red Jacket with Zipper and Pockets, White Legs, Red Cap	jred006	0.66
 6673-1	fig-000160	1	Man, Blue Torso, Red Legs, Red Cap (3626a Head)	pln038	0.58
@@ -23071,7 +23073,7 @@ set	figurine	quantite	nom	bricklink	ressemblance
 9788325348397-1	fig-006190	1	Ron Weasley, Gryffindor Sweater, Short Legs	hp628	0.76
 9788325348403-1	fig-002198	1	Batman, Black Suit, Black Cape and Cowl, Yellow Batman Logo, White Headband (37157 Cape)	sh1021	0.71
 9788325348410-1	fig-013265	1	Aliya, White Top, Medium Blue Skirt	frnd0764	0.51
-9788325348427-1	fig-002134	1	Owen Grady with Clawed Shirt	jw089	0.41
+9788325348427-1	fig-008917	1	Dr. Henry Wu, Scared	jw112	0.62
 9788325348434-1	fig-014167	1	Mateo, Utility Belt	drm003	0.69
 9788325348441-1	fig-012377	1	Astronaut, White, Space Helmet with Trans-Brown Visor, Orange Sunglasses (3626c Head)	cty1849	0.63
 9788325349042-1	fig-018149	1	Falcon, Neck Bracket	njo1017	0.45
@@ -23218,7 +23220,7 @@ Build-a-Mini-2026	fig-018316	1	Werewolf Costume Fan	hol436	0.94
 Build-a-Mini-2026	fig-018318	1	Nya, Bright Light Blue Kimono	njo1059	0.93
 Build-a-Mini-2026	fig-018320	1	Dareth, Reddish Brown Robe	njo1061	0.89
 Build-a-Mini-2026	fig-018322	1	P.I.X.A.L., Dark Purple	njo1058	0.67
-Build-a-Mini-2026	fig-018330	1	Pink Reindeer Costume Fan	col472	0.4
+Build-a-Mini-2026	fig-018330	1	Pink Reindeer Costume Fan	col470	0.4
 Build-a-Mini-2026	fig-018343	1	17th Century Soldier	lor162	0.3
 Build-a-Mini-2026	fig-018344	1	Pirate Surfer	sh1108	0.39
 Build-a-Mini-2026	fig-018345	1	Hip-Hop Fan	min251	0.33
@@ -23226,6 +23228,13 @@ Build-a-Mini-2026	fig-018346	1	Tooth Fairy	colshr11	0.39
 Build-a-Mini-2026	fig-018347	1	Caveman	col003	0.48
 Build-a-Mini-2026	fig-018348	1	Farmer Kid	hol420	0.35
 Build-a-Mini-2026	fig-018349	1	Wildlife Rescuer	jw091	0.06
+Build-a-Mini-2026	fig-018350	1	Robot Costume Fan	col471	0.47
+Build-a-Mini-2026	fig-018351	1	Coral Brick Costume	hol407	0.31
+Build-a-Mini-2026	fig-018352	1	Elephant Costume Fan	col472	0.47
+Build-a-Mini-2026	fig-018353	1	Stunt Driver	cty2003	0.78
+Build-a-Mini-2026	fig-018354	1	Firefighter	cty1942	0.53
+Build-a-Mini-2026	fig-018355	1	Backpacker	twn420	0.65
+Build-a-Mini-2026	fig-018356	1	Pilot	cty2002	0.77
 CELEB2015-1	fig-001408	1	C-3PO, Pearl Gold, Colorful Wires, Plain Legs	sw0700	0.79
 CELEBVI-1	fig-001228	1	Boba Fett, Balaclava Head	sw0431	1.0
 CITYBOOK-1	fig-011559	1	Astronaut, Gold Visor, Goatee Beard	cty1755	0.6
