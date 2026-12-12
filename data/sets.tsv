@@ -1,4 +1,4 @@
-#date 2026-12-11
+#date 2026-12-12
 code	nom	annee	theme	pieces	figurines
 0003977811-1	Ninjago: Book of Adventures	2022	Books / Activity Books with LEGO Parts	1	1
 001-1	Gears	1965	System / Samsonite	43	0
@@ -9290,6 +9290,7 @@ code	nom	annee	theme	pieces	figurines
 5010359-1	ReCreate Activity Cards: Tech	2025	Gear / Tabletop Games and Puzzles	25	0
 5010388-1	Play Box	2026	Other	121	0
 5010880-1	Retro Space M-Tron	2026	Promotional	150	1
+5010930-1	Minecraft: The End Adventure: Search & Find Sticker Activity	2026	Books / Activity Books with LEGO Parts	7	1
 5011-1	9V Basic Motor	1992	Service Packs	1	0
 5011029-1	Ninjago: Destiny's Bounty Adventures	2026	Gear / Tabletop Games and Puzzles	125	4
 5011071-1	Gingerbread House	2026	Promotional	149	0
@@ -14147,7 +14148,7 @@ code	nom	annee	theme	pieces	figurines
 72045-1	Mario Kart – Shy Guy & P-Wing	2025	Super Mario	249	0
 72046-1	Game Boy	2025	Super Mario	421	0
 72050-1	Mario Kart – Luigi & Mach 8	2026	Super Mario	2234	0
-72051-1	Donkey Kong Arcade	2026	Super Mario	1367	0
+72051-1	Donkey Kong Arcade	2026	Super Mario	1371	0
 7206-1	Fire Helicopter	2010	City / Fire	342	3
 7207-1	Fire Boat	2010	City / Fire	308	4
 7208-1	Fire Station	2010	City / Fire	664	4
@@ -19027,7 +19028,6 @@ code	nom	annee	theme	pieces	figurines
 9797-2	Mindstorms Education NXT Base Set	2013	Educational and Dacta / Mindstorms / NXT	491	0
 979760-1	Mars Exploration	2003	Educational and Dacta / Mindstorms	810	0
 9798-1	NXT Rechargeable Battery	2006	Mindstorms / NXT	1	0
-9798217121762-1	Minecraft: The End Adventure: Search & Find Sticker Activity	2026	Books / Activity Books with LEGO Parts	7	1
 9798217311316-1	Marvel: Read. Build. Create. (2026 Edition)	2026	Books / Non-fiction Books	5	1
 9798217311330-1	Star Wars: Read. Build. Create. (2026 Edition)	2026	Books / Non-fiction Books	8	2
 9798217311361-1	Harry Potter: Read. Build. Create. (2026 Edition)	2026	Books / Non-fiction Books	6	1
@@ -19686,12 +19686,14 @@ L0002266-1	Corgi and Ice Cream Stand	2026	Friends	16	0
 L0002270-1	Mr. Freeze & Snowman	2026	Super Heroes DC / Batman	12	1
 L0002272-1	Bane in Prison	2026	Super Heroes DC / Batman	27	1
 L0002273-1	The Riddler	2026	Super Heroes DC / Batman	19	1
+L0002275-1	Batmobile	2026	Super Heroes DC / Batman	40	0
 L0002276-1	Black Panther with Hoverboard	2026	Super Heroes Marvel / Avengers	19	1
 L0002277-1	Iron Man	2026	Super Heroes Marvel / Avengers	22	1
 L0002277-2	Iron Man [Helmet Tin]	2026	Super Heroes Marvel / Avengers	22	1
 L0002278-1	Hulk vs. Red Hulk	2026	Super Heroes Marvel / Avengers	8	2
 L0002279-1	Iron Patriot	2026	Super Heroes Marvel / Avengers	17	1
 L0002280-1	Doctor Strange	2026	Super Heroes Marvel / The Infinity Saga	8	1
+L0002281-1	Ant-Man with Brick	2026	Super Heroes Marvel / The Infinity Saga	16	1
 L0002282-1	Venom with Mech	2026	Super Heroes Marvel / Spider-Man	29	1
 L0002283-1	Spider-Man with Spider-Crawler	2026	Super Heroes Marvel / Spider-Man	24	1
 L0002284-1	Anti-Venom	2026	Super Heroes Marvel / Spider-Man	10	1
@@ -19780,6 +19782,7 @@ LMG008-1	Whale	2005	Other	10	0
 LMG009-1	Snail	2004	Other	8	0
 LMG010-1	Santa	2005	Other	13	0
 LNC6423-1	Harry Potter: Magical Fun	2025	Books / Activity Books with LEGO Parts	7	1
+LNC6429-1	Harry Potter: Podróż do Hogwartu	2027	Books / Activity Books with LEGO Parts	25	1
 LNC6733-1	Ninjago: Dragons Rising: The Dragon Catcher	2024	Books / Activity Books with LEGO Parts	9	1
 LONETREE-1	LEGO Store Grand Opening Exclusive Set, Vistas Court, Lone Tree, CO	2011	LEGO Brand Store	15	3
 LORDBUSINESS-1	Lord Business	2014	The LEGO Movie	5	1
@@ -19904,6 +19907,7 @@ MS1046-1	Infrared Link Sensor for Mindstorms NXT	2007	Mindstorms / NXT	1	0
 MS1048-1	Mindstorms RF ID Sensor	2008	Mindstorms / NXT	3	0
 MS1049-1	Mindstorms Keyfob Transponder	2008	Mindstorms / NXT	10	0
 MS1060-1	Mindstorms NXT Touch Sensor Multiplexer	2009	Mindstorms / NXT	1	0
+MSF5205-1	Minecraft: Domy mobów	2027	Books / Activity Books with LEGO Parts	5	1
 MULTIPACK-1	Minecraft Trading Cards Series 2: Boom-Bastic - Eco-Multipack (Polish Version)	2025	Gear	1	0
 MUNICH-1	Grand Opening Ceremony of LEGO Store München Pasing!	2013	LEGO Brand Store	17	3
 MUTATIONMONSTER-1	Mutation Monster	2025	Ninjago	77	0
