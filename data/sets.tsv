@@ -1,4 +1,4 @@
-#date 2026-12-12
+#date 2026-12-13
 code	nom	annee	theme	pieces	figurines
 0003977811-1	Ninjago: Book of Adventures	2022	Books / Activity Books with LEGO Parts	1	1
 001-1	Gears	1965	System / Samsonite	43	0
@@ -9017,7 +9017,7 @@ code	nom	annee	theme	pieces	figurines
 5005209-1	Minifigure Display Case (The LEGO Batman Movie)	2017	Gear / Storage	16	0
 5005212-1	Darth Vader and Boba Fett Buildable Watch with Toy	2017	Gear / Clocks and Watches	40	2
 5005230-1	Zane's Kendo Training Pod	2018	Ninjago	28	1
-5005231-1	Training Kit	2018	Ninjago	22	0
+5005231-1	Training Kit	2018	Ninjago	25	0
 5005233-1	Hamleys Royal Guard	2017	Collectible Minifigures	5	1
 5005236-1	Friends Clubhouse	2018	Friends	29	1
 5005237-1	Friendship Rings	2018	Friends	31	0
@@ -18888,6 +18888,8 @@ code	nom	annee	theme	pieces	figurines
 9781837252152-1	Ninjago: Dragons Rising: Cole's Mech Mission	2026	Books / Activity Books with LEGO Parts	30	1
 9781837252169-1	Star Wars: The Dark Lord	2026	Books / Activity Books with LEGO Parts	7	1
 9781837252176-1	Harry Potter: Magical Lessons	2026	Books / Activity Books with LEGO Parts	17	1
+9781837252718-1	Harry Potter: Journey to Hogwarts	2027	Books / Activity Books with LEGO Parts	25	0
+9781837252770-1	Minecraft: Mob House Mission: Search & Find Sticker Activity	2027	Books / Activity Books with LEGO Parts	5	0
 9781838526771-1	Star Wars: Official Annual 2020	2019	Books / Activity Books with LEGO Parts	5	1
 9781912564644-1	City: Join the Police	2018	Books / Activity Books with LEGO Parts	10	1
 9781912564972-1	Ninjago: Annual 2019	2018	Books / Activity Books with LEGO Parts	16	1
@@ -19636,6 +19638,7 @@ L0002206-1	Cole	2026	Ninjago	11	1
 L0002207-1	Acid Monster	2026	Ninjago	8	1
 L0002208-1	Arin	2026	Ninjago	12	1
 L0002209-1	Loyalist	2026	Ninjago	7	1
+L0002210-1	Kai	2026	Ninjago	6	0
 L0002212-1	Zane-Mech	2026	Ninjago	99	0
 L0002213-1	Kai vs. Rox	2026	Ninjago	13	2
 L0002214-1	Jay and Mutation Monster	2026	Ninjago	24	2
@@ -19782,7 +19785,6 @@ LMG008-1	Whale	2005	Other	10	0
 LMG009-1	Snail	2004	Other	8	0
 LMG010-1	Santa	2005	Other	13	0
 LNC6423-1	Harry Potter: Magical Fun	2025	Books / Activity Books with LEGO Parts	7	1
-LNC6429-1	Harry Potter: Podróż do Hogwartu	2027	Books / Activity Books with LEGO Parts	25	1
 LNC6733-1	Ninjago: Dragons Rising: The Dragon Catcher	2024	Books / Activity Books with LEGO Parts	9	1
 LONETREE-1	LEGO Store Grand Opening Exclusive Set, Vistas Court, Lone Tree, CO	2011	LEGO Brand Store	15	3
 LORDBUSINESS-1	Lord Business	2014	The LEGO Movie	5	1
@@ -19907,7 +19909,6 @@ MS1046-1	Infrared Link Sensor for Mindstorms NXT	2007	Mindstorms / NXT	1	0
 MS1048-1	Mindstorms RF ID Sensor	2008	Mindstorms / NXT	3	0
 MS1049-1	Mindstorms Keyfob Transponder	2008	Mindstorms / NXT	10	0
 MS1060-1	Mindstorms NXT Touch Sensor Multiplexer	2009	Mindstorms / NXT	1	0
-MSF5205-1	Minecraft: Domy mobów	2027	Books / Activity Books with LEGO Parts	5	1
 MULTIPACK-1	Minecraft Trading Cards Series 2: Boom-Bastic - Eco-Multipack (Polish Version)	2025	Gear	1	0
 MUNICH-1	Grand Opening Ceremony of LEGO Store München Pasing!	2013	LEGO Brand Store	17	3
 MUTATIONMONSTER-1	Mutation Monster	2025	Ninjago	77	0

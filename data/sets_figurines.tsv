@@ -1,4 +1,4 @@
-#date 2026-12-12
+#date 2026-12-13
 set	figurine	quantite	nom	bricklink	ressemblance
 0003977811-1	fig-001926	1	Kai (Legacy)	njo0492	0.85
 0011-2	fig-000225	1	Policeman, Black Suit with Pocket and Badge, White Hat (3626a Head)	cop001	0.48
@@ -4671,7 +4671,7 @@ set	figurine	quantite	nom	bricklink	ressemblance
 41015-1	fig-002342	1	Mia, White/Lime Top, Bright Light Blue Skirt	frnd0045	0.72
 41015-1	fig-002343	1	Andrew, Medium Blue Shirt, Dark Blue Trousers	frnd0066	0.7
 41015-1	fig-002344	1	Maya, White Top, Magenta Skirt	frnd0046	0.78
-41016-1	fig-000317	1	Lillie, Christmas Sweater, Red Skirt	frnd0054	0.42
+41016-1	fig-000317	1	Lily, Christmas Sweater, Red Skirt	frnd0054	0.52
 41016-1	fig-000533	1	Stephanie, Lavender Jacket, Scarf, Light Aqua Skirt	frnd0053	0.57
 41026-1	fig-001084	1	Olivia, White Top, Dark Blue Skirt	frnd0062	0.75
 41027-1	fig-001163	1	Mia, Sand Green Top, Bright Pink Skirt	frnd0061	0.76
@@ -5093,7 +5093,7 @@ set	figurine	quantite	nom	bricklink	ressemblance
 41378-1	fig-002649	1	Kacey, Dark Blue Wet Suit	frnd0322	0.53
 41379-1	fig-002146	1	Emma, Dark Pink Top, Light Aqua Skirt	frnd0309	0.82
 41379-1	fig-002653	1	Ethan, Sand Green Hoodie, Black Trousers, Open Mouth	frnd0240	0.61
-41379-1	fig-002662	1	Lillie, White Jacket, Sand Blue Trousers, Chef's Hat	frnd0295	0.5
+41379-1	fig-002662	1	Lily, White Jacket, Sand Blue Trousers, Chef's Hat	frnd0295	0.5
 41380-1	fig-002664	1	Emma, Dark Purple/Light Aqua Wet Suit, Glasses	frnd0305	0.58
 41380-1	fig-002665	1	Mia, Lime/Azure Wet Suit, Trans-Purple Glasses	frnd0304	0.43
 41381-1	fig-002673	1	Andrea, Dark Turquoise Wet Suit	frnd0308	0.55
@@ -5118,7 +5118,7 @@ set	figurine	quantite	nom	bricklink	ressemblance
 41392-1	fig-002720	1	Mia, Lime Top, Dark Purple Skirt	frnd0349	0.66
 41393-1	fig-002701	1	Stephanie, Yellow Top, White Apron	frnd0355	0.62
 41393-1	fig-002702	1	David, Lime Shirt, White Apron	frnd0356	0.72
-41393-1	fig-002706	1	Lillie, White Jacket, Dark Pink Trousers, Chef's Hat	frnd0354	0.6
+41393-1	fig-002706	1	Lily, White Jacket, Dark Pink Trousers, Chef's Hat	frnd0354	0.53
 41394-1	fig-002653	1	Ethan, Sand Green Hoodie, Black Trousers, Open Mouth	frnd0240	0.53
 41394-1	fig-002715	1	Emma, Dark Pink Top, Dark Pink Skirt	frnd0407	0.7
 41394-1	fig-002716	1	Dr. Maria, White Lab Coat, Dark Turquoise Trousers	frnd0358	0.66
@@ -23485,7 +23485,6 @@ LIVERPOOL-1	fig-010155	1	Black Torso, Black Legs, Dark Brown Hair	cty0216	0.53
 LIVERPOOL-1	fig-010156	1	Black Torso, Black Legs, Dark Orange Hair	cty0212	0.53
 LIVERPOOL-1	fig-010157	1	Black Torso, Black Legs, Dark Tan Hair	twn122	0.5
 LNC6423-1	fig-011353	1	Ron Weasley, Gryffindor Robes, Short Legs	hp552	0.73
-LNC6429-1	fig-011354	1	Harry Potter, Gryffindor Robes Closed, Short Legs	hp624	0.67
 LNC6733-1	fig-015257	1	Rapton	njo0946	1.0
 LONETREE-1	fig-010158	1	White Torso, Red Legs, Reddish Brown Hair - LoneTree	twn152	0.53
 LONETREE-1	fig-010159	1	Green Torso, Light Bluish Grey Legs, Dark Orange Hair - LoneTree	twn140	0.5
@@ -23509,7 +23508,6 @@ MISSIONVIEJO-1	fig-010164	1	Orange Torso, Orange Legs, Reddish Brown Hair - Miss
 MISSIONVIEJO-1	fig-010165	1	White Torso, Green Legs, Lime Cap - Mission Viejo	edu011	0.41
 MISSIONVIEJO-1	fig-010166	1	Orange Torso, Blue Legs, Yellow Hat - Mission Viejo	cty0123a	0.39
 MMOUTON-1	fig-011081	1	Michele Mouton (Michèle Mouton)		0.0
-MSF5205-1	fig-015903	1	Steve, Nougat Face	min279	0.63
 MUNICH-1	fig-007384	1	Boy, Green Jacket, Short Tan Legs, Dark Orange Hair	twn197	0.69
 MUNICH-1	fig-007387	1	Boy, Black Jacket with Zipper, Short Light Bluish Gray Legs, Helmet	twn244	0.65
 MUNICH-1	fig-010167	1	Dark Blue Torso, Dark Tan Legs, Dark Bluish Grey Cap	pln173	0.46

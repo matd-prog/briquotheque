@@ -1,4 +1,4 @@
-#date 2026-12-12
+#date 2026-12-13
 code	nom	theme	sous_theme	annee	sortie	fin	pieces	figurines	image
 21064-1	Paris - City of Love	Architecture	Iconic Landmarks	2026	2026-01-01	2028-12-31	958		https://images.brickset.com/sets/images/21064-1.jpg
 31218-1	Japanese Cherry Blossom Landscape	Art	Paintings	2026	2026-01-01	2028-12-31	1892		https://images.brickset.com/sets/images/31218-1.jpg
@@ -790,6 +790,14 @@ L0002296-1	Snowmobile	Technic	Magazine Gift	2026	2026-12-31		80		https://images.
 72061-1	Fire Luigi vs. Koopa Troopa Battle	Super Mario		2027	2027-01-01		241		https://images.brickset.com/sets/images/72061-1.jpg
 30761-1	Sun, Earth and Moon in Orbit Mini-Build	Technic	Space	2027	2027-01-01		62		https://images.brickset.com/sets/images/30761-1.jpg
 42243-1	Mighty Machines - Series 2 {Random pack}	Technic	Mighty Machines Series 2	2027	2027-01-01				https://images.brickset.com/sets/images/42243-0.jpg
+42243-1	Grapple Skidder	Technic	Mighty Machines Series 2	2027	2027-01-01		45		https://images.brickset.com/sets/images/42243-1.jpg
+42243-2	Forest Harvester	Technic	Mighty Machines Series 2	2027	2027-01-01		52		https://images.brickset.com/sets/images/42243-2.jpg
+42243-3	Forest Forwarder	Technic	Mighty Machines Series 2	2027	2027-01-01		57		https://images.brickset.com/sets/images/42243-3.jpg
+42243-4	Bulldozer	Technic	Mighty Machines Series 2	2027	2027-01-01		39		https://images.brickset.com/sets/images/42243-4.jpg
+42243-5	Forage Harvester	Technic	Mighty Machines Series 2	2027	2027-01-01		50		https://images.brickset.com/sets/images/42243-5.jpg
+42243-6	Tractor with Round Baler	Technic	Mighty Machines Series 2	2027	2027-01-01		53		https://images.brickset.com/sets/images/42243-6.jpg
+42243-7	Combine Harvester	Technic	Mighty Machines Series 2	2027	2027-01-01		49		https://images.brickset.com/sets/images/42243-7.jpg
+42243-8	Round Bale Lifter	Technic	Mighty Machines Series 2	2027	2027-01-01		41		https://images.brickset.com/sets/images/42243-8.jpg
 42244-1	Dune Buggy	Technic		2027	2027-01-01		113		https://images.brickset.com/sets/images/42244-1.jpg
 42246-1	Monster Jam Classroom Crusher	Technic	Monster Jam	2027	2027-01-01		320		https://images.brickset.com/sets/images/42246-1.jpg
 42247-1	Monster Jam DinoSPIKE	Technic	Monster Jam	2027	2027-01-01		249		https://images.brickset.com/sets/images/42247-1.jpg
@@ -867,9 +875,21 @@ L0002226-1	Beach Quad	City	Magazine Gift	2026			28	1	https://images.brickset.com
 L0002227-1	Firefighter with Helicopter	City	Magazine Gift	2026			23	1	https://images.brickset.com/sets/images/L0002227-1.jpg
 L0002228-1	Aircraft	City	Magazine Gift	2026			25	1	https://images.brickset.com/sets/images/L0002228-1.jpg
 L0002229-1	Policeman and Robber	City	Magazine Gift	2026			11		https://images.brickset.com/sets/images/L0002229-1.jpg
-71054-1	LEGO Minifigures - Series 30 {Random pack}	Collectable Minifigures	Series 30	2027					
+71054-1	LEGO Minifigures - Series 30 {Random pack}	Collectable Minifigures	Series 30	2027					https://images.brickset.com/sets/images/71054-0.jpg
+71054-1	Spring Elf	Collectable Minifigures	Series 30	2027					https://images.brickset.com/sets/images/71054-1.jpg
+71054-10	Teddy Bear Fan	Collectable Minifigures	Series 30	2027					https://images.brickset.com/sets/images/71054-10.jpg
+71054-11	Dog Agility Trainer	Collectable Minifigures	Series 30	2027					https://images.brickset.com/sets/images/71054-11.jpg
+71054-12	Gameshow Host	Collectable Minifigures	Series 30	2027					https://images.brickset.com/sets/images/71054-12.jpg
 71054-13	LEGO Minifigures - Series 30 - Complete	Collectable Minifigures	Series 30	2027					https://images.brickset.com/sets/images/71054-13.jpg
-71054-14	LEGO Minifigures - Series 30 - Sealed Box	Collectable Minifigures	Series 30	2027					
+71054-14	LEGO Minifigures - Series 30 - Sealed Box	Collectable Minifigures	Series 30	2027					https://images.brickset.com/sets/images/71054-14.jpg
+71054-2	Florist	Collectable Minifigures	Series 30	2027					https://images.brickset.com/sets/images/71054-2.jpg
+71054-3	Champion Knight	Collectable Minifigures	Series 30	2027					https://images.brickset.com/sets/images/71054-3.jpg
+71054-4	Spa Customer	Collectable Minifigures	Series 30	2027					https://images.brickset.com/sets/images/71054-4.jpg
+71054-5	Cyber Samurai	Collectable Minifigures	Series 30	2027					https://images.brickset.com/sets/images/71054-5.jpg
+71054-6	Neo Drifter	Collectable Minifigures	Series 30	2027					https://images.brickset.com/sets/images/71054-6.jpg
+71054-7	Kaiju Crab Monster	Collectable Minifigures	Series 30	2027					https://images.brickset.com/sets/images/71054-7.jpg
+71054-8	Gondola Fan	Collectable Minifigures	Series 30	2027					https://images.brickset.com/sets/images/71054-8.jpg
+71054-9	Treehouse Defender	Collectable Minifigures	Series 30	2027					https://images.brickset.com/sets/images/71054-9.jpg
 71055-1	LEGO Collectables - F1 Race Cars series 2 {Random pack}	Collectable Minifigures	Formula 1 series 2	2027					https://images.brickset.com/sets/images/71055-0.jpg
 71055-13	LEGO Collectables - F1 Race Cars series 2 - Complete	Collectable Minifigures	Formula 1 series 2	2027					https://images.brickset.com/sets/images/71055-13.jpg
 71055-14	LEGO Collectables - F1 Race Cars series 2 - Sealed Box	Collectable Minifigures	Formula 1 series 2	2027					https://images.brickset.com/sets/images/71055-14.jpg
@@ -1147,7 +1167,7 @@ MCPIG-1	Minecraft M&T - Pig	Minecraft	Promotional	2026					https://images.bricks
 12015-1	LEGO Christmas Ideas parts	Miscellaneous	Book Parts	2026			50		https://images.brickset.com/sets/images/12015-1.jpg
 4000049-1	Vintage LEGO Logo	Miscellaneous	LEGO Inside Tour Exclusive	2026			1614		https://images.brickset.com/sets/images/4000049-1.jpg
 4000050-1	LEGO Mexico Operations	Miscellaneous	LEGO internal	2026			545		https://images.brickset.com/sets/images/4000050-1.jpg
-4002026-1	{Employee gift 2026}	Miscellaneous	Employee gift	2026			1176		
+4002026-1	Joy of Creation	Miscellaneous	Employee gift	2026			1176		https://images.brickset.com/sets/images/4002026-1.jpg
 5010057-1	Emmy Award	Miscellaneous		2026			101		https://images.brickset.com/sets/images/5010057-1.jpg
 5011308-1	BDP Designer Trophy	Miscellaneous		2026					https://images.brickset.com/sets/images/5011308-1.jpg
 EG00173-1	White Road Bike parts	Miscellaneous	Pick a Brick parts pack	2026			261		https://images.brickset.com/sets/images/EG00173-1.jpg
