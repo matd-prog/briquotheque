@@ -1,4 +1,4 @@
-#date 2026-12-13
+#date 2026-12-14
 set	figurine	quantite	nom	bricklink	ressemblance
 0003977811-1	fig-001926	1	Kai (Legacy)	njo0492	0.85
 0011-2	fig-000225	1	Policeman, Black Suit with Pocket and Badge, White Hat (3626a Head)	cop001	0.48
@@ -22965,6 +22965,9 @@ set	figurine	quantite	nom	bricklink	ressemblance
 9781837252152-1	fig-018274	1	Cole	njo0199	0.85
 9781837252169-1	fig-014190	1	Darth Vader, White Skin, 50231 Cape, Robe Hem and Stripes on Legs	sw1502	0.51
 9781837252176-1	fig-017971	1	Hermione Granger, Gryffindor Robes Open, Hair in Bun	hp617	0.59
+9781837252510-1	fig-015361	1	Iron Man Mark 43 Armor, Red Panels	sh1103	0.5
+9781837252718-1	fig-011354	1	Harry Potter, Gryffindor Robes Closed, Short Legs	hp624	0.67
+9781837252770-1	fig-015903	1	Steve, Nougat Face	min279	0.63
 9781838526771-1	fig-012479	1	Biggs Darklighter, Black Hair	sw1038	0.77
 9781912564644-1	fig-001890	1	Mountain Police Chief, Dark Blue Shirt with Radio and Badge, Campaign Hat, Moustache	cty0888	0.46
 9781912564972-1	fig-003056	1	Zane with Neck Bracket (Sons of Garmadon)	njo0393	0.51
@@ -23385,6 +23388,7 @@ L0002206-1	fig-017130	1	Cole (Draconus Form)	njo1035	0.86
 L0002207-1	fig-017125	1	Acid Monster, Tail	njo1032	1.0
 L0002208-1	fig-017124	1	Arin (Draconus Robes)	njo1031	0.64
 L0002209-1	fig-017152	1	Loyalist	njo1025	1.0
+L0002210-1	fig-018360	1	Kai (Draconus Robes), Wrap	njo0930	0.65
 L0002213-1	fig-016391	1	Rox	njo0976	1.0
 L0002213-1	fig-017208	1	Kai	njo1048	0.93
 L0002214-1	fig-017153	1	Mutation Monster, Tentacles	njo1037	0.9

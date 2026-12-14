@@ -1,4 +1,4 @@
-#date 2026-12-13
+#date 2026-12-14
 code	nom	theme	sous_theme	annee	sortie	fin	pieces	figurines	image
 21064-1	Paris - City of Love	Architecture	Iconic Landmarks	2026	2026-01-01	2028-12-31	958		https://images.brickset.com/sets/images/21064-1.jpg
 31218-1	Japanese Cherry Blossom Landscape	Art	Paintings	2026	2026-01-01	2028-12-31	1892		https://images.brickset.com/sets/images/31218-1.jpg
@@ -472,7 +472,7 @@ ISBN9780241788059-1	LEGO Marvel: Secrets of the Avengers	Books	Dorling Kindersle
 40894-1	Koenigsegg Sadair's Spear Steering Wheel	Technic	Promotional	2026	2026-07-01	2026-11-30	228		https://images.brickset.com/sets/images/40894-1.jpg
 42232-1	Koenigsegg Sadair's Spear	Technic	Licensed	2026	2026-07-01	2029-12-31	4104		https://images.brickset.com/sets/images/42232-1.jpg
 42240-1	Aston Martin Aramco AMR25 F1 Car	Technic	Licensed	2026	2026-07-01	2028-12-31	1547		https://images.brickset.com/sets/images/42240-1.jpg
-ISBN9780241788080-1	LEGO DC Batman: Adventures in Gotham City	Books	Dorling Kindersley	2026	2026-07-02		5		https://images.brickset.com/sets/images/ISBN9780241788080-1.jpg
+ISBN9780241788080-1	LEGO DC Batman: Adventures in Gotham City	Books	Dorling Kindersley	2026	2026-07-02		5	1	https://images.brickset.com/sets/images/ISBN9780241788080-1.jpg
 ISBN9780241789926-1	LEGO Disney: Character Guide	Books	Dorling Kindersley	2026	2026-07-02		4		https://images.brickset.com/sets/images/ISBN9780241789926-1.jpg
 6614229-2	Ninjago Green Mask	Ninjago	Promotional	2026	2026-07-02		39		https://images.brickset.com/sets/images/GREENMASK-1.jpg
 40912-1	Sea Serpent	Ideas	Promotional	2026	2026-07-07	2026-12-31	241	2	https://images.brickset.com/sets/images/40912-1.jpg
@@ -1185,7 +1185,7 @@ L0002205-1	Dragon Zane	Ninjago	Magazine Gift	2026			12	1	https://images.brickset
 L0002206-1	Dragon Cole	Ninjago	Magazine Gift	2026			11	1	https://images.brickset.com/sets/images/L0002206-1.jpg
 L0002207-1	Acid Monster	Ninjago	Magazine Gift	2026			8	1	https://images.brickset.com/sets/images/L0002207-1.jpg
 L0002208-1	Arin	Ninjago	Magazine Gift	2026			6	1	https://images.brickset.com/sets/images/L0002208-1.jpg
-L0002210-1	Kai	Ninjago	Magazine Gift	2026			6		https://images.brickset.com/sets/images/L0002210-1.jpg
+L0002210-1	Kai	Ninjago	Magazine Gift	2026			6	1	https://images.brickset.com/sets/images/L0002210-1.jpg
 L0002212-1	Zane-Mech	Ninjago	Magazine Gift	2026			99		https://images.brickset.com/sets/images/L0002212-1.jpg
 L0002213-1	Kai vs. Rox	Ninjago	Magazine Gift	2026			13	2	https://images.brickset.com/sets/images/L0002213-1.jpg
 L0002214-1	Jay vs. Tentacle Monster	Ninjago	Magazine Gift	2026			25	2	https://images.brickset.com/sets/images/L0002214-1.jpg
@@ -1305,7 +1305,7 @@ L0002245-1	Jango Fett	Star Wars	Magazine Gift	2026			8	1	https://images.brickset
 L0002245-2	Jango Fett	Star Wars	Magazine Gift	2026			8	1	https://images.brickset.com/sets/images/L0002245-2.jpg
 WORKSHOP-1	R2-D2 Level Up Workshop	Star Wars	Promotional	2026					https://images.brickset.com/sets/images/WORKSHOP-1.jpg
 42243-10	Mighty Machines - Series 2 - Sealed Box	Technic	Mighty Machines Series 2	2027					https://images.brickset.com/sets/images/42243-10.jpg
-42243-9	Mighty Machines - Series 2 - Complete	Technic	Mighty Machines Series 2	2027					https://images.brickset.com/sets/images/42243-9.jpg
+42243-9	Mighty Machines - Series 2 - Complete	Technic	Mighty Machines Series 2	2027			386		https://images.brickset.com/sets/images/42243-9.jpg
 L0002290-1	Research Submarine	Technic	Magazine Gift	2026			70		https://images.brickset.com/sets/images/412601-1.jpg
 L0002293-1	Go-Kart	Technic	Magazine Gift	2026			67		https://images.brickset.com/sets/images/L0002293-1.jpg
 77094-1	Ocarina of Time - Link & Epona	The Legend of Zelda	Ocarina of Time	2027			1750		https://images.brickset.com/sets/images/77094-1.jpg
