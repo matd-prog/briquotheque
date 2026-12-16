@@ -1,4 +1,4 @@
-#date 2026-12-14
+#date 2026-12-16
 set	figurine	quantite	nom	bricklink	ressemblance
 0003977811-1	fig-001926	1	Kai (Legacy)	njo0492	0.85
 0011-2	fig-000225	1	Policeman, Black Suit with Pocket and Badge, White Hat (3626a Head)	cop001	0.48
@@ -5975,6 +5975,7 @@ set	figurine	quantite	nom	bricklink	ressemblance
 4291-1	fig-004385	1	Man, Blue Shirt, White Arm, Light Gray Legs	cty1270	0.42
 4291329-1	fig-000185	1	Policeman, Black Jacket with Pocket and Badge, White Hat, Smile, Brown Eyebrows	cty0128	0.4
 4293136-1	fig-010918	1	Viper with Rope Bundle	din010	0.35
+4294196-1	fig-000266	1	Fireman, Black Fire Jacket with Radio and Badge, White Helmet, Airtanks, Breathing Apparatus	cty0030	0.37
 4296983-1	fig-010918	1	Viper with Rope Bundle	din010	0.35
 4297-1	fig-016052	1	Lightning Streak	rac085	1.0
 4298-1	fig-016062	1	Blue Power	rac099	1.0
