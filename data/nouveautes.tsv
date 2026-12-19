@@ -1,4 +1,4 @@
-#date 2026-12-18
+#date 2026-12-19
 type	code	bricklink	ressemblance	nom	theme	annee	image	vu_le	sets
 figurine	fig-018360		0.65	Kai (Draconus Robes), Wrap	Ninjago	2026		2026-12-14	L0002210-1
 figurine	fig-018358	idea194	0.85	Santa Claus	Seasonal / Christmas	2026		2026-12-11	6671145-1
@@ -179,7 +179,7 @@ figurine	fig-018144		0.6	Communications Officer Lt. Nyota Uhura	Icons	2026	https
 figurine	fig-018143	trek013	1.0	Nurse Christine Chapel	Icons	2026	https://cdn.rebrickable.com/media/sets/fig-018143/182585.jpg		11385-1
 figurine	fig-018142	trek012	1.0	Dr. Leonard McCoy	Icons	2026	https://cdn.rebrickable.com/media/sets/fig-018142/182581.jpg		11385-1
 figurine	fig-018141		0.36	Lt. Cmdr. Montgomery Scott (Scotty)	Icons	2026	https://cdn.rebrickable.com/media/sets/fig-018141/182583.jpg		11385-1
-figurine	fig-018140		0.41	Nike Air Force Astronaut	Editions	2026			43026-1
+figurine	fig-018140		0.41	Nike Air Force Astronaut	Editions	2026	https://cdn.rebrickable.com/media/sets/fig-018140/185698.jpg		43026-1
 figurine	fig-018139		0.58	Maid	Icons	2026	https://cdn.rebrickable.com/media/sets/fig-018139/181361.jpg		11383-1
 figurine	fig-018138		0.56	Knight Armor	Icons	2026	https://cdn.rebrickable.com/media/sets/fig-018138/181359.jpg		11383-1
 figurine	fig-018137		0.65	Mayor	Icons	2026	https://cdn.rebrickable.com/media/sets/fig-018137/181374.jpg		11383-1
@@ -593,12 +593,12 @@ figurine	fig-017677	min280	1.0	Deep Sea Diver	Minecraft	2026	https://cdn.rebrick
 figurine	fig-017676	min279	0.95	Steve, Nougat Face, Lavender Helmet and Armor	Minecraft	2026	https://cdn.rebrickable.com/media/sets/fig-017676/179270.jpg		21598-1
 figurine	fig-017675	jw144	1.0	Dr. Gerry Harding	Jurassic World	2026	https://cdn.rebrickable.com/media/sets/fig-017675/175381.jpg		77985-1
 figurine	fig-017674	sh1141	1.0	Tombstone	Super Heroes Marvel / Spider-Man	2026	https://cdn.rebrickable.com/media/sets/fig-017674/185692.jpg		76349-1
-figurine	fig-017673		0.67	DODC Guard	Super Heroes Marvel / Spider-Man	2026	https://cdn.rebrickable.com/media/sets/fig-017673/183799.jpg		76349-1
+figurine	fig-017673		0.67	DODC Guard	Super Heroes Marvel / Spider-Man	2026	https://cdn.rebrickable.com/media/sets/fig-017673/185701.jpg		76349-1
 figurine	fig-017672		0.53	Scorpion, Dark Green Suit	Super Heroes Marvel / Spider-Man	2026			76350-1
 figurine	fig-017671		0.56	Hulk (Big Fig), Olive Green, Black Hair, Removable Head, Reddish Brown Pants, Dark Green Eyes	Super Heroes Marvel / Spider-Man	2026			76350-1
 figurine	fig-017669		0.64	Boomerang (Marvel)	Super Heroes Marvel / Spider-Man	2026			76350-1
 figurine	fig-017668	sh1139	1.0	Hotdog Vendor	Super Heroes Marvel / Spider-Man	2026			76350-1
-figurine	fig-017667		0.62	Tarantula (Marvel)	Super Heroes Marvel / Spider-Man	2026	https://cdn.rebrickable.com/media/sets/fig-017667/183798.jpg		76349-1 76350-1
+figurine	fig-017667		0.62	Tarantula (Marvel)	Super Heroes Marvel / Spider-Man	2026	https://cdn.rebrickable.com/media/sets/fig-017667/185699.jpg		76349-1 76350-1
 figurine	fig-017666		0.6	Spider-Man, Suit with Bue 'Ribs', Plain Legs	Super Heroes Marvel / Spider-Man	2026	https://cdn.rebrickable.com/media/sets/fig-017666/183537.jpg		76346-1 76349-1 76350-1
 figurine	fig-017664	moa011	0.88	Moana, Sienna Brown, Tan Skirt (5828 Hair)	Disney	2026	https://cdn.rebrickable.com/media/sets/fig-017664/183805.jpg		43282-1
 figurine	fig-017662	dis211	1.0	Lilo, Bright Pink Flower, Legs	Disney	2026	https://cdn.rebrickable.com/media/sets/fig-017662/176934.jpg		43280-1
@@ -1846,6 +1846,8 @@ objet	10018250-1	10018250		Red Tile 1x1 Jibbitz	Gear	2026	https://cdn.rebrickabl
 objet	10018249-1	10018249		Spaceship Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10018249-1/177999.jpg		
 objet	10018248-1	10018248		Red Tile 2x2 Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10018248-1/177991.jpg		
 objet	10018247-1	10018247		Castle Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10018247-1/178003.jpg		
+set	5009898-2	5009898-2		Minifigure Shaped Cushion	Other	2026	https://cdn.rebrickable.com/media/sets/5009898-2/185696.jpg	2026-12-19	
+set	50028-1	50028-1		Year of the Goat	Seasonal / Chinese (Lunar) New Year	2026	https://cdn.rebrickable.com/media/sets/50028-1/185704.jpg	2026-12-19	
 set	Pick-a-Brick-2027	Pick-a-Brick-2027		2027 Pick-a-Brick and Bricks & Pieces Parts	Other / Database Sets	2027	https://cdn.rebrickable.com/media/sets/pick-a-brick-2027/185634.jpg	2026-12-16	
 set	71054-9	71054-9		Treehouse Defender	Collectible Minifigures / Series 30 Minifigures	2027	https://cdn.rebrickable.com/media/sets/71054-9/185425.jpg	2026-12-14	
 set	71054-8	71054-8		Gondola Fan	Collectible Minifigures / Series 30 Minifigures	2027	https://cdn.rebrickable.com/media/sets/71054-8/185422.jpg	2026-12-14	
