@@ -125,6 +125,13 @@ Tout le code et les données sont dans ce dépôt ; ce fichier sert à reprendre
     « Figothèque » toujours acceptées. INPI vérifié par Mathias (02/10) : une seule marque
     « BRIQUOTHEQUE » (n° 1695257, Wienerberger, 1991, classe 19 matériaux de construction), EXPIRÉE le 25/09/2021 ->
     nom libre en France. EUIPO « Briquothèque » et « Briquotheque » : 0 marque -> nom libre en France et dans l'UE ; dépôt éventuel classes 9 et 42 avant une diffusion commerciale.
+  · v215 (20/12) : CODES INCONNUS DE BRICKLINK (relevé des prix : 5 erreurs 404 à chaque passage). Liste envoyée par
+    l'écran Valeur : un numéro de set tapé sans « -1 » dans un onglet de figurines (polybag 5002938) part en SET 5002938-1
+    s'il est dans le catalogue des sets (aucun porte-clés de la collection ne l'est) ; une figurine de série à plusieurs
+    figurines (Babysitter 71013-16 = col259 + bébé col260) part figurine par figurine (les coffrets en « -1 », 5004421-1,
+    restent des sets). Vérifié sur la sauvegarde : seules les lignes GEAR 5002938 et SET 71013-16 disparaissent.
+    Reste : SW75340 (Clone Commander du calendrier 75340 = sw1146) à corriger par Mathias dans sa collection ;
+    GEAR 850807 (porte-clés doré) et 6433840 (statuette de la Guêpe, 90398pb046) à vérifier sur BrickLink.
   · v214 (30/11) : VERSO REPRIS POUR UN 2E EXEMPLAIRE (Mathias : « le verso ne change jamais, il n'y a que le recto qui
     change avec le numéro »). Base._reprendreVerso (appelé par _deja) : figurine déjà dans la base avec un verso -> ce
     verso (et son texte) est repris, étape verso masquée, message « 📜 Verso repris… » ; autre nom choisi ensuite -> le

@@ -120,6 +120,7 @@ const Valeur = {
   // Articles de la collection ayant un code BrickLink : [{ type, code, nom, onglet, etat }]
   async _articles() {
     const res = [];
+    try { await CatalogueSets.charger(); } catch (e) { /* sans catalogue : sets comptés comme sets entiers */ }
     for (const [onglet, o] of Object.entries(etat.collection || {}))
       for (const c of o.cases)
         // figurine custom (code JB-, CUS-…, ou rangée dans l'onglet Customs, même sans code) : pas sur BrickLink
@@ -129,9 +130,12 @@ const Valeur = {
                      ...(c.prixPaye > 0 ? { achat: { prix: c.prixPaye, vendeur: "", date: c.dateAchat || "", saisi: true } } : {}) });
         else if (c.code) {
           // dans les onglets de figurines : aussi des sets (30612-1, packs) et des porte-clés ou objets (850353)
-          const type = /^\d{4,7}-\d+$/.test(c.code) ? "SET" : /^\d{5,8}$/.test(c.code) ? "GEAR" : "MINIFIG";
+          let type = /^\d{4,7}-\d+$/.test(c.code) ? "SET" : /^\d{5,8}$/.test(c.code) ? "GEAR" : "MINIFIG", code = c.code.toLowerCase();
+          // numéro de set tapé sans « -1 » (polybag 5002938 = set 5002938-1 chez BrickLink, inconnu en objet : erreur 404
+          // à chaque relevé, vu le 20/12/2026) ; aucun porte-clés de la collection n'est aussi un set du catalogue
+          if (type === "GEAR" && CatalogueSets.sets && CatalogueSets.sets.has(code + "-1")) { type = "SET"; code += "-1"; }
           if (type === "MINIFIG" && codeInvalide(c.code)) continue;
-          res.push({ type, code: c.code.toLowerCase(), nom: c.nom, onglet, etat: "", prixPaye: c.prixPaye || 0 });
+          res.push({ type, code, nom: c.nom, onglet, etat: "", prixPaye: c.prixPaye || 0 });
         }
     // Prix payé tapé avec le blister (écran Base de blisters, depuis le 22/10/2026) : rattaché à l'exemplaire de l'onglet
     // Customs de même code (sinon même nom) et même numéro ; chaque blister ne sert qu'une fois
@@ -150,7 +154,6 @@ const Valeur = {
         }
       }
     } catch (err) { console.warn("prix des blisters", err); }
-    try { await CatalogueSets.charger(); } catch (e) { /* sans catalogue : sets comptés comme sets entiers */ }
     // Pas de doublon : une figurine rangée dans les onglets de figurines n'est pas comptée une 2e fois dans un set
     // (elle est retirée du prix du set) ni comme figurine de série de l'onglet Sets. Chaque exemplaire ne sert qu'une fois.
     const dispo = new Map();
@@ -167,9 +170,18 @@ const Valeur = {
       const figs = ((CatalogueSets.figurines && CatalogueSets.figurines.get(code.toLowerCase())) || []).filter(f => f.bricklink);
       const a = { type: "SET", code, nom: s.nom, onglet: "Sets", etat: s.etat, quantite: s.quantite || 1, prixPaye: s.prixPaye || 0 };
       if (/boîte seule|boite seule/i.test(s.etat)) a.type = "BOX"; // boîte vide : prix des boîtes d'origine vendues
-      else if (cat && /^Collectible Minifigures/.test(cat.theme) && figs.length === 1) { // figurine de série : prix de la figurine
-        Object.assign(a, { type: "MINIFIG", code: figs[0].bricklink.toLowerCase() });
-        if (prendre(a.code)) continue; // déjà dans un onglet de figurines
+      else if (cat && /^Collectible Minifigures/.test(cat.theme) && (figs.length === 1 || (figs.length > 1 && !/-1$/.test(code)))) {
+        // figurine de série : prix de la figurine ; à plusieurs (Babysitter 71013-16 = col259 + bébé col260), prix de
+        // chacune, car BrickLink ne connaît pas ces numéros en set (erreur 404 à chaque relevé, vu le 20/12/2026).
+        // Les coffrets en « -1 » (5004421-1, 4 musiciens) restent des sets : BrickLink les connaît.
+        for (const f of figs) {
+          const code = f.bricklink.toLowerCase(), q = (f.quantite || 1) * a.quantite;
+          let reste = 0;
+          for (let i = 0; i < q; i++) if (!prendre(code)) reste++; // exemplaire déjà dans un onglet de figurines : pas 2 fois
+          if (reste) res.push({ ...a, type: "MINIFIG", code, nom: figs.length > 1 ? `${s.nom} (${f.nom || code})` : s.nom,
+                                quantite: reste, prixPaye: f === figs[0] ? a.prixPaye : 0 });
+        }
+        continue;
       } else if (!/scell/i.test(s.etat)) {
         // set monté : ses figurines sont estimées une à une (prix du marché), le reste du set (briques, boîte, notice) à part ;
         // une figurine déjà dans les onglets de figurines y est comptée, pas une 2e fois ici (chaque exemplaire ne sert qu'une fois)
