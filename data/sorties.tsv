@@ -1,4 +1,4 @@
-#date 2026-12-19
+#date 2026-12-20
 code	nom	theme	sous_theme	annee	sortie	fin	pieces	figurines	image
 21064-1	Paris - City of Love	Architecture	Iconic Landmarks	2026	2026-01-01	2028-12-31	958		https://images.brickset.com/sets/images/21064-1.jpg
 31218-1	Japanese Cherry Blossom Landscape	Art	Paintings	2026	2026-01-01	2028-12-31	1892		https://images.brickset.com/sets/images/31218-1.jpg
@@ -908,7 +908,7 @@ L0002229-1	Policeman and Robber	City	Magazine Gift	2026			11		https://images.bri
 L0002271-1	Batman	DC Comics Super Heroes	Magazine Gift	2026			10	1	https://images.brickset.com/sets/images/L0002271-1.jpg
 L0002272-1	Bane with Prison Cell	DC Comics Super Heroes	Magazine Gift	2026			27	1	https://images.brickset.com/sets/images/L0002272-1.jpg
 L0002273-1	The Riddler	DC Comics Super Heroes	Magazine Gift	2026				1	https://images.brickset.com/sets/images/L0002273-1.jpg
-L0002275-1	Batmobile	DC Comics Super Heroes	Magazine Gift	2026			40		
+L0002275-1	Batmobile	DC Comics Super Heroes	Magazine Gift	2026			40		https://images.brickset.com/sets/images/L0002275-1.jpg
 L0002325-1	Batman with Jetpack	DC Comics Super Heroes	Magazine Gift	2026			13	1	https://images.brickset.com/sets/images/L0002325-1.jpg
 43308-1	Twirling Elsa & Snowgies	Disney	Frozen	2027			98		https://images.brickset.com/sets/images/43308-1.jpg
 43309-1	Twirling Olaf & Bruni	Disney	Frozen II	2027			97		https://images.brickset.com/sets/images/43309-1.jpg
@@ -968,9 +968,11 @@ L0002266-1	Waffles with Ice Cream Stand	Friends	Magazine gift	2026			16		https:/
 5006585-1	Stormtrooper Holiday Sweater Key Light	Gear	Key Chains/Lights	2026					https://images.brickset.com/sets/images/5006585-1.jpg
 5006726-1	Cactus Boy Key Light	Gear	Key Chains/Lights	2026					
 5007202-1	Mechanical pencil with minifig	Gear	Stationery	2026					
+5007810-1	Elf key chain	Gear	Key Chains	2026					
 5008280-1	Keychain Light Butterfly	Gear	Key Chains/Lights	2026					
 5009164-1	Play & Display Backdrops	Gear	Miscellaneous	2026					https://images.brickset.com/sets/images/5009164-1.jpg
 5009235-1	Pickle Dog Plush	Gear	Plush	2026					https://images.brickset.com/sets/images/5009235-1.jpg
+5009559-1	Botanicals Stationery Set	Gear	Stationery	2026					
 5009561-1	Locking Notebook with Gel Pen – 2x3 Black	Gear	Stationery	2026					https://images.brickset.com/sets/images/5009561-1.jpg
 5009562-1	Locking Notebook with Gel Pen – 2x3 Blue	Gear	Stationery	2026					https://images.brickset.com/sets/images/5009562-1.jpg
 5009637-1	Creativity Set – Botanicals	Gear	Stationery	2026					https://images.brickset.com/sets/images/5009637-1.jpg
@@ -1007,6 +1009,8 @@ L0002266-1	Waffles with Ice Cream Stand	Friends	Magazine gift	2026			16		https:/
 5010347-1	Sunshine Garden 10 Pack	Gear	Clothing / Crocs	2026					https://images.brickset.com/sets/images/5010347-1.jpg
 5010348-1	Gaming 10 Pack	Gear	Clothing / Crocs	2026					https://images.brickset.com/sets/images/5010348-1.jpg
 5010349-1	Masterbrand 10 Pack	Gear	Clothing / Crocs	2026					https://images.brickset.com/sets/images/5010349-1.jpg
+5010350-1	Sunshine Garden 5 Pack	Gear	Clothing / Crocs	2026					
+5010352-1	LEGO® Masterbrand 5 Pack	Gear	Clothing / Crocs	2026					
 5010365-1	2027 Wall Calendar	Gear	Calendars	2026					https://images.brickset.com/sets/images/5010365-1.jpg
 5010366-1	Minifigure a Day 2027 Daily Calendar	Gear	Calendars	2026					https://images.brickset.com/sets/images/5010366-1.jpg
 5010392-1	Vase - Bricks	Gear	Housewares	2026					https://images.brickset.com/sets/images/5010392-1.jpg
@@ -1140,7 +1144,7 @@ L0002277-2	Iron Man	Marvel Super Heroes	Magazine Gift	2026			22	1	https://images
 L0002278-1	Hulk vs. Red Hulk	Marvel Super Heroes	Magazine Gift	2026			8	2	https://images.brickset.com/sets/images/L0002278-1.jpg
 L0002279-1	Iron Patriot	Marvel Super Heroes	Magazine Gift	2026			17		https://images.brickset.com/sets/images/L0002279-1.jpg
 L0002280-1	Doctor Strange	Marvel Super Heroes	Magazine Gift	2026					https://images.brickset.com/sets/images/L0002280-1.jpg
-L0002281-1	Ant-Man with Brick	Marvel Super Heroes	Magazine Gift	2026			16		
+L0002281-1	Ant-Man with Brick	Marvel Super Heroes	Magazine Gift	2026			16		https://images.brickset.com/sets/images/L0002281-1.jpg
 L0002282-1	Venom with Mech	Marvel Super Heroes	Magazine Gift	2026			32	1	https://images.brickset.com/sets/images/L0002282-1.jpg
 L0002283-1	Spider-Man with Spider-Crawler	Marvel Super Heroes	Magazine Gift	2026			24	1	https://images.brickset.com/sets/images/L0002283-1.jpg
 L0002284-1	Anti-Venom	Marvel Super Heroes	Magazine Gift	2026			10	1	https://images.brickset.com/sets/images/L0002284-1.jpg
@@ -1166,6 +1170,7 @@ L0002252-1	Space Sentinel with Enderman and Endermite	Minecraft	Magazine Gift	20
 L0002253-1	Dungeon Hero,  Skeleton Spawner and Skeleton	Minecraft	Magazine Gift	2026			1		https://images.brickset.com/sets/images/L0002253-1.jpg
 L0002254-1	Hero, Zombie and TNT Launcher	Minecraft	Magazine Gift	2026					https://images.brickset.com/sets/images/L0002254-1.jpg
 L0002255-1	Steve, Creeper and Pig	Minecraft	Magazine Gift	2026					https://images.brickset.com/sets/images/L0002255-1.jpg
+L0002259-1	Hero with Zombie and Slime	Minecraft	Magazine Gift	2026					
 L0002260-1	Magma Cube	Minecraft	Magazine Gift	2026			39		https://images.brickset.com/sets/images/L0002260-1.jpg
 MCPIG-1	Minecraft M&T - Pig	Minecraft	Promotional	2026					https://images.brickset.com/sets/images/MCPIG-1.jpg
 12015-1	LEGO Christmas Ideas parts	Miscellaneous	Book Parts	2026			50		https://images.brickset.com/sets/images/12015-1.jpg

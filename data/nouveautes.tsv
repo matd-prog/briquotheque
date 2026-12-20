@@ -1,5 +1,6 @@
-#date 2026-12-19
+#date 2026-12-20
 type	code	bricklink	ressemblance	nom	theme	annee	image	vu_le	sets
+figurine	fig-018361		0.65	Armorsmith, Armor	Minecraft	2026		2026-12-20	L0002259-1
 figurine	fig-018360		0.65	Kai (Draconus Robes), Wrap	Ninjago	2026		2026-12-14	L0002210-1
 figurine	fig-018358	idea194	0.85	Santa Claus	Seasonal / Christmas	2026		2026-12-11	6671145-1
 figurine	fig-018356	cty2002	0.77	Pilot	Other / Database Sets	2026		2026-12-11	Build-a-Mini-2026
@@ -1089,6 +1090,7 @@ figurine	fig-017053		0.47	Monkey Suit	Collectible Minifigures / Series 28 Minifi
 figurine	fig-017052		0.47	Goldfish Suit	Collectible Minifigures / Series 28 Minifigures	2026	https://cdn.rebrickable.com/media/sets/fig-017052/165941.jpg		71051-3
 figurine	fig-017051		0.47	Cat Suit	Collectible Minifigures / Series 28 Minifigures	2026	https://cdn.rebrickable.com/media/sets/fig-017051/165936.jpg		71051-2
 figurine	fig-017050		0.47	Peacock Suit	Collectible Minifigures / Series 28 Minifigures	2026	https://cdn.rebrickable.com/media/sets/fig-017050/165931.jpg		71051-1
+objet	5009898-2	5009898-2		Minifigure Shaped Cushion	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/5009898-2/185696.jpg	2026-12-19	
 objet	KNX81959000065-1	KNX81959000065		Fortnite Shopping Bag	Gear / Bags, Totes, & Luggage	2026	https://cdn.rebrickable.com/media/sets/knx81959000065-1/185686.jpg	2026-12-18	
 objet	KNX81959000061-1	KNX81959000061		Today I Feel Shopping Bag (White)	Gear / Bags, Totes, & Luggage	2026	https://cdn.rebrickable.com/media/sets/knx81959000061-1/185685.jpg	2026-12-18	
 objet	JFA111025L047707-1	JFA111025L047707		Character Pillow & Throw Set	Gear / Houseware	2026		2026-12-18	
@@ -1846,7 +1848,8 @@ objet	10018250-1	10018250		Red Tile 1x1 Jibbitz	Gear	2026	https://cdn.rebrickabl
 objet	10018249-1	10018249		Spaceship Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10018249-1/177999.jpg		
 objet	10018248-1	10018248		Red Tile 2x2 Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10018248-1/177991.jpg		
 objet	10018247-1	10018247		Castle Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10018247-1/178003.jpg		
-set	5009898-2	5009898-2		Minifigure Shaped Cushion	Other	2026	https://cdn.rebrickable.com/media/sets/5009898-2/185696.jpg	2026-12-19	
+set	L0002263-1	L0002263-1		Raptor with Nest	Jurassic World	2026	https://cdn.rebrickable.com/media/sets/l0002263-1/185710.jpg	2026-12-20	
+set	L0002259-1	L0002259-1		Hero with Zombie and Slime	Minecraft	2026	https://cdn.rebrickable.com/media/sets/l0002259-1/185711.jpg	2026-12-20	
 set	50028-1	50028-1		Year of the Goat	Seasonal / Chinese (Lunar) New Year	2026	https://cdn.rebrickable.com/media/sets/50028-1/185704.jpg	2026-12-19	
 set	Pick-a-Brick-2027	Pick-a-Brick-2027		2027 Pick-a-Brick and Bricks & Pieces Parts	Other / Database Sets	2027	https://cdn.rebrickable.com/media/sets/pick-a-brick-2027/185634.jpg	2026-12-16	
 set	71054-9	71054-9		Treehouse Defender	Collectible Minifigures / Series 30 Minifigures	2027	https://cdn.rebrickable.com/media/sets/71054-9/185425.jpg	2026-12-14	
