@@ -1,5 +1,18 @@
-#date 2026-12-21
+#date 2026-12-22
 type	code	bricklink	ressemblance	nom	theme	annee	image	vu_le	sets
+figurine	fig-018374		0.28	Spa Customer	Collectible Minifigures / Series 30 Minifigures	2027	https://cdn.rebrickable.com/media/sets/fig-018374/185798.jpg	2026-12-22	71054-4
+figurine	fig-018373		0.3	Cyber Samurai	Collectible Minifigures / Series 30 Minifigures	2027	https://cdn.rebrickable.com/media/sets/fig-018373/185789.jpg	2026-12-22	71054-5
+figurine	fig-018372		0.04	Neo Drifter	Collectible Minifigures / Series 30 Minifigures	2027	https://cdn.rebrickable.com/media/sets/fig-018372/185786.jpg	2026-12-22	71054-6
+figurine	fig-018371		0.34	Kaiju Crab Monster	Collectible Minifigures / Series 30 Minifigures	2027	https://cdn.rebrickable.com/media/sets/fig-018371/185779.jpg	2026-12-22	71054-7
+figurine	fig-018370		0.4	Gondola Fan	Collectible Minifigures / Series 30 Minifigures	2027	https://cdn.rebrickable.com/media/sets/fig-018370/185800.jpg	2026-12-22	71054-8
+figurine	fig-018369		0.3	Treehouse Defender	Collectible Minifigures / Series 30 Minifigures	2027	https://cdn.rebrickable.com/media/sets/fig-018369/185774.jpg	2026-12-22	71054-9
+figurine	fig-018368		0.4	Baby, Bear Costume	Collectible Minifigures / Series 30 Minifigures	2027	https://cdn.rebrickable.com/media/sets/fig-018368/185768.jpg	2026-12-22	71054-10
+figurine	fig-018367		0.33	Teddy Bear Fan	Collectible Minifigures / Series 30 Minifigures	2027	https://cdn.rebrickable.com/media/sets/fig-018367/185767.jpg	2026-12-22	71054-10
+figurine	fig-018366		0.15	Dog Agility Trainer	Collectible Minifigures / Series 30 Minifigures	2027	https://cdn.rebrickable.com/media/sets/fig-018366/185763.jpg	2026-12-22	71054-11
+figurine	fig-018365		0.0	Gameshow Host	Collectible Minifigures / Series 30 Minifigures	2027	https://cdn.rebrickable.com/media/sets/fig-018365/185756.jpg	2026-12-22	71054-12
+figurine	fig-018364		0.52	Champion Knight	Collectible Minifigures / Series 30 Minifigures	2027	https://cdn.rebrickable.com/media/sets/fig-018364/185751.jpg	2026-12-22	71054-3
+figurine	fig-018363		0.62	Florist	Collectible Minifigures / Series 30 Minifigures	2027	https://cdn.rebrickable.com/media/sets/fig-018363/185750.jpg	2026-12-22	71054-2
+figurine	fig-018362		0.41	Spring Elf	Collectible Minifigures / Series 30 Minifigures	2027	https://cdn.rebrickable.com/media/sets/fig-018362/185746.jpg	2026-12-22	71054-1
 figurine	fig-018361		0.65	Armorsmith, Armor	Minecraft	2026		2026-12-20	L0002259-1
 figurine	fig-018360		0.65	Kai (Draconus Robes), Wrap	Ninjago	2026		2026-12-14	L0002210-1
 figurine	fig-018358	idea194	0.85	Santa Claus	Seasonal / Christmas	2026		2026-12-11	6671145-1
@@ -260,7 +273,7 @@ figurine	fig-018049	op037	1.0	Nami, Dark Purple Outfit	One Piece	2026	https://cd
 figurine	fig-018048	op036	1.0	Nefertari Vivi	One Piece	2026	https://cdn.rebrickable.com/media/sets/fig-018048/180911.jpg		75645-1
 figurine	fig-018047	op034	0.79	Sanji, White Hoodie	One Piece	2026	https://cdn.rebrickable.com/media/sets/fig-018047/182570.jpg		75645-1
 figurine	fig-018046	op035	0.78	Monkey D. Luffy, Neck Bracket, Yellow Shirt	One Piece	2026	https://cdn.rebrickable.com/media/sets/fig-018046/182572.jpg		75645-1
-figurine	fig-018045	op006	0.79	Roronoa Zoro, Hair, Dark Pink Legs	One Piece	2026			75644-1
+figurine	fig-018045	op006	0.79	Roronoa Zoro, Hair, Dark Pink Legs	One Piece	2026	https://cdn.rebrickable.com/media/sets/fig-018045/185837.jpg		75644-1
 figurine	fig-018044	op033	1.0	Mr. 3	One Piece	2026			75644-1
 figurine	fig-018043		0.65	Miss Goldenweek / Marianne	One Piece	2026			75644-1
 figurine	fig-018042	op030	0.92	Usopp, Dark Green and Olive Green Outfit	One Piece	2026			75644-1
@@ -1090,6 +1103,34 @@ figurine	fig-017053		0.47	Monkey Suit	Collectible Minifigures / Series 28 Minifi
 figurine	fig-017052		0.47	Goldfish Suit	Collectible Minifigures / Series 28 Minifigures	2026	https://cdn.rebrickable.com/media/sets/fig-017052/165941.jpg		71051-3
 figurine	fig-017051		0.47	Cat Suit	Collectible Minifigures / Series 28 Minifigures	2026	https://cdn.rebrickable.com/media/sets/fig-017051/165936.jpg		71051-2
 figurine	fig-017050		0.47	Peacock Suit	Collectible Minifigures / Series 28 Minifigures	2026	https://cdn.rebrickable.com/media/sets/fig-017050/165931.jpg		71051-1
+objet	TOWEL-6	TOWEL-6		Blue Kids Bath Pool Beach Towel	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/towel-6/185815.jpg	2026-12-22	
+objet	TOWEL-5	TOWEL-5		Orange Kids Bath Pool Beach Towel	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/towel-5/185814.jpg	2026-12-22	
+objet	TOWEL-4	TOWEL-4		Blue Kids Bath Pool Beach Towel	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/towel-4/185805.jpg	2026-12-22	
+objet	THROW-9	THROW-9		Large Multi Kids Plush Throw Blanket	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/throw-9/185809.jpg	2026-12-22	
+objet	THROW-8	THROW-8		Multi Kids Bath Pool Beach Towel	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/throw-8/185807.jpg	2026-12-22	
+objet	THROW-7	THROW-7		Multi Kids Plush Throw Travel Blanket	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/throw-7/185806.jpg	2026-12-22	
+objet	THROW-16	THROW-16		Large Star Wars Multi Kids Plush Throw Blanket	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/throw-16/185821.jpg	2026-12-22	
+objet	THROW-15	THROW-15		Star Wars Multi Kids Plush Throw Blanket	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/throw-15/185820.jpg	2026-12-22	
+objet	THROW-12	THROW-12		Star Wars Multi Kids Plush Throw Travel Blanket	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/throw-12/185819.jpg	2026-12-22	
+objet	THROW-10	THROW-10		Multi Kids Plush Throw Blanket	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/throw-10/185813.jpg	2026-12-22	
+objet	DUVET-2	DUVET-2		White Duvet Set - 7 Piece Queen	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/duvet-2/185832.jpg	2026-12-22	
+objet	DUVET-1	DUVET		White Duvet Set - 7 Piece Full	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/duvet-1/185831.jpg	2026-12-22	
+objet	32281447823-1	32281447823		Teal Duvet Set - 4 Piece Queen	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/32281447823-1/185828.jpg	2026-12-22	
+objet	32281447816-1	32281447816		Teal Duvet Set - 4 Piece Full	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/32281447816-1/185827.jpg	2026-12-22	
+objet	32281447809-1	32281447809		Teal Duvet Set - 3 Piece Twin	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/32281447809-1/185829.jpg	2026-12-22	
+objet	32281447748-1	32281447748		Green Kids Plush Throw Travel Blanket	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/32281447748-1/185830.jpg	2026-12-22	
+objet	32281447700-1	32281447700		Large White Kids Plush Throw Blanket	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/32281447700-1/185823.jpg	2026-12-22	
+objet	32281447694-1	32281447694		White Kids Plush Throw Blanket	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/32281447694-1/185822.jpg	2026-12-22	
+objet	32281447687-1	32281447687		White Kids Plush Throw Travel Blanket	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/32281447687-1/185808.jpg	2026-12-22	
+objet	32281447670-1	32281447670		Large Blue Kids Plush Throw Blanket	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/32281447670-1/185810.jpg	2026-12-22	
+objet	32281447663-1	32281447663		Blue Kids Plush Throw Blanket	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/32281447663-1/185804.jpg	2026-12-22	
+objet	32281447656-1	32281447656		Blue Kids Plush Throw Travel Blanket	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/32281447656-1/185812.jpg	2026-12-22	
+objet	32281447588-1	32281447588		Blue Star Wars Duvet Set - 7 Piece Queen	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/32281447588-1/185824.jpg	2026-12-22	
+objet	32281447571-1	32281447571		Blue Star Wars Duvet Set - 7 Piece Full	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/32281447571-1/185825.jpg	2026-12-22	
+objet	32281447564-1	32281447564		Blue Star Wars Duvet Set - 5 Piece Twin	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/32281447564-1/185826.jpg	2026-12-22	
+objet	32281447557-1	32281447557		Gray Star Wars Duvet Set - 4 Piece Queen	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/32281447557-1/185817.jpg	2026-12-22	
+objet	32281447540-1	32281447540		Gray Star Wars Duvet Set - 4 Piece Full	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/32281447540-1/185816.jpg	2026-12-22	
+objet	32281447533-1	32281447533		Gray Star Wars Duvet Set - 3 Piece Twin	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/32281447533-1/185818.jpg	2026-12-22	
 objet	5009898-2	5009898-2		Minifigure Shaped Cushion	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/5009898-2/185696.jpg	2026-12-19	
 objet	KNX81959000065-1	KNX81959000065		Fortnite Shopping Bag	Gear / Bags, Totes, & Luggage	2026	https://cdn.rebrickable.com/media/sets/knx81959000065-1/185686.jpg	2026-12-18	
 objet	KNX81959000061-1	KNX81959000061		Today I Feel Shopping Bag (White)	Gear / Bags, Totes, & Luggage	2026	https://cdn.rebrickable.com/media/sets/knx81959000061-1/185685.jpg	2026-12-18	
@@ -1356,8 +1397,6 @@ objet	ACP6617S1-1	ACP6617S1		ReCreate Activity Cards: Built it! Mini World	Gear 
 objet	ACP6616S1-1	ACP6616S1		ReCreate Activity Cards: Built it! Fantasy	Gear / Tabletop Games and Puzzles	2026	https://cdn.rebrickable.com/media/sets/acp6616s1-1/179242.jpg		
 objet	ACP6615S1-1	ACP6615S1		ReCreate Activity Cards Built it! Winter Fun	Gear / Tabletop Games and Puzzles	2026	https://cdn.rebrickable.com/media/sets/acp6615s1-1/179246.jpg		
 objet	ACP6614S1-1	ACP6614S1		ReCreate Activity Cards Built it! Off We Go	Gear / Tabletop Games and Puzzles	2026	https://cdn.rebrickable.com/media/sets/acp6614s1-1/179245.jpg		
-objet	9788325348311-1	9788325348311		Ninjago: Dragons Rising: ReCreate Activity Cards: Ninja in Action	Gear / Tabletop Games and Puzzles	2026	https://cdn.rebrickable.com/media/sets/9788325348311-1/170646.jpg		
-objet	9788325348304-1	9788325348304		ReCreate Activity Cards: Vehicles	Gear / Tabletop Games and Puzzles	2026	https://cdn.rebrickable.com/media/sets/9788325348304-1/170645.jpg		
 objet	9788325348137-1	9788325348137		ReCreate Activity Cards: Spring	Gear / Tabletop Games and Puzzles	2026	https://cdn.rebrickable.com/media/sets/9788325348137-1/170634.jpg		
 objet	9781797245560-1	9781797245560		Giant Floor Puzzle: Vehicles	Gear / Tabletop Games and Puzzles	2026	https://cdn.rebrickable.com/media/sets/9781797245560-1/169591.jpg		
 objet	9781797241029-1	9781797241029		Mystery Minifigure Mini Puzzle (Christmas Edition 2) - 12 Pack	Gear / Tabletop Games and Puzzles	2026			
@@ -1848,6 +1887,12 @@ objet	10018250-1	10018250		Red Tile 1x1 Jibbitz	Gear	2026	https://cdn.rebrickabl
 objet	10018249-1	10018249		Spaceship Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10018249-1/177999.jpg		
 objet	10018248-1	10018248		Red Tile 2x2 Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10018248-1/177991.jpg		
 objet	10018247-1	10018247		Castle Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10018247-1/178003.jpg		
+set	76469-1-s6	76469-1-s6		Fork	Harry Potter	2026	https://cdn.rebrickable.com/media/sets/76469-1-s6/185843.jpg	2026-12-22	
+set	76469-1-s5	76469-1-s5		The Slytherin Locket	Harry Potter	2026	https://cdn.rebrickable.com/media/sets/76469-1-s5/185842.jpg	2026-12-22	
+set	76469-1-s3	76469-1-s3		Skele-Gro Potion Bottle	Harry Potter	2026	https://cdn.rebrickable.com/media/sets/76469-1-s3/185840.jpg	2026-12-22	
+set	76469-1-s2	76469-1-s2		Tom Riddle's Diary and Sock	Harry Potter	2026	https://cdn.rebrickable.com/media/sets/76469-1-s2/185839.jpg	2026-12-22	
+set	76469-1-s1	76469-1-s1		Dobby’s Wicked Trainer	Harry Potter	2026	https://cdn.rebrickable.com/media/sets/76469-1-s1/185836.jpg	2026-12-22	
+set	42686-1-s1	42686-1-s1		Toy Bunny Ride	Friends	2026	https://cdn.rebrickable.com/media/sets/42686-1-s1/185833.jpg	2026-12-22	
 set	71054-15	71054-15		Series 30 - Tower Box	Collectible Minifigures / Series 30 Minifigures	2027	https://cdn.rebrickable.com/media/sets/71054-15/185735.jpg	2026-12-21	
 set	L0002263-1	L0002263-1		Raptor with Nest	Jurassic World	2026	https://cdn.rebrickable.com/media/sets/l0002263-1/185710.jpg	2026-12-20	
 set	L0002259-1	L0002259-1		Hero with Zombie and Slime	Minecraft	2026	https://cdn.rebrickable.com/media/sets/l0002259-1/185711.jpg	2026-12-20	
@@ -2479,7 +2524,7 @@ set	6674871-1	6674871-1		Tall Ship	LEGO Brand Store	2026	https://cdn.rebrickable
 set	6671868-1	6671868-1		Yellow Pencil	LEGO Brand Store	2026	https://cdn.rebrickable.com/media/sets/6671868-1/174465.jpg		
 set	6670926-1	6670926-1		I [Heart] LEGO Store Promenade Temecula Tile	LEGO Brand Store	2026			
 set	6670924-1	6670924-1		I [Heart] LEGO Store Markville Shopping Centre Tile	LEGO Brand Store	2026			
-set	6669168-1	6669168-1		Sports Car	LEGO Brand Store	2026	https://cdn.rebrickable.com/media/sets/6669168-1/178009.jpg		
+set	6669168-1	6669168-1		Race Car	LEGO Brand Store	2026	https://cdn.rebrickable.com/media/sets/6669168-1/178009.jpg		
 set	6668941-1	6668941-1		Trophy	Pokémon	2026	https://cdn.rebrickable.com/media/sets/6668941-1/180331.jpg		
 set	6665196-1	6665196-1		Panda Zoo	LEGO Brand Store	2026	https://cdn.rebrickable.com/media/sets/6665196-1/174464.jpg		
 set	6663742-1	6663742-1		Fire Truck	City / Fire	2026	https://cdn.rebrickable.com/media/sets/6663742-1/179680.jpg		

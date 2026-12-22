@@ -1,4 +1,4 @@
-#date 2026-12-21
+#date 2026-12-22
 set	figurine	quantite	nom	bricklink	ressemblance
 0003977811-1	fig-001926	1	Kai (Legacy)	njo0492	0.85
 0011-2	fig-000225	1	Policeman, Black Suit with Pocket and Badge, White Hat (3626a Head)	cop001	0.48
@@ -11241,6 +11241,7 @@ set	figurine	quantite	nom	bricklink	ressemblance
 6676-1	fig-000811	1	Policeman with Zipper Jacket, White Hat	jred019	0.65
 6677-1	fig-000462	1	Racer, White Shirt with Two Stripes and 'S', White Legs, Black Helmet	s010	0.55
 6678-1	fig-000100	1	Man, Blue Torso, Black Legs, Red Hard Hat	pln150	0.66
+6679-1	fig-000735	2	Man, White Torso, Blue Legs, Helmet with Visor, Yellow Life Vest, 3626a Head	pln036	0.56
 6679-2	fig-000726	1	Man, Red Top with Exxon Logo, Black Legs, Black Hat	exx003	0.55
 6680-1	fig-008221	1	Doctor, Woman, White Jacket with Red Cross, White Legs, Black Pigtails	doc008	0.8
 6680-1	fig-008222	1	Doctor, White Jacket with Red Cross, White Legs, Red Hat	doc007	0.89
@@ -13871,6 +13872,19 @@ set	figurine	quantite	nom	bricklink	ressemblance
 71053-7	fig-018073	1	Merlin	colshr07	0.97
 71053-8	fig-018074	1	Pinocchio	colshr08	0.97
 71053-9	fig-018075	1	Big Bad Wolf	colshr09	1.0
+71054-1	fig-018362	1	Spring Elf	col484	0.41
+71054-10	fig-018367	1	Teddy Bear Fan	col477	0.33
+71054-10	fig-018368	1	Baby, Bear Costume	cty1823	0.4
+71054-11	fig-018366	1	Dog Agility Trainer	47205pb123	0.15
+71054-12	fig-018365	1	Gameshow Host		0.0
+71054-2	fig-018363	1	Florist	bdp108	0.62
+71054-3	fig-018364	1	Champion Knight	cas590	0.52
+71054-4	fig-018374	1	Spa Customer	bdp344	0.28
+71054-5	fig-018373	1	Cyber Samurai	njo1002	0.3
+71054-6	fig-018372	1	Neo Drifter	sh0784	0.04
+71054-7	fig-018371	1	Kaiju Crab Monster	col478	0.34
+71054-8	fig-018370	1	Gondola Fan	col477	0.4
+71054-9	fig-018369	1	Treehouse Defender	sc152	0.3
 7106-1	fig-003508	1	Astromech Droid, R2-D2, White Dome, 30361a Body	sw0028	0.65
 7106-1	fig-003509	1	C-3PO, Pearl Light Gold	sw0010	1.0
 7110-1	fig-001419	1	Luke Skywalker, White Robe, Yellow Skin (3626b Head)	sw0019	0.74

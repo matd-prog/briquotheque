@@ -1,4 +1,4 @@
-#date 2026-12-21
+#date 2026-12-22
 code	nom	annee	theme	pieces	figurines
 0003977811-1	Ninjago: Book of Adventures	2022	Books / Activity Books with LEGO Parts	1	1
 001-1	Gears	1965	System / Samsonite	43	0
@@ -7584,6 +7584,7 @@ code	nom	annee	theme	pieces	figurines
 42684-1	Unicorn Dream Café	2026	Friends	475	3
 42685-1	Heartlake City Fashion Show	2026	Friends	410	3
 42686-1	Fun Indoor Playground	2026	Friends	668	3
+42686-1-s1	Toy Bunny Ride	2026	Friends	69	0
 42687-1	Liann's Family House	2026	Friends	946	4
 42688-1	Horse Stable and Riding Academy	2026	Friends	750	3
 42689-1	Heartlake City Friends Club House	2026	Friends	794	5
@@ -9288,7 +9289,7 @@ code	nom	annee	theme	pieces	figurines
 5010355-1	ReBuild Activity Cards: Space	2024	Gear / Tabletop Games and Puzzles	25	0
 5010356-1	ReBuild Activity Cards: Animals	2024	Gear / Tabletop Games and Puzzles	25	0
 5010357-1	ReBuild Activity Cards: Magic	2024	Gear / Tabletop Games and Puzzles	25	0
-5010358-1	ReCreate Activity Cards: Castle	2025	Gear / Tabletop Games and Puzzles	26	0
+5010358-1	ReCreate Activity Cards: Castle	2025	Gear / Tabletop Games and Puzzles	25	0
 5010359-1	ReCreate Activity Cards: Tech	2025	Gear / Tabletop Games and Puzzles	25	0
 5010388-1	Play Box	2026	Other	121	0
 5010880-1	Retro Space M-Tron	2026	Promotional	150	1
@@ -11422,7 +11423,7 @@ code	nom	annee	theme	pieces	figurines
 6447-1	Dumper	1999	Town / City Center	48	2
 645-1	Police Helicopter	1979	Town / Classic Town	56	1
 645-2	Milk Float & Trailer	1971	Legoland / Vehicle	57	0
-6450-1	Mobile Police Truck	1986	Town / Classic Town	84	1
+6450-1	Mobile Police Truck	1986	Town / Classic Town	78	1
 6451-1	River Response	1998	Town / Res-Q	153	3
 6451545-1	Sewing Machine	2022	Promotional	41	0
 6451546-1	Thread	2022	Promotional	19	0
@@ -12049,7 +12050,7 @@ code	nom	annee	theme	pieces	figurines
 66684-1	Vehicles Gift Set	2021	City	5	0
 6668941-1	Trophy	2026	Pokémon	41	0
 6669-1	Diesel Daredevil	1991	Town / Classic Town	90	1
-6669168-1	Sports Car	2026	LEGO Brand Store	54	0
+6669168-1	Race Car	2026	LEGO Brand Store	54	0
 667-1	1:87 VW 1500	1964	System / HO 1:87 Vehicles	1	0
 6670-1	Rescue Rig	1993	Town / Classic Town	114	1
 6670124-1	Giraffe Surprise	2026	Promotional / Bricktober	101	0
@@ -12078,7 +12079,7 @@ code	nom	annee	theme	pieces	figurines
 6677492-1	I [Heart] LEGO Store Lyon Tile	2026	LEGO Brand Store	1	0
 6678-1	Excavator	1980	Town / Classic Town	61	1
 6678777-1	Christmas Sticker Sheet	2026	Gear / Seasonal	1	0
-6679-1	Dark Shark	1991	Town / Classic Town	83	0
+6679-1	Dark Shark	1991	Town / Classic Town	83	2
 6679-2	Exxon Tow Truck	1980	Town / Classic Town	79	1
 6679942-1	Santa	2026	Promotional	29	0
 668-1	1:87 Ford Taunus 17M	1964	System / HO 1:87 Vehicles	1	0
@@ -13624,6 +13625,18 @@ code	nom	annee	theme	pieces	figurines
 71053-7	Merlin	2026	Collectible Minifigures / Shrek	8	1
 71053-8	Pinocchio	2026	Collectible Minifigures / Shrek	5	1
 71053-9	Big Bad Wolf	2026	Collectible Minifigures / Shrek	5	1
+71054-1	Spring Elf	2027	Collectible Minifigures / Series 30 Minifigures	7	1
+71054-10	Teddy Bear Fan	2027	Collectible Minifigures / Series 30 Minifigures	9	2
+71054-11	Dog Agility Trainer	2027	Collectible Minifigures / Series 30 Minifigures	10	1
+71054-12	Gameshow Host	2027	Collectible Minifigures / Series 30 Minifigures	7	1
+71054-2	Florist	2027	Collectible Minifigures / Series 30 Minifigures	11	1
+71054-3	Champion Knight	2027	Collectible Minifigures / Series 30 Minifigures	10	1
+71054-4	Spa Customer	2027	Collectible Minifigures / Series 30 Minifigures	9	1
+71054-5	Cyber Samurai	2027	Collectible Minifigures / Series 30 Minifigures	7	1
+71054-6	Neo Drifter	2027	Collectible Minifigures / Series 30 Minifigures	8	1
+71054-7	Kaiju Crab Monster	2027	Collectible Minifigures / Series 30 Minifigures	10	1
+71054-8	Gondola Fan	2027	Collectible Minifigures / Series 30 Minifigures	8	1
+71054-9	Treehouse Defender	2027	Collectible Minifigures / Series 30 Minifigures	8	1
 7106-1	Droid Escape	2001	Star Wars	45	2
 711-1	Jeep CJ-5	1977	Legoland / Vehicle	58	0
 7110-1	Landspeeder	1999	Star Wars	49	2
@@ -15534,6 +15547,11 @@ code	nom	annee	theme	pieces	figurines
 76466-1	Sorcerer's Stone – Collectors' Edition	2026	Harry Potter	1571	3
 76467-1	Luna Lovegood's House	2026	Harry Potter	764	5
 76469-1	Dobby the Free Elf	2026	Harry Potter	379	0
+76469-1-s1	Dobby’s Wicked Trainer	2026	Harry Potter	17	0
+76469-1-s2	Tom Riddle's Diary and Sock	2026	Harry Potter	14	0
+76469-1-s3	Skele-Gro Potion Bottle	2026	Harry Potter	10	0
+76469-1-s5	The Slytherin Locket	2026	Harry Potter	7	0
+76469-1-s6	Fork	2026	Harry Potter	8	0
 7647-1	MX-41 Switch Fighter	2008	Space / Mars Mission	235	2
 76470-1	Enchanted Flying Ford Anglia	2026	Harry Potter	868	0
 76471-1	Knockturn Alley Wizarding Shops	2026	Harry Potter	788	8
@@ -19368,7 +19386,7 @@ DATABASE-2011	2011 - Unused Parts Database Set	2011	Other / Database Sets	35	0
 DATABASE-2012	2012 - Unused Parts Database Set	2012	Other / Database Sets	67	0
 DATABASE-2013	2013 - Unused Parts Database Set	2013	Other / Database Sets	38	0
 DATABASE-2014	2014 - Unused Parts Database Set	2014	Other / Database Sets	31	0
-DATABASE-2015	2015 - Unused Parts Database Set	2015	Other / Database Sets	58	0
+DATABASE-2015	2015 - Unused Parts Database Set	2015	Other / Database Sets	59	0
 DATABASE-2016	2016 - Unused Parts Database Set	2016	Other / Database Sets	40	0
 DATABASE-2017	2017 - Unused Parts Database Set	2017	Other / Database Sets	45	0
 DATABASE-2018	2018 - Unused Parts Database Set	2018	Other / Database Sets	63	0
@@ -20132,7 +20150,7 @@ TOYFAIR2011-1	Star Wars Miniland Figures (Toy Fair 2011 Collector's Party)	2011	
 TOYFAIR2012-1	Marvel Super Heroes - Toy Fair 2012 Event Gift	2012	Super Heroes Marvel / Avengers	7	2
 TRADINGCARD-1	Create the World Trading Cards	2017	Other / Database Sets	141	0
 TRADINGCARD-12	Create the World Trading Cards (Danish/French Version)	2017	Other / Database Sets	144	0
-TRADINGCARD-15	Minecraft Trading Cards Series 1	2024	Other / Database Sets	21	0
+TRADINGCARD-15	Minecraft Trading Cards Series 1	2024	Other / Database Sets	131	0
 TRADINGCARD-16	Minecraft Trading Cards Series 2: Boom-Bastic	2025	Other / Database Sets	296	0
 TRADINGCARD-18	Minecraft Trading Cards Series 3: On Fire	2026	Other / Database Sets	253	0
 TRADINGCARD-2	Create the World Trading Cards: Incredible Inventions	2018	Other / Database Sets	141	0
