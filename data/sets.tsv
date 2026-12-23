@@ -1,4 +1,4 @@
-#date 2026-12-22
+#date 2026-12-23
 code	nom	annee	theme	pieces	figurines
 0003977811-1	Ninjago: Book of Adventures	2022	Books / Activity Books with LEGO Parts	1	1
 001-1	Gears	1965	System / Samsonite	43	0
@@ -424,7 +424,7 @@ code	nom	annee	theme	pieces	figurines
 10354-1	The Lord of the Rings: The Shire	2025	Icons	2017	9
 10355-1	Blacktron Renegade	2025	Icons	1151	4
 10356-1	Star Trek: U.S.S. Enterprise NCC-1701-D	2025	Icons	3600	9
-10357-1	Shelby Cobra 427 S/C	2025	Icons	1248	0
+10357-1	Shelby Cobra 427 S/C	2025	Icons	1249	0
 10358-1	Transformers: Soundwave	2025	Icons	1505	0
 10359-1	Fountain Garden	2025	Icons	1302	0
 10360-1	Shuttle Carrier Aircraft	2025	Icons	2417	0
@@ -5531,7 +5531,7 @@ code	nom	annee	theme	pieces	figurines
 4002019-1	Yuletide Squadron Xmas-Wing Starfighter	2019	LEGO Exclusive	1039	3
 4002020-1	Celebrating 40 Years of Hands-on Learning	2020	LEGO Exclusive	919	1
 4002021-1	The Temple of Celebrations	2021	LEGO Exclusive	1312	12
-4002022-1	10 Years Of Friendship	2022	Friends	1211	7
+4002022-1	10 Years Of Friendship	2022	LEGO Exclusive	1211	7
 4002023-1	Gingerbread House	2023	Seasonal / Christmas	1465	4
 4002024-1	LEGO Factories National Animals	2024	LEGO Exclusive	1601	0
 4002025-1	Toy Store	2025	LEGO Exclusive	1769	7
@@ -6420,6 +6420,7 @@ code	nom	annee	theme	pieces	figurines
 40972-1	Crocs	2026	Promotional	7	1
 40973-1	Crocs Multi	2026	Promotional	16	1
 40975-1	Mini Hogwarts Castle	2026	Harry Potter	700	1
+40976-1	Prosperity Lion	2026	Chinese Traditional Festivals	411	0
 4098-1	High Flyers	2003	Creator / Designer Sets	197	0
 4099-1	Robobots	2003	Creator / Designer Sets	326	0
 41-1	Train Wagon Wheels in Red	1977	Service Packs / Train	4	0
@@ -7584,7 +7585,6 @@ code	nom	annee	theme	pieces	figurines
 42684-1	Unicorn Dream Café	2026	Friends	475	3
 42685-1	Heartlake City Fashion Show	2026	Friends	410	3
 42686-1	Fun Indoor Playground	2026	Friends	668	3
-42686-1-s1	Toy Bunny Ride	2026	Friends	69	0
 42687-1	Liann's Family House	2026	Friends	946	4
 42688-1	Horse Stable and Riding Academy	2026	Friends	750	3
 42689-1	Heartlake City Friends Club House	2026	Friends	794	5
@@ -8741,6 +8741,7 @@ code	nom	annee	theme	pieces	figurines
 5002212-1	Chewbacca Buildable Watch with Toy	2013	Gear / Clocks and Watches	31	1
 5002506-1	Minifigures: Character Encyclopedia	2013	Books / Non-fiction Books	6	1
 5002773-1	Legends of Chima: Brickmaster: The Quest for CHI	2013	Books / Activity Books with LEGO Parts	187	2
+50028-1	Year of the Goat	2026	Seasonal / Chinese (Lunar) New Year	167	0
 5002812-1	Classic Spaceman Minifigure	2014	Space	18	2
 5002813-1	Train Ornament	2014	Seasonal / Christmas / Creator	26	0
 5002887-3	The LEGO Book - New Edition	2018	Books / Non-fiction Books	1	0
@@ -15547,11 +15548,6 @@ code	nom	annee	theme	pieces	figurines
 76466-1	Sorcerer's Stone – Collectors' Edition	2026	Harry Potter	1571	3
 76467-1	Luna Lovegood's House	2026	Harry Potter	764	5
 76469-1	Dobby the Free Elf	2026	Harry Potter	379	0
-76469-1-s1	Dobby’s Wicked Trainer	2026	Harry Potter	17	0
-76469-1-s2	Tom Riddle's Diary and Sock	2026	Harry Potter	14	0
-76469-1-s3	Skele-Gro Potion Bottle	2026	Harry Potter	10	0
-76469-1-s5	The Slytherin Locket	2026	Harry Potter	7	0
-76469-1-s6	Fork	2026	Harry Potter	8	0
 7647-1	MX-41 Switch Fighter	2008	Space / Mars Mission	235	2
 76470-1	Enchanted Flying Ford Anglia	2026	Harry Potter	868	0
 76471-1	Knockturn Alley Wizarding Shops	2026	Harry Potter	788	8
@@ -16190,6 +16186,8 @@ code	nom	annee	theme	pieces	figurines
 8012-1	Super Battle Droid	2002	Technic / Star Wars	378	0
 80120-1	Prosperity Carp Leaping	2026	Chinese Traditional Festivals	736	0
 80121-1	Ancient Moon-Gazing Inn	2026	Chinese Traditional Festivals	1530	9
+80122-1	Auspicious Pixiu Under Fortune Tree	2026	Chinese Traditional Festivals	879	0
+80123-1	Spring Festival Voyage	2026	Chinese Traditional Festivals	1529	0
 8014-1	Clone Walker Battle Pack	2009	Star Wars	80	4
 8015-1	Assassin Droids Battle Pack	2009	Star Wars	94	5
 8016-1	Hyena Droid Bomber	2009	Star Wars	236	3
@@ -19212,6 +19210,7 @@ code	nom	annee	theme	pieces	figurines
 ACP6001-1	City: ReCreate Activity Cards: No Limits	2025	Gear / Tabletop Games and Puzzles	25	0
 ACP6605-1	ReCreate Activity Cards: Ocean	2025	Gear / Tabletop Games and Puzzles	25	0
 ACP6606-1	ReCreate Activity Cards: Summer	2025	Gear / Tabletop Games and Puzzles	25	0
+ACP6614S1-1	ReCreate Activity Cards Build it! Off We Go	2026	Gear / Tabletop Games and Puzzles	25	0
 ALM6150-1	Friends: Heartlake Adventures	2024	Books / Activity Books with LEGO Parts	6	1
 ALPHARETTA-1	LEGO Store Grand Opening Exclusive Set, North Point Mall, Alpharetta, GA	2012	LEGO Brand Store	15	3
 AMFLAG-1	American Flag with Sticker For Stars	2002	Seasonal	63	0
@@ -19397,7 +19396,7 @@ DATABASE-2022	2022 - Unused Parts Database Set	2022	Other / Database Sets	75	0
 DATABASE-2023	2023 - Unused Parts Database Set	2023	Other / Database Sets	55	0
 DATABASE-2024	2024 - Unused Parts Database Set	2024	Other / Database Sets	39	0
 DATABASE-2025	2025 - Unused Parts Database Set	2025	Other / Database Sets	27	0
-DATABASE-2026	2026 - Unused Parts Database Set	2026	Other / Database Sets	32	0
+DATABASE-2026	2026 - Unused Parts Database Set	2026	Other / Database Sets	33	0
 DATABASE-HO-1	Database Set for 1:87 Mercedes Sport	1963	Other / Database Sets	11	0
 DATABASE-HO-2	Database Set for 1:87 VW Vans	1958	Other / Database Sets	26	0
 DATABASE-HO-3	Database Set for 1:87 VW Beetles (Short)	1958	Other / Database Sets	30	0

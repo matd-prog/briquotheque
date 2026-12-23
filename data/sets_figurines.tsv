@@ -1,4 +1,4 @@
-#date 2026-12-22
+#date 2026-12-23
 set	figurine	quantite	nom	bricklink	ressemblance
 0003977811-1	fig-001926	1	Kai (Legacy)	njo0492	0.85
 0011-2	fig-000225	1	Policeman, Black Suit with Pocket and Badge, White Hat (3626a Head)	cop001	0.48
@@ -4074,12 +4074,12 @@ set	figurine	quantite	nom	bricklink	ressemblance
 4002021-1	fig-011987	1	Snowman, Celebration	njo0730	0.62
 4002021-1	fig-011989	1	Master Wu, Golden, Celebration	njo0550	0.51
 4002022-1	fig-013068	1	Santa Claus	idea194	0.85
-4002022-1	fig-013216	1	Stephanie, Silver Top, Magenta Skirt, Bow	frnd0561	0.79
-4002022-1	fig-013217	1	Mia, Dark Purple Top, Olive Green Skirt, Sunglasses	frnd0562	0.67
-4002022-1	fig-013218	1	Olivia, Dark Blue Top, Bright Light Yellow Skirt, Glasses	frnd0563	0.69
-4002022-1	fig-013219	1	Andrea, Dark Turquoise Top, Dark Blue Skirt, Crown	frnd0551	0.72
-4002022-1	fig-013220	1	Emma, Coral Top, Medium Lavender Skirt, Bow	frnd0565	0.73
-4002022-1	fig-013221	1	Zobo	frnd0566	0.65
+4002022-1	fig-013216	1	Stephanie, Silver Top, Magenta Skirt, Bow	frnd0561	0.69
+4002022-1	fig-013217	1	Mia, Dark Purple Top, Olive Green Skirt, Sunglasses	frnd0562	0.57
+4002022-1	fig-013218	1	Olivia, Dark Blue Top, Bright Light Yellow Skirt, Glasses	frnd0563	0.59
+4002022-1	fig-013219	1	Andrea, Dark Turquoise Top, Dark Blue Skirt, Crown	frnd0551	0.62
+4002022-1	fig-013220	1	Emma, Coral Top, Medium Lavender Skirt, Bow	frnd0565	0.63
+4002022-1	fig-013221	1	Zobo	frnd0566	0.55
 4002023-1	fig-014486	1	Dark Tan Torso, Reddish Brown Overall, Reddish Brown Hair	hol349	0.5
 4002023-1	fig-014487	1	Bright Light Blue Torso, Dark Blue Legs, Reddish Brown Hair	hol350	0.6
 4002023-1	fig-014488	1	Kid, Bright Green Torso, Reddish Brown Legs, Reddish Brown Hair	twn488	0.49

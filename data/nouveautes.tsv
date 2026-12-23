@@ -1,4 +1,4 @@
-#date 2026-12-22
+#date 2026-12-23
 type	code	bricklink	ressemblance	nom	theme	annee	image	vu_le	sets
 figurine	fig-018374		0.28	Spa Customer	Collectible Minifigures / Series 30 Minifigures	2027	https://cdn.rebrickable.com/media/sets/fig-018374/185798.jpg	2026-12-22	71054-4
 figurine	fig-018373		0.3	Cyber Samurai	Collectible Minifigures / Series 30 Minifigures	2027	https://cdn.rebrickable.com/media/sets/fig-018373/185789.jpg	2026-12-22	71054-5
@@ -610,7 +610,7 @@ figurine	fig-017674	sh1141	1.0	Tombstone	Super Heroes Marvel / Spider-Man	2026	h
 figurine	fig-017673		0.67	DODC Guard	Super Heroes Marvel / Spider-Man	2026	https://cdn.rebrickable.com/media/sets/fig-017673/185701.jpg		76349-1
 figurine	fig-017672		0.53	Scorpion, Dark Green Suit	Super Heroes Marvel / Spider-Man	2026			76350-1
 figurine	fig-017671		0.56	Hulk (Big Fig), Olive Green, Black Hair, Removable Head, Reddish Brown Pants, Dark Green Eyes	Super Heroes Marvel / Spider-Man	2026			76350-1
-figurine	fig-017669		0.64	Boomerang (Marvel)	Super Heroes Marvel / Spider-Man	2026			76350-1
+figurine	fig-017669		0.64	Boomerang (Marvel)	Super Heroes Marvel / Spider-Man	2026	https://cdn.rebrickable.com/media/sets/fig-017669/185891.jpg		76350-1
 figurine	fig-017668	sh1139	1.0	Hotdog Vendor	Super Heroes Marvel / Spider-Man	2026			76350-1
 figurine	fig-017667		0.62	Tarantula (Marvel)	Super Heroes Marvel / Spider-Man	2026	https://cdn.rebrickable.com/media/sets/fig-017667/185699.jpg		76349-1 76350-1
 figurine	fig-017666		0.6	Spider-Man, Suit with Bue 'Ribs', Plain Legs	Super Heroes Marvel / Spider-Man	2026	https://cdn.rebrickable.com/media/sets/fig-017666/183537.jpg		76346-1 76349-1 76350-1
@@ -1103,6 +1103,24 @@ figurine	fig-017053		0.47	Monkey Suit	Collectible Minifigures / Series 28 Minifi
 figurine	fig-017052		0.47	Goldfish Suit	Collectible Minifigures / Series 28 Minifigures	2026	https://cdn.rebrickable.com/media/sets/fig-017052/165941.jpg		71051-3
 figurine	fig-017051		0.47	Cat Suit	Collectible Minifigures / Series 28 Minifigures	2026	https://cdn.rebrickable.com/media/sets/fig-017051/165936.jpg		71051-2
 figurine	fig-017050		0.47	Peacock Suit	Collectible Minifigures / Series 28 Minifigures	2026	https://cdn.rebrickable.com/media/sets/fig-017050/165931.jpg		71051-1
+objet	JA0378925-1	JA0378925		Nike x LEGO Collection Basketball	Gear	2026	https://cdn.rebrickable.com/media/sets/ja0378925-1/185922.jpg	2026-12-23	
+objet	IU7619425-1	IU7619425		Nike x LEGO Collection Big Kids' Basketball Shorts	Gear / Clothing & Footwear	2026	https://cdn.rebrickable.com/media/sets/iu7619425-1/185916.jpg	2026-12-23	
+objet	IU2556001-1	IU2556001		Nike S.T. Dynamite x LEGO Collection Basketball Shoes - Pre-School	Gear / Clothing & Footwear	2026	https://cdn.rebrickable.com/media/sets/iu2556001-1/185925.jpg	2026-12-23	
+objet	IU2555001-1	IU2555001		Nike S.T. Dynamite x LEGO Collection Basketball Shoes - Grade School	Gear / Clothing & Footwear	2026	https://cdn.rebrickable.com/media/sets/iu2555001-1/185924.jpg	2026-12-23	
+objet	IO2169077-1	IO2169077		Nike x LEGO Collection Big Kids' Jersey T-Shirt	Gear / Clothing & Footwear	2026	https://cdn.rebrickable.com/media/sets/io2169077-1/185921.jpg	2026-12-23	
+objet	IO1960612-1	IO1960612		Nike x LEGO Collection Big Kids' T-Shirt - Rush Red	Gear / Clothing & Footwear	2026	https://cdn.rebrickable.com/media/sets/io1960612-1/185926.jpg	2026-12-23	
+objet	IO1960412-1	IO1960412		Nike x LEGO Collection Big Kids' T-Shirt - University Blue	Gear / Clothing & Footwear	2026	https://cdn.rebrickable.com/media/sets/io1960412-1/185923.jpg	2026-12-23	
+objet	II0286612-1	II0286612		Nike x LEGO Collection Big Kids' Sportswear T-Shirt - Rush Red	Gear / Clothing & Footwear	2026	https://cdn.rebrickable.com/media/sets/ii0286612-1/185927.jpg	2026-12-23	
+objet	HV9635905-1	HV9635905		Nike x LEGO Collection Everyday Essentials Crew Socks	Gear / Clothing & Footwear	2026	https://cdn.rebrickable.com/media/sets/hv9635905-1/185904.jpg	2026-12-23	
+objet	5011317-1	5011317		LEGO Ideas Godzilla Poster	Gear / Posters and Art Prints	2026	https://cdn.rebrickable.com/media/sets/5011317-1/183350.jpg	2026-12-23	
+objet	5011152-1	5011152		Nike x LEGO Collection Hoodie 365 – Copa	Gear / Clothing & Footwear	2026	https://cdn.rebrickable.com/media/sets/5011152-1/185901.jpg	2026-12-23	
+objet	5011151-1	5011151		Nike x LEGO Collection Hoodie 365 – Gamma Blue	Gear / Clothing & Footwear	2026	https://cdn.rebrickable.com/media/sets/5011151-1/185900.jpg	2026-12-23	
+objet	5011150-1	5011150		Nike x LEGO Collection 365 T-Shirt – Yellow	Gear / Clothing & Footwear	2026	https://cdn.rebrickable.com/media/sets/5011150-1/185903.jpg	2026-12-23	
+objet	5011149-1	5011149		Nike x LEGO Collection Big Kids’ Cargo Pants	Gear / Clothing & Footwear	2026	https://cdn.rebrickable.com/media/sets/5011149-1/185899.jpg	2026-12-23	
+objet	5011148-1	5011148		Nike x LEGO Collection Hoodie	Gear / Clothing & Footwear	2026	https://cdn.rebrickable.com/media/sets/5011148-1/185898.jpg	2026-12-23	
+objet	5011143-1	5011143		Nike Air Force 1 Low LV8 x LEGO® Collection – Grade School	Gear / Clothing & Footwear	2026	https://cdn.rebrickable.com/media/sets/5011143-1/185902.jpg	2026-12-23	
+objet	5011142-1	5011142		Nike Air Force 1 Low LV8 x LEGO® Collection – Pre-School	Gear / Clothing & Footwear	2026	https://cdn.rebrickable.com/media/sets/5011142-1/185897.jpg	2026-12-23	
+objet	117390-1	117390		Lego Bag	Gear / Bag and Luggage Tags	2026	https://cdn.rebrickable.com/media/sets/117390-1/185855.jpg	2026-12-23	
 objet	TOWEL-6	TOWEL-6		Blue Kids Bath Pool Beach Towel	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/towel-6/185815.jpg	2026-12-22	
 objet	TOWEL-5	TOWEL-5		Orange Kids Bath Pool Beach Towel	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/towel-5/185814.jpg	2026-12-22	
 objet	TOWEL-4	TOWEL-4		Blue Kids Bath Pool Beach Towel	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/towel-4/185805.jpg	2026-12-22	
@@ -1184,7 +1202,6 @@ objet	5011153-1	5011153		Nike x LEGO Collection Varsity Elite Backpack	Gear / Ba
 objet	114817-1	114817		Minifigure Bookends	Gear	2026	https://cdn.rebrickable.com/media/sets/114817-1/183782.jpg	2026-11-29	
 objet	5011174-1	5011174		Christmas Craft Set	Gear	2026	https://cdn.rebrickable.com/media/sets/5011174-1/183582.jpg	2026-11-26	
 objet	6702754-1	6702754		Santa Sticker (Czech Stores)	Gear / Seasonal	2026	https://cdn.rebrickable.com/media/sets/6702754-1/183494.jpg	2026-11-23	
-objet	POSTER-3	POSTER-3		LEGO Ideas Godzilla Poster	Gear / Posters and Art Prints	2026	https://cdn.rebrickable.com/media/sets/poster-3/183350.jpg	2026-11-19	
 objet	5011101-1	5011101		Gingerbread Man Small Plush Minifigure	Gear / Plush Toys	2026	https://cdn.rebrickable.com/media/sets/5011101-1/183338.jpg	2026-11-19	
 objet	5011100-1	5011100		Snowman Small Plush Minifigure	Gear / Plush Toys	2026	https://cdn.rebrickable.com/media/sets/5011100-1/182324.jpg	2026-11-19	
 objet	5011099-1	5011099		Santa Small Plush Minifigure	Gear / Plush Toys	2026	https://cdn.rebrickable.com/media/sets/5011099-1/182327.jpg	2026-11-19	
@@ -1329,7 +1346,7 @@ objet	TSHIRT-1	TSHIRT		Shanghai Kids T-Shirt (All Sizes)	Gear / Clothing & Footw
 objet	TROLLEY-1	TROLLEY		Foldable Trolley	Gear	2026	https://cdn.rebrickable.com/media/sets/trolley-1/174759.jpg		
 objet	TOTEBAG-11	TOTEBAG-11		Shanghai Tote Bag	Gear / Bags, Totes, & Luggage	2026			
 objet	SK07Q226L48529-1	SK07Q226L48529		Gamer Plush	Gear / Plush Toys	2026	https://cdn.rebrickable.com/media/sets/sk07q226l48529-1/179166.jpg		
-objet	SCP6702-1	SCP6702		Activity Cards: Built it! Ninja Power	Gear / Tabletop Games and Puzzles	2026	https://cdn.rebrickable.com/media/sets/scp6702-1/179241.jpg		
+objet	SCP6702-1	SCP6702		Activity Cards: Ninja Power	Gear / Tabletop Games and Puzzles	2026	https://cdn.rebrickable.com/media/sets/scp6702-1/179241.jpg		
 objet	SCP6613-1	SCP6613		Activity Cards: Off We Go	Gear / Tabletop Games and Puzzles	2026	https://cdn.rebrickable.com/media/sets/scp6613-1/179221.jpg		
 objet	POSTER-2	POSTER-2		Lord of the Rings Minas Tirith Poster	Gear / Posters and Art Prints	2026	https://cdn.rebrickable.com/media/sets/poster-2/175325.jpg		
 objet	POKEMONSTICKER-1	POKEMONSTICKER		Pokémon Smart Play Stickers	Gear	2026	https://cdn.rebrickable.com/media/sets/pokemonsticker-1/180857.jpg		
@@ -1391,12 +1408,12 @@ objet	BAGTAG-1	BAGTAG		Pretzel Girl Bag Tag	Gear / Bag and Luggage Tags	2026
 objet	BAG-1	BAG		Pikachu Bag	Gear / Bags, Totes, & Luggage	2026	https://cdn.rebrickable.com/media/sets/bag-1/178990.jpg		
 objet	AT262P-1	AT262P		LEGOLAND Statue of Liberty Plush Throw	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/at262p-1/179683.jpg		
 objet	ACP6702S1-1	ACP6702S1		Ninjago: Dragons Rising: ReCreate Activity Cards: Build it! Ninja in Action!	Gear / Tabletop Games and Puzzles	2026	https://cdn.rebrickable.com/media/sets/acp6702s1-1/180799.jpg		
-objet	ACP6619S1-1	ACP6619S1		ReCreate Activity Cards Built it! Hobby	Gear / Tabletop Games and Puzzles	2026	https://cdn.rebrickable.com/media/sets/acp6619s1-1/179247.jpg		
-objet	ACP6618S1-1	ACP6618S1		ReCreate Activity Cards: Built it! Monsters	Gear / Tabletop Games and Puzzles	2026	https://cdn.rebrickable.com/media/sets/acp6618s1-1/179243.jpg		
-objet	ACP6617S1-1	ACP6617S1		ReCreate Activity Cards: Built it! Mini World	Gear / Tabletop Games and Puzzles	2026	https://cdn.rebrickable.com/media/sets/acp6617s1-1/179244.jpg		
-objet	ACP6616S1-1	ACP6616S1		ReCreate Activity Cards: Built it! Fantasy	Gear / Tabletop Games and Puzzles	2026	https://cdn.rebrickable.com/media/sets/acp6616s1-1/179242.jpg		
-objet	ACP6615S1-1	ACP6615S1		ReCreate Activity Cards Built it! Winter Fun	Gear / Tabletop Games and Puzzles	2026	https://cdn.rebrickable.com/media/sets/acp6615s1-1/179246.jpg		
-objet	ACP6614S1-1	ACP6614S1		ReCreate Activity Cards Built it! Off We Go	Gear / Tabletop Games and Puzzles	2026	https://cdn.rebrickable.com/media/sets/acp6614s1-1/179245.jpg		
+objet	ACP6619S1-1	ACP6619S1		ReCreate Activity Cards Build it! Hobby	Gear / Tabletop Games and Puzzles	2026	https://cdn.rebrickable.com/media/sets/acp6619s1-1/179247.jpg		
+objet	ACP6618S1-1	ACP6618S1		ReCreate Activity Cards: Build it! Monsters	Gear / Tabletop Games and Puzzles	2026	https://cdn.rebrickable.com/media/sets/acp6618s1-1/179243.jpg		
+objet	ACP6617S1-1	ACP6617S1		ReCreate Activity Cards: Build it! Mini World	Gear / Tabletop Games and Puzzles	2026	https://cdn.rebrickable.com/media/sets/acp6617s1-1/179244.jpg		
+objet	ACP6616S1-1	ACP6616S1		ReCreate Activity Cards: Build it! Fantasy	Gear / Tabletop Games and Puzzles	2026	https://cdn.rebrickable.com/media/sets/acp6616s1-1/179242.jpg		
+objet	ACP6615S1-1	ACP6615S1		ReCreate Activity Cards Build it! Winter Fun	Gear / Tabletop Games and Puzzles	2026	https://cdn.rebrickable.com/media/sets/acp6615s1-1/179246.jpg		
+objet	ACP6614S1-1	ACP6614S1		ReCreate Activity Cards Build it! Off We Go	Gear / Tabletop Games and Puzzles	2026	https://cdn.rebrickable.com/media/sets/acp6614s1-1/179245.jpg		
 objet	9788325348137-1	9788325348137		ReCreate Activity Cards: Spring	Gear / Tabletop Games and Puzzles	2026	https://cdn.rebrickable.com/media/sets/9788325348137-1/170634.jpg		
 objet	9781797245560-1	9781797245560		Giant Floor Puzzle: Vehicles	Gear / Tabletop Games and Puzzles	2026	https://cdn.rebrickable.com/media/sets/9781797245560-1/169591.jpg		
 objet	9781797241029-1	9781797241029		Mystery Minifigure Mini Puzzle (Christmas Edition 2) - 12 Pack	Gear / Tabletop Games and Puzzles	2026			
@@ -1887,12 +1904,8 @@ objet	10018250-1	10018250		Red Tile 1x1 Jibbitz	Gear	2026	https://cdn.rebrickabl
 objet	10018249-1	10018249		Spaceship Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10018249-1/177999.jpg		
 objet	10018248-1	10018248		Red Tile 2x2 Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10018248-1/177991.jpg		
 objet	10018247-1	10018247		Castle Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10018247-1/178003.jpg		
-set	76469-1-s6	76469-1-s6		Fork	Harry Potter	2026	https://cdn.rebrickable.com/media/sets/76469-1-s6/185843.jpg	2026-12-22	
-set	76469-1-s5	76469-1-s5		The Slytherin Locket	Harry Potter	2026	https://cdn.rebrickable.com/media/sets/76469-1-s5/185842.jpg	2026-12-22	
-set	76469-1-s3	76469-1-s3		Skele-Gro Potion Bottle	Harry Potter	2026	https://cdn.rebrickable.com/media/sets/76469-1-s3/185840.jpg	2026-12-22	
-set	76469-1-s2	76469-1-s2		Tom Riddle's Diary and Sock	Harry Potter	2026	https://cdn.rebrickable.com/media/sets/76469-1-s2/185839.jpg	2026-12-22	
-set	76469-1-s1	76469-1-s1		Dobby’s Wicked Trainer	Harry Potter	2026	https://cdn.rebrickable.com/media/sets/76469-1-s1/185836.jpg	2026-12-22	
-set	42686-1-s1	42686-1-s1		Toy Bunny Ride	Friends	2026	https://cdn.rebrickable.com/media/sets/42686-1-s1/185833.jpg	2026-12-22	
+set	67003-1	67003-1		Mech Battle: Doctor Doom vs. Thor	Super Heroes Marvel / Avengers	2027	https://cdn.rebrickable.com/media/sets/67003-1/185856.jpg	2026-12-23	
+set	43036-1	43036-1		Lamine Yamal – Football Highlights	Editions	2027	https://cdn.rebrickable.com/media/sets/43036-1/185896.jpg	2026-12-23	
 set	71054-15	71054-15		Series 30 - Tower Box	Collectible Minifigures / Series 30 Minifigures	2027	https://cdn.rebrickable.com/media/sets/71054-15/185735.jpg	2026-12-21	
 set	L0002263-1	L0002263-1		Raptor with Nest	Jurassic World	2026	https://cdn.rebrickable.com/media/sets/l0002263-1/185710.jpg	2026-12-20	
 set	L0002259-1	L0002259-1		Hero with Zombie and Slime	Minecraft	2026	https://cdn.rebrickable.com/media/sets/l0002259-1/185711.jpg	2026-12-20	
