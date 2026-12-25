@@ -1,4 +1,4 @@
-#date 2026-12-24
+#date 2026-12-25
 set	figurine	quantite	nom	bricklink	ressemblance
 0003977811-1	fig-001926	1	Kai (Legacy)	njo0492	0.85
 0011-2	fig-000225	1	Policeman, Black Suit with Pocket and Badge, White Hat (3626a Head)	cop001	0.48
@@ -11165,7 +11165,7 @@ set	figurine	quantite	nom	bricklink	ressemblance
 6628-2	fig-000285	4	Man, Blue Shirt, Blue Legs, Red Hard Hat	shell001	0.56
 6629-1	fig-000717	1	Doctor, Woman, White Jacket with Red Cross, Black Hair	doc008	0.76
 6629994-1	fig-017961	1	Pilot, Bright Light Blue Shirt, Dark Blue Legs, Dark Blue Cap	cty2002	0.68
-6629994-1	fig-017962	1	Passenger, Reddish Brown Torso, Dark Blue Legs, Reddish Brown Cap	cty2026	0.69
+6629994-1	fig-017962	1	Passenger, Reddish Brown Torso, Dark Blue Legs, Dark Brown Cap	cty2026	0.69
 6630-1	fig-000285	1	Man, Blue Shirt, Blue Legs, Red Hard Hat	but020	0.57
 6631-1	fig-000675	1	Man, Black Overalls, Red Hard Hat (3626a Head)	post005	0.45
 6632-1	fig-000225	1	Policeman, Black Suit with Pocket and Badge, White Hat (3626a Head)	air013	0.43
@@ -11219,6 +11219,8 @@ set	figurine	quantite	nom	bricklink	ressemblance
 6663-1	fig-000715	1	Man, White Top with Large Octan Logo, Green Legs, Red Cap	oct012	0.6
 6664-1	fig-005949	1	Policeman, Black Jacket with Zipper and Badge, White Helmet with Trans-Light Blue Visor	zip022	0.6
 6664-1	fig-007985	1	Policeman, Black Jacket with Zipper and Badge, White Helmet with Visor, Sunglasses	zip039	0.55
+6664297-1	fig-018382	1	Japan Anniversary Minifigure, Female	hol431	0.31
+6664297-1	fig-018383	1	Japan Anniversary Minifigure, Male	sw1534	0.3
 6665-1	fig-008828	1	Man, Green Jacket, Green Legs, Light Gray Cowbot Hat, Yellow Life Vest, Blue Sunglasses	pck009	0.53
 6665-1	fig-008829	1	Man, Brown Jacket, Blue Legs, Black Hair, Yellow Life Vest, Blue Sunglasses	jbr006	0.62
 6665-1	fig-008830	1	Woman, Blue and White Jogging Suit, Blue Cap, Yellow Life Vest	par045	0.62
@@ -20336,6 +20338,13 @@ set	figurine	quantite	nom	bricklink	ressemblance
 80121-1	fig-017613	1	Tan Tunic, Dark Orange Medium Legs, Black Hair	hol424	0.56
 80121-1	fig-017614	1	Su Dongpo, Sand Blue Robes/Dress, Black Hair	hol419	0.55
 80121-1	fig-017615	1	Medium Lavender Dress, Black Hair	hol427	0.55
+80123-1	fig-018384	1	Tan Tunic, White Legs, Goat Mask	hol417	0.38
+80123-1	fig-018385	1	Olive Green Tunic, Dark Blue Legs, Black Hair	hp639	0.54
+80123-1	fig-018386	1	Dark Red Jacket, Medium Nougat Legs, Black Hair	hol412	0.52
+80123-1	fig-018387	1	Kid, Dark Turquoise Jacket, Blue Medium Legs, Black Hair, Scarf	twn551	0.45
+80123-1	fig-018388	1	Kid, Olive Green Jacket, Dark Tan Medium Legs, Black Hair	bdp308	0.57
+80123-1	fig-018389	1	Dark Red Sweater, Sand Blue Legs, Dark Brown Cap	bdp346	0.54
+80123-1	fig-018390	1	Dark Red Sweater, Tan Legs, Light Bluish Grey Hair	LLP039	0.53
 8014-1	fig-000303	2	Clone Trooper, Phase I Armor, Brown Eyes	sw0223	0.78
 8014-1	fig-003781	1	Clone Gunner, Phase I Armor	sw0221	0.54
 8014-1	fig-003782	1	Clone Commander, Black Pauldron and Kama	sw0196	0.52
@@ -22979,6 +22988,8 @@ set	figurine	quantite	nom	bricklink	ressemblance
 9781837252152-1	fig-018274	1	Cole	njo0199	0.85
 9781837252169-1	fig-014190	1	Darth Vader, White Skin, 50231 Cape, Robe Hem and Stripes on Legs	sw1502	0.51
 9781837252176-1	fig-017971	1	Hermione Granger, Gryffindor Robes Open, Hair in Bun	hp617	0.59
+9781837252367-1	fig-018391	1	Kid, Tan Sweater, Dark Blue Legs, Dark Brown Hair	cty2026	0.57
+9781837252367-1	fig-018392	1	Snowman, Top Hat, Scarf	hol432	0.63
 9781837252510-1	fig-015361	1	Iron Man Mark 43 Armor, Red Panels	sh1103	0.5
 9781837252718-1	fig-011354	1	Harry Potter, Gryffindor Robes Closed, Short Legs	hp624	0.67
 9781837252770-1	fig-015903	1	Steve, Nougat Face	min279	0.63
@@ -23252,6 +23263,13 @@ Build-a-Mini-2026	fig-018353	1	Stunt Driver	cty2003	0.78
 Build-a-Mini-2026	fig-018354	1	Firefighter	cty1942	0.53
 Build-a-Mini-2026	fig-018355	1	Backpacker	twn420	0.65
 Build-a-Mini-2026	fig-018356	1	Pilot	cty2002	0.77
+Build-a-Mini-2026	fig-018375	1	Diver	cty1872	0.69
+Build-a-Mini-2026	fig-018376	1	Soccer Referee	soc159	0.66
+Build-a-Mini-2026	fig-018377	1	Horse Rider	twn076	0.45
+Build-a-Mini-2026	fig-018378	1	Baseball Player	col047	0.52
+Build-a-Mini-2026	fig-018379	1	Basketball Player	nike002	0.93
+Build-a-Mini-2026	fig-018380	1	Sumo Wrestler	col043	0.52
+Build-a-Mini-2026	fig-018381	1	Cyclist	cty2022	0.52
 CELEB2015-1	fig-001408	1	C-3PO, Pearl Gold, Colorful Wires, Plain Legs	sw0700	0.79
 CELEBVI-1	fig-001228	1	Boba Fett, Balaclava Head	sw0431	1.0
 CITYBOOK-1	fig-011559	1	Astronaut, Gold Visor, Goatee Beard	cty1755	0.6

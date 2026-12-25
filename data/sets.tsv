@@ -1,4 +1,4 @@
-#date 2026-12-24
+#date 2026-12-25
 code	nom	annee	theme	pieces	figurines
 0003977811-1	Ninjago: Book of Adventures	2022	Books / Activity Books with LEGO Parts	1	1
 001-1	Gears	1965	System / Samsonite	43	0
@@ -6863,9 +6863,9 @@ code	nom	annee	theme	pieces	figurines
 41516-1	Tentro	2014	Mixels	69	0
 41517-1	Balk	2014	Mixels	68	0
 41518-1	Glomp	2014	Mixels	64	0
-4151847-1	Bionicle Trading Card Game 1: Gali & Pohatu	2001	Bionicle	3	0
-4151848-1	Bionicle Trading Card Game 1: Tahu & Kopaka	2001	Bionicle	3	0
-4151849-1	Bionicle Trading Card Game 1: Onua & Lewa	2001	Bionicle	3	0
+4151847-1	Bionicle Trading Card Game 1: Gali & Pohatu	2001	Gear	3	0
+4151848-1	Bionicle Trading Card Game 1: Tahu & Kopaka	2001	Gear	3	0
+4151849-1	Bionicle Trading Card Game 1: Onua & Lewa	2001	Gear	3	0
 41519-1	Glurt	2014	Mixels	62	0
 4152-1	Large Freestyle Bucket	1995	Freestyle	409	0
 41520-1	Torts	2014	Mixels	48	0
@@ -12039,6 +12039,7 @@ code	nom	annee	theme	pieces	figurines
 6663053-1	Siege Tower	2026	The Hobbit and Lord of the Rings	111	0
 6664-1	Chopper Cops	1993	Town / Classic Town	71	2
 66642-1	Ultimate Designer Kit	2020	DOTS	2	0
+6664297-1	Japan Anniversary Minifigure	2026	LEGO Brand Store	8	2
 66648-1	Swing Ride	2020	Promotional / Bricktober	106	0
 66649-1	Carousel	2020	Promotional / Bricktober	109	0
 6665-1	River Runners	1994	Town / Classic Town	77	3
@@ -12061,6 +12062,7 @@ code	nom	annee	theme	pieces	figurines
 6670926-1	I [Heart] LEGO Store Promenade Temecula Tile	2026	LEGO Brand Store	1	0
 6670939-1	Macy's Parade 100 Santa Soars	2026	Seasonal / Christmas	145	1
 6671-1	Utility Repair Lift	1989	Town / Classic Town	107	1
+6671007-1	I [Heart] LEGO Store Praha Centrum Tile	2026	LEGO Brand Store	1	0
 6671145-1	Mini Santa's Workshop	2026	Seasonal / Christmas	134	2
 6672-1	Safari Off-Road Vehicle	1990	Town / Classic Town	67	2
 6673-1	Solo Trainer	1990	Town / Classic Town	74	1
@@ -12068,6 +12070,7 @@ code	nom	annee	theme	pieces	figurines
 6674871-1	Tall Ship	2026	LEGO Brand Store	45	0
 6675-1	Road & Trail 4x4	1988	Town / Classic Town	81	1
 6675226-1	Father's Day Frame	2027	Promotional	27	0
+6675833-1	I [Heart] LEGO Store Fritz Farm Tile	2026	LEGO Brand Store	1	0
 6675835-1	I [Heart] LEGO Store Norwich Tile	2026	LEGO Brand Store	1	0
 6675836-1	I [Heart] LEGO Store Lakeside Tile	2026	LEGO Brand Store	1	0
 6675837-1	Witch's Flight	2026	Promotional	153	0
@@ -12111,6 +12114,7 @@ code	nom	annee	theme	pieces	figurines
 6695501-1	Giftbox	2026	Promotional	46	0
 6696-1	Exxon Fuel Tanker	1984	Town / Classic Town	107	1
 6697-1	Rescue-I Helicopter	1985	Town / Classic Town	85	2
+6697005-1	I [Heart] LEGO Store Osaka Lucua South Tile	2026	LEGO Brand Store	1	0
 6698-1	RV with Speedboat	1986	Town / Classic Town	129	1
 6699-1	Cycle Fix-It Shop	1987	Town / Classic Town	81	2
 670-1	Mobile Crane	1978	Town / Classic Town	56	1
@@ -15970,7 +15974,7 @@ code	nom	annee	theme	pieces	figurines
 79007-1	Battle at the Black Gate	2013	The Hobbit and Lord of the Rings / The Lord of the Rings	656	5
 79008-1	Pirate Ship Ambush	2013	The Hobbit and Lord of the Rings / The Lord of the Rings	757	9
 7901-1	Airplane Mechanic	2006	City / Airport	31	1
-79010-1	The Goblin King Battle	2012	The Hobbit and Lord of the Rings / The Hobbit	840	8
+79010-1	The Goblin King Battle	2012	The Hobbit and Lord of the Rings / The Hobbit	841	8
 79011-1	Dol Guldur Ambush	2013	The Hobbit and Lord of the Rings / The Hobbit	217	3
 79012-1	Mirkwood Elf Army	2013	The Hobbit and Lord of the Rings / The Hobbit	276	6
 79013-1	Lake-town Chase	2013	The Hobbit and Lord of the Rings / The Hobbit	470	5
@@ -16187,7 +16191,7 @@ code	nom	annee	theme	pieces	figurines
 80120-1	Prosperity Carp Leaping	2026	Chinese Traditional Festivals	736	0
 80121-1	Ancient Moon-Gazing Inn	2026	Chinese Traditional Festivals	1530	9
 80122-1	Auspicious Pixiu Under Fortune Tree	2026	Chinese Traditional Festivals	879	0
-80123-1	Spring Festival Voyage	2026	Chinese Traditional Festivals	1529	0
+80123-1	Spring Festival Voyage	2026	Chinese Traditional Festivals	1529	7
 8014-1	Clone Walker Battle Pack	2009	Star Wars	80	4
 8015-1	Assassin Droids Battle Pack	2009	Star Wars	94	5
 8016-1	Hyena Droid Bomber	2009	Star Wars	236	3
@@ -18906,6 +18910,7 @@ code	nom	annee	theme	pieces	figurines
 9781837252152-1	Ninjago: Dragons Rising: Cole's Mech Mission	2026	Books / Activity Books with LEGO Parts	30	1
 9781837252169-1	Star Wars: The Dark Lord	2026	Books / Activity Books with LEGO Parts	7	1
 9781837252176-1	Harry Potter: Magical Lessons	2026	Books / Activity Books with LEGO Parts	17	1
+9781837252367-1	North Pole Adventures	2026	Books / Activity Books with LEGO Parts	16	2
 9781837252510-1	Marvel Super Heroes: Iron-Man: Hero in Action	2026	Books / Activity Books with LEGO Parts	5	1
 9781837252718-1	Harry Potter: Journey to Hogwarts	2027	Books / Activity Books with LEGO Parts	25	1
 9781837252770-1	Minecraft: Mob House Mission: Search & Find Sticker Activity	2027	Books / Activity Books with LEGO Parts	5	1
@@ -19276,7 +19281,7 @@ Build-a-Mini-2022	2022 Build-A-Minifigure Station Exclusive Parts	2022	Other / D
 Build-a-Mini-2023	2023 Build-A-Minifigure Station Exclusive Parts	2023	Other / Database Sets	43	1
 Build-a-Mini-2024	2024 Build-A-Minifigure Station Exclusive Parts	2024	Other / Database Sets	52	0
 Build-a-Mini-2025	2025 Build-A-Minifigure Station Exclusive Parts	2025	Other / Database Sets	81	6
-Build-a-Mini-2026	2026 Build-A-Minifigure Station Exclusive Parts	2026	Other / Database Sets	136	27
+Build-a-Mini-2026	2026 Build-A-Minifigure Station Exclusive Parts	2026	Other / Database Sets	155	34
 C3PO-1	C-3PO	2020	Promotional	60	0
 C8500-1	Robotops (8500 + 8501 + 8502 + 8503)	1999	Technic / Throwbot Slizer	96	0
 C8504-1	Ultrarex (8504 + 8505 + 8506 + 8507)	1999	Technic / Throwbot Slizer	88	0
@@ -19379,7 +19384,7 @@ DATABASE-2005	2005 - Unused Parts Database Set	2005	Other / Database Sets	82	0
 DATABASE-2006	2006 - Unused Parts Database Set	2006	Other / Database Sets	18	0
 DATABASE-2007	2007 - Unused Parts Database Set	2007	Other / Database Sets	22	0
 DATABASE-2008	2008 - Unused Parts Database Set	2008	Other / Database Sets	36	0
-DATABASE-2009	2009 - Unused Parts Database Set	2009	Other / Database Sets	33	0
+DATABASE-2009	2009 - Unused Parts Database Set	2009	Other / Database Sets	34	0
 DATABASE-2010	2010 - Unused Parts Database Set	2010	Other / Database Sets	45	0
 DATABASE-2011	2011 - Unused Parts Database Set	2011	Other / Database Sets	35	0
 DATABASE-2012	2012 - Unused Parts Database Set	2012	Other / Database Sets	67	0

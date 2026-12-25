@@ -1,5 +1,23 @@
-#date 2026-12-24
+#date 2026-12-25
 type	code	bricklink	ressemblance	nom	theme	annee	image	vu_le	sets
+figurine	fig-018392		0.63	Snowman, Top Hat, Scarf	Books / Activity Books with LEGO Parts	2026		2026-12-25	9781837252367-1
+figurine	fig-018391		0.57	Kid, Tan Sweater, Dark Blue Legs, Dark Brown Hair	Books / Activity Books with LEGO Parts	2026		2026-12-25	9781837252367-1
+figurine	fig-018390		0.53	Dark Red Sweater, Tan Legs, Light Bluish Grey Hair	Chinese Traditional Festivals	2026		2026-12-25	80123-1
+figurine	fig-018389		0.54	Dark Red Sweater, Sand Blue Legs, Dark Brown Cap	Chinese Traditional Festivals	2026		2026-12-25	80123-1
+figurine	fig-018388		0.57	Kid, Olive Green Jacket, Dark Tan Medium Legs, Black Hair	Chinese Traditional Festivals	2026		2026-12-25	80123-1
+figurine	fig-018387		0.51	Kid, Dark Turquoise Jacket, Blue Medium Legs, Black Hair, Scarf	Chinese Traditional Festivals	2026		2026-12-25	80123-1
+figurine	fig-018386		0.52	Dark Red Jacket, Medium Nougat Legs, Black Hair	Chinese Traditional Festivals	2026		2026-12-25	80123-1
+figurine	fig-018385		0.54	Olive Green Tunic, Dark Blue Legs, Black Hair	Chinese Traditional Festivals	2026		2026-12-25	80123-1
+figurine	fig-018384		0.38	Tan Tunic, White Legs, Goat Mask	Chinese Traditional Festivals	2026		2026-12-25	80123-1
+figurine	fig-018383		0.3	Japan Anniversary Minifigure, Male	LEGO Brand Store	2026		2026-12-25	6664297-1
+figurine	fig-018382		0.31	Japan Anniversary Minifigure, Female	LEGO Brand Store	2026		2026-12-25	6664297-1
+figurine	fig-018381		0.52	Cyclist	Other / Database Sets	2026		2026-12-25	Build-a-Mini-2026
+figurine	fig-018380		0.52	Sumo Wrestler	Other / Database Sets	2026		2026-12-25	Build-a-Mini-2026
+figurine	fig-018379	nike002	0.93	Basketball Player	Other / Database Sets	2026		2026-12-25	Build-a-Mini-2026
+figurine	fig-018378		0.52	Baseball Player	Other / Database Sets	2026		2026-12-25	Build-a-Mini-2026
+figurine	fig-018377		0.45	Horse Rider	Other / Database Sets	2026		2026-12-25	Build-a-Mini-2026
+figurine	fig-018376		0.66	Soccer Referee	Other / Database Sets	2026		2026-12-25	Build-a-Mini-2026
+figurine	fig-018375		0.69	Diver	Other / Database Sets	2026		2026-12-25	Build-a-Mini-2026
 figurine	fig-018374		0.28	Spa Customer	Collectible Minifigures / Series 30 Minifigures	2027	https://cdn.rebrickable.com/media/sets/fig-018374/185798.jpg	2026-12-22	71054-4
 figurine	fig-018373		0.3	Cyber Samurai	Collectible Minifigures / Series 30 Minifigures	2027	https://cdn.rebrickable.com/media/sets/fig-018373/185789.jpg	2026-12-22	71054-5
 figurine	fig-018372		0.04	Neo Drifter	Collectible Minifigures / Series 30 Minifigures	2027	https://cdn.rebrickable.com/media/sets/fig-018372/185786.jpg	2026-12-22	71054-6
@@ -136,7 +154,7 @@ figurine	fig-018214		0.26	I Love Malaysia, Woman	LEGO Brand Store	2026		2026-10-
 figurine	fig-018213		0.36	LEGO Store Disneytown, Man	LEGO Brand Store	2026		2026-10-09	DISNEYTOWN-2
 figurine	fig-018212		0.27	LEGO Store Disneytown, Woman	LEGO Brand Store	2026		2026-10-09	DISNEYTOWN-2
 figurine	fig-018207		0.29	Jonathan Storm / Human Torch	Super Heroes Marvel / Avengers	2026		2026-10-05	76352-1
-figurine	fig-018206		0.37	Bucky Barnes / Winter Soldier	Super Heroes Marvel / Avengers	2026		2026-10-05	76352-1
+figurine	fig-018206		0.37	Bucky Barnes / Winter Soldier	Super Heroes Marvel / Avengers	2026	https://cdn.rebrickable.com/media/sets/fig-018206/185980.jpg	2026-10-05	76352-1
 figurine	fig-018205		0.29	Yelena Belova / Black Widow	Super Heroes Marvel / Avengers	2026		2026-10-05	76352-1
 figurine	fig-018204		0.18	Robert Reynolds / Sentry	Super Heroes Marvel / Avengers	2026		2026-10-05	76352-1
 figurine	fig-018203		0.27	Alexei Shostakov / Red Guardian	Super Heroes Marvel / Avengers	2026	https://cdn.rebrickable.com/media/sets/fig-018203/185500.jpg	2026-10-05	76352-1
@@ -1103,6 +1121,7 @@ figurine	fig-017053		0.47	Monkey Suit	Collectible Minifigures / Series 28 Minifi
 figurine	fig-017052		0.47	Goldfish Suit	Collectible Minifigures / Series 28 Minifigures	2026	https://cdn.rebrickable.com/media/sets/fig-017052/165941.jpg		71051-3
 figurine	fig-017051		0.47	Cat Suit	Collectible Minifigures / Series 28 Minifigures	2026	https://cdn.rebrickable.com/media/sets/fig-017051/165936.jpg		71051-2
 figurine	fig-017050		0.47	Peacock Suit	Collectible Minifigures / Series 28 Minifigures	2026	https://cdn.rebrickable.com/media/sets/fig-017050/165931.jpg		71051-1
+objet	TOWEL-7	TOWEL-7		Multi Kids Bath Pool Beach Towel	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/towel-7/185807.jpg	2026-12-25	
 objet	JA0378925-1	JA0378925		Nike x LEGO Collection Basketball	Gear	2026	https://cdn.rebrickable.com/media/sets/ja0378925-1/185922.jpg	2026-12-23	
 objet	IU7619425-1	IU7619425		Nike x LEGO Collection Big Kids' Basketball Shorts	Gear / Clothing & Footwear	2026	https://cdn.rebrickable.com/media/sets/iu7619425-1/185916.jpg	2026-12-23	
 objet	IU2556001-1	IU2556001		Nike S.T. Dynamite x LEGO Collection Basketball Shoes - Pre-School	Gear / Clothing & Footwear	2026	https://cdn.rebrickable.com/media/sets/iu2556001-1/185925.jpg	2026-12-23	
@@ -1118,14 +1137,13 @@ objet	5011151-1	5011151		Nike x LEGO Collection Hoodie 365 – Gamma Blue	Gear /
 objet	5011150-1	5011150		Nike x LEGO Collection 365 T-Shirt – Yellow	Gear / Clothing & Footwear	2026	https://cdn.rebrickable.com/media/sets/5011150-1/185903.jpg	2026-12-23	
 objet	5011149-1	5011149		Nike x LEGO Collection Big Kids’ Cargo Pants	Gear / Clothing & Footwear	2026	https://cdn.rebrickable.com/media/sets/5011149-1/185899.jpg	2026-12-23	
 objet	5011148-1	5011148		Nike x LEGO Collection Hoodie	Gear / Clothing & Footwear	2026	https://cdn.rebrickable.com/media/sets/5011148-1/185898.jpg	2026-12-23	
-objet	5011143-1	5011143		Nike Air Force 1 Low LV8 x LEGO® Collection – Grade School	Gear / Clothing & Footwear	2026	https://cdn.rebrickable.com/media/sets/5011143-1/185902.jpg	2026-12-23	
-objet	5011142-1	5011142		Nike Air Force 1 Low LV8 x LEGO® Collection – Pre-School	Gear / Clothing & Footwear	2026	https://cdn.rebrickable.com/media/sets/5011142-1/185897.jpg	2026-12-23	
+objet	5011143-1	5011143		Nike Air Force 1 Low LV8 x LEGO Collection – Grade School	Gear / Clothing & Footwear	2026	https://cdn.rebrickable.com/media/sets/5011143-1/185902.jpg	2026-12-23	
+objet	5011142-1	5011142		Nike Air Force 1 Low LV8 x LEGO Collection – Pre-School	Gear / Clothing & Footwear	2026	https://cdn.rebrickable.com/media/sets/5011142-1/185897.jpg	2026-12-23	
 objet	117390-1	117390		Lego Bag	Gear / Bag and Luggage Tags	2026	https://cdn.rebrickable.com/media/sets/117390-1/185855.jpg	2026-12-23	
 objet	TOWEL-6	TOWEL-6		Blue Kids Bath Pool Beach Towel	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/towel-6/185815.jpg	2026-12-22	
 objet	TOWEL-5	TOWEL-5		Orange Kids Bath Pool Beach Towel	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/towel-5/185814.jpg	2026-12-22	
 objet	TOWEL-4	TOWEL-4		Blue Kids Bath Pool Beach Towel	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/towel-4/185805.jpg	2026-12-22	
 objet	THROW-9	THROW-9		Large Multi Kids Plush Throw Blanket	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/throw-9/185809.jpg	2026-12-22	
-objet	THROW-8	THROW-8		Multi Kids Bath Pool Beach Towel	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/throw-8/185807.jpg	2026-12-22	
 objet	THROW-7	THROW-7		Multi Kids Plush Throw Travel Blanket	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/throw-7/185806.jpg	2026-12-22	
 objet	THROW-16	THROW-16		Large Star Wars Multi Kids Plush Throw Blanket	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/throw-16/185821.jpg	2026-12-22	
 objet	THROW-15	THROW-15		Star Wars Multi Kids Plush Throw Blanket	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/throw-15/185820.jpg	2026-12-22	
@@ -1904,6 +1922,19 @@ objet	10018250-1	10018250		Red Tile 1x1 Jibbitz	Gear	2026	https://cdn.rebrickabl
 objet	10018249-1	10018249		Spaceship Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10018249-1/177999.jpg		
 objet	10018248-1	10018248		Red Tile 2x2 Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10018248-1/177991.jpg		
 objet	10018247-1	10018247		Castle Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10018247-1/178003.jpg		
+set	42243-9	42243-9		Mighty Machines Series 1 - Complete - All Sets	Technic	2027	https://cdn.rebrickable.com/media/sets/42243-9/185085.jpg	2026-12-25	
+set	42243-8	42243-8		Combine Havester	Technic	2027	https://cdn.rebrickable.com/media/sets/42243-8/185963.jpg	2026-12-25	
+set	42243-7	42243-7		Forest Forwarder	Technic	2027	https://cdn.rebrickable.com/media/sets/42243-7/185964.jpg	2026-12-25	
+set	42243-6	42243-6		Forest Havester	Technic	2027	https://cdn.rebrickable.com/media/sets/42243-6/185962.jpg	2026-12-25	
+set	42243-5	42243-5		Tractor with Round Baler	Technic	2027	https://cdn.rebrickable.com/media/sets/42243-5/185972.jpg	2026-12-25	
+set	42243-4	42243-4		Grapple Skidder	Technic	2027	https://cdn.rebrickable.com/media/sets/42243-4/185971.jpg	2026-12-25	
+set	42243-3	42243-3		Round Bale Lifter	Technic	2027	https://cdn.rebrickable.com/media/sets/42243-3/185973.jpg	2026-12-25	
+set	42243-2	42243-2		Forage Havester	Technic	2027	https://cdn.rebrickable.com/media/sets/42243-2/185967.jpg	2026-12-25	
+set	42243-1	42243-1		Bulldozer	Technic	2027	https://cdn.rebrickable.com/media/sets/42243-1/185961.jpg	2026-12-25	
+set	6697005-1	6697005-1		I [Heart] LEGO Store Osaka Lucua South Tile	LEGO Brand Store	2026	https://cdn.rebrickable.com/media/sets/6697005-1/185991.jpg	2026-12-25	
+set	6675833-1	6675833-1		I [Heart] LEGO Store Fritz Farm Tile	LEGO Brand Store	2026		2026-12-25	
+set	6671007-1	6671007-1		I [Heart] LEGO Store Praha Centrum Tile	LEGO Brand Store	2026	https://cdn.rebrickable.com/media/sets/6671007-1/185990.jpg	2026-12-25	
+set	6664297-1	6664297-1		Japan Anniversary Minifigure	LEGO Brand Store	2026	https://cdn.rebrickable.com/media/sets/6664297-1/185993.jpg	2026-12-25	
 set	67003-1	67003-1		Mech Battle: Doctor Doom vs. Thor	Super Heroes Marvel / Avengers	2027	https://cdn.rebrickable.com/media/sets/67003-1/185856.jpg	2026-12-23	
 set	43036-1	43036-1		Lamine Yamal – Football Highlights	Editions	2027	https://cdn.rebrickable.com/media/sets/43036-1/185896.jpg	2026-12-23	
 set	71054-15	71054-15		Series 30 - Tower Box	Collectible Minifigures / Series 30 Minifigures	2027	https://cdn.rebrickable.com/media/sets/71054-15/185735.jpg	2026-12-21	
@@ -1937,7 +1968,7 @@ set	6680479-1	6680479-1		Dreidal	Promotional	2026	https://cdn.rebrickable.com/me
 set	31222-1	31222-1		Vincent van Gogh – Almond Blossom	LEGO Art	2027	https://cdn.rebrickable.com/media/sets/31222-1/185506.jpg	2026-12-09	
 set	6679942-1	6679942-1		Santa	Promotional	2026	https://cdn.rebrickable.com/media/sets/6679942-1/185505.jpg	2026-12-09	
 set	11391-1	11391-1		Clock Tower	Modular Buildings	2027	https://cdn.rebrickable.com/media/sets/11391-1/185483.jpg	2026-12-08	
-set	42243-10	42243-10		Mighty Machines Series 2 - Sealed Box	Technic	2027	https://cdn.rebrickable.com/media/sets/42243-10/185454.jpg	2026-12-07	
+set	42243-10	42243-10		Mighty Machines Series 2 - Sealed Box	Technic	2027	https://cdn.rebrickable.com/media/sets/42243-10/185979.jpg	2026-12-07	
 set	BRICKCON-2	BRICKCON-2		Premier Ball	Promotional	2026	https://cdn.rebrickable.com/media/sets/brickcon-2/185476.jpg	2026-12-07	
 set	4000050-1	4000050-1		LEGO Operaciones de México	LEGO Exclusive	2026	https://cdn.rebrickable.com/media/sets/4000050-1/185463.jpg	2026-12-07	
 set	L0002243-1	L0002243-1		Sandcrawler	Star Wars	2026	https://cdn.rebrickable.com/media/sets/l0002243-1/185435.jpg	2026-12-06	
