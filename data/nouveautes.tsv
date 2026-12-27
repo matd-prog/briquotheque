@@ -1,5 +1,21 @@
-#date 2026-12-26
+#date 2026-12-27
 type	code	bricklink	ressemblance	nom	theme	annee	image	vu_le	sets
+figurine	fig-018408		0.48	Liann, Dark Turquoise Jacket, Bright Light Blue Pants	Friends	2027	https://cdn.rebrickable.com/media/sets/fig-018408/186056.jpg	2026-12-27	42718-1
+figurine	fig-018407		0.38	Daisy	Friends	2027	https://cdn.rebrickable.com/media/sets/fig-018407/186060.jpg	2026-12-27	42718-1
+figurine	fig-018406		0.53	Aliya, White Shirt, Dark Pink Skirt, Sunglasses	Friends	2027	https://cdn.rebrickable.com/media/sets/fig-018406/186058.jpg	2026-12-27	42718-1
+figurine	fig-018405		0.0	Lucie	Friends	2027	https://cdn.rebrickable.com/media/sets/fig-018405/186052.jpg	2026-12-27	42715-1
+figurine	fig-018404		0.34	Victoria, Dark Turquoise Dress, Chocolate Stain	Friends	2027	https://cdn.rebrickable.com/media/sets/fig-018404/186054.jpg	2026-12-27	42715-1
+figurine	fig-018403		0.52	Aliya, White Shirt, Blue Pants	Friends	2027	https://cdn.rebrickable.com/media/sets/fig-018403/186050.jpg	2026-12-27	42713-1
+figurine	fig-018402		0.47	Olly, White Shirt, Dark Purple Pants	Friends	2027	https://cdn.rebrickable.com/media/sets/fig-018402/186046.jpg	2026-12-27	42712-1
+figurine	fig-018401		0.55	Aliya, Blue Shirt, Dark Pink Skirt	Friends	2027	https://cdn.rebrickable.com/media/sets/fig-018401/186048.jpg	2026-12-27	42712-1
+figurine	fig-018400		0.41	Paisley, Coral Shirt, Medium Azure Pants	Friends	2027	https://cdn.rebrickable.com/media/sets/fig-018400/186044.jpg	2026-12-27	42711-1 42714-1
+figurine	fig-018399		0.62	Aliya, White Shirt, White Skirt	Friends	2027	https://cdn.rebrickable.com/media/sets/fig-018399/186042.jpg	2026-12-27	42711-1
+figurine	fig-018398		0.0	Amara	Friends	2027	https://cdn.rebrickable.com/media/sets/fig-018398/186038.jpg	2026-12-27	42709-1
+figurine	fig-018397		0.5	Leo, White Shirt, Dark Blue Pants	Friends	2027	https://cdn.rebrickable.com/media/sets/fig-018397/186040.jpg	2026-12-27	42709-1 42718-1
+figurine	fig-018396		0.51	Liann, White Shirt, Bright Light Blue Legs	Friends	2027	https://cdn.rebrickable.com/media/sets/fig-018396/186036.jpg	2026-12-27	42708-1 42715-1
+figurine	fig-018395		0.55	Autumn, Bright Light Orange Shirt, Sand Blue Shorts	Friends	2027	https://cdn.rebrickable.com/media/sets/fig-018395/186034.jpg	2026-12-27	42708-1
+figurine	fig-018394		0.58	Aliya, Tan Shirt, Dark Pink Skirt	Friends	2027	https://cdn.rebrickable.com/media/sets/fig-018394/186030.jpg	2026-12-27	42706-1
+figurine	fig-018393		0.58	Nova, Black Shirt, Dark Turquoise Shirt, Dark Turquoise Shorts	Friends	2027	https://cdn.rebrickable.com/media/sets/fig-018393/186033.jpg	2026-12-27	42706-1 42713-1
 figurine	fig-018392		0.63	Snowman, Top Hat, Scarf	Books / Activity Books with LEGO Parts	2026		2026-12-25	9781837252367-1
 figurine	fig-018391		0.57	Kid, Tan Sweater, Dark Blue Legs, Dark Brown Hair	Books / Activity Books with LEGO Parts	2026		2026-12-25	9781837252367-1
 figurine	fig-018390		0.53	Dark Red Sweater, Tan Legs, Light Bluish Grey Hair	Chinese Traditional Festivals	2026		2026-12-25	80123-1
@@ -32,7 +48,7 @@ figurine	fig-018364		0.52	Champion Knight	Collectible Minifigures / Series 30 Mi
 figurine	fig-018363		0.62	Florist	Collectible Minifigures / Series 30 Minifigures	2027	https://cdn.rebrickable.com/media/sets/fig-018363/185750.jpg	2026-12-22	71054-2
 figurine	fig-018362		0.41	Spring Elf	Collectible Minifigures / Series 30 Minifigures	2027	https://cdn.rebrickable.com/media/sets/fig-018362/185746.jpg	2026-12-22	71054-1
 figurine	fig-018361		0.65	Armorsmith, Armor	Minecraft	2026		2026-12-20	L0002259-1
-figurine	fig-018360		0.65	Kai (Draconus Robes), Wrap	Ninjago	2026		2026-12-14	L0002210-1
+figurine	fig-018360		0.65	Kai (Draconus Robes), Wrap	Ninjago	2026	https://cdn.rebrickable.com/media/sets/fig-018360/186104.jpg	2026-12-14	L0002210-1
 figurine	fig-018358	idea194	0.85	Santa Claus	Seasonal / Christmas	2026		2026-12-11	6671145-1
 figurine	fig-018356	cty2002	0.77	Pilot	Other / Database Sets	2026		2026-12-11	Build-a-Mini-2026
 figurine	fig-018355		0.65	Backpacker	Other / Database Sets	2026		2026-12-11	Build-a-Mini-2026
@@ -340,7 +356,7 @@ figurine	fig-017999	edi013	0.91	Olivia Rodrigo, Cheerleader Outfit	Editions	2026
 figurine	fig-017998	edi014	1.0	Olivia Rodrigo, Bright Light Blue Outfit	Editions	2026	https://cdn.rebrickable.com/media/sets/fig-017998/183804.jpg		43028-1
 figurine	fig-017997	edi011	1.0	Olivia Rodrigo, Black Outfit	Editions	2026	https://cdn.rebrickable.com/media/sets/fig-017997/181283.jpg		43029-1
 figurine	fig-017996	edu034	0.78	Astronaut	Icons	2026	https://cdn.rebrickable.com/media/sets/fig-017996/185478.jpg		11382-1
-figurine	fig-017995	jw147	1.0	Dr. Henry Loomis	Jurassic World	2026			77983-1
+figurine	fig-017995	jw147	1.0	Dr. Henry Loomis	Jurassic World	2026	https://cdn.rebrickable.com/media/sets/fig-017995/186007.jpg		77983-1
 figurine	fig-017994	jw146	0.88	Duncan Kincaid, Dark Geren Beret	Jurassic World	2026	https://cdn.rebrickable.com/media/sets/fig-017994/185458.jpg		77983-1
 figurine	fig-017993	jw145	0.83	Zora Bennett, Hat	Jurassic World	2026	https://cdn.rebrickable.com/media/sets/fig-017993/185457.jpg		77983-1
 figurine	fig-017992	op044	0.89	Monkey D. Luffy, Long Arms, Hat	One Piece	2026	https://cdn.rebrickable.com/media/sets/fig-017992/180127.jpg		75647-1
@@ -1923,13 +1939,13 @@ objet	10018249-1	10018249		Spaceship Jibbitz	Gear	2026	https://cdn.rebrickable.c
 objet	10018248-1	10018248		Red Tile 2x2 Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10018248-1/177991.jpg		
 objet	10018247-1	10018247		Castle Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10018247-1/178003.jpg		
 set	42243-9	42243-9		Mighty Machines Series 1 - Complete - All Sets	Technic	2027	https://cdn.rebrickable.com/media/sets/42243-9/185085.jpg	2026-12-25	
-set	42243-8	42243-8		Combine Havester	Technic	2027	https://cdn.rebrickable.com/media/sets/42243-8/185963.jpg	2026-12-25	
+set	42243-8	42243-8		Combine Harvester	Technic	2027	https://cdn.rebrickable.com/media/sets/42243-8/185963.jpg	2026-12-25	
 set	42243-7	42243-7		Forest Forwarder	Technic	2027	https://cdn.rebrickable.com/media/sets/42243-7/185964.jpg	2026-12-25	
-set	42243-6	42243-6		Forest Havester	Technic	2027	https://cdn.rebrickable.com/media/sets/42243-6/185962.jpg	2026-12-25	
+set	42243-6	42243-6		Forest Harvester	Technic	2027	https://cdn.rebrickable.com/media/sets/42243-6/185962.jpg	2026-12-25	
 set	42243-5	42243-5		Tractor with Round Baler	Technic	2027	https://cdn.rebrickable.com/media/sets/42243-5/185972.jpg	2026-12-25	
 set	42243-4	42243-4		Grapple Skidder	Technic	2027	https://cdn.rebrickable.com/media/sets/42243-4/185971.jpg	2026-12-25	
 set	42243-3	42243-3		Round Bale Lifter	Technic	2027	https://cdn.rebrickable.com/media/sets/42243-3/185973.jpg	2026-12-25	
-set	42243-2	42243-2		Forage Havester	Technic	2027	https://cdn.rebrickable.com/media/sets/42243-2/185967.jpg	2026-12-25	
+set	42243-2	42243-2		Forage Harvester	Technic	2027	https://cdn.rebrickable.com/media/sets/42243-2/185967.jpg	2026-12-25	
 set	42243-1	42243-1		Bulldozer	Technic	2027	https://cdn.rebrickable.com/media/sets/42243-1/185961.jpg	2026-12-25	
 set	6697005-1	6697005-1		I [Heart] LEGO Store Osaka Lucua South Tile	LEGO Brand Store	2026	https://cdn.rebrickable.com/media/sets/6697005-1/185991.jpg	2026-12-25	
 set	6675833-1	6675833-1		I [Heart] LEGO Store Fritz Farm Tile	LEGO Brand Store	2026		2026-12-25	

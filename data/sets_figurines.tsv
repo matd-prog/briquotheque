@@ -1,4 +1,4 @@
-#date 2026-12-26
+#date 2026-12-27
 set	figurine	quantite	nom	bricklink	ressemblance
 0003977811-1	fig-001926	1	Kai (Legacy)	njo0492	0.85
 0011-2	fig-000225	1	Policeman, Black Suit with Pocket and Badge, White Hat (3626a Head)	cop001	0.48
@@ -3820,6 +3820,14 @@ set	figurine	quantite	nom	bricklink	ressemblance
 3648-1	fig-007768	1	Policewoman, Black Jacket with Badge, Pocket, and Blue Tie, Reddish Brown Hair	cty0241	0.5
 3648-1	fig-007769	1	Man, White and Blue Hoodie, Dark Green Legs, Dark Orange Hair, Sunglasses	cty0240	0.57
 3648-1	fig-007770	1	Policeman, Black Jacket with Zipper, Radio, and Badge, White Helmet and Visor	cty0242	0.48
+365-1	fig-006461	1	LEGOLAND Black Torso, Black Legs, Black Cowboy Hat	old040	0.85
+365-1	fig-006462	1	LEGOLAND Female, Black Torso, Black Legs, White Hair	old037	0.74
+365-1	fig-006463	1	LEGOLAND Blue Torso, Blue Legs, Blue Cowboy Hat	old042	0.85
+365-1	fig-006464	1	LEGOLAND Blue Torso, Yellow Legs, Red Cowboy Hat	old041	0.85
+365-1	fig-006465	1	LEGOLAND Red Torso, Blue Legs, Blue Cowboy Hat	old051	0.85
+365-1	fig-006466	1	LEGOLAND Red Torso, Blue Legs, White Cowboy Hat	old043	0.85
+365-1	fig-006467	1	LEGOLAND White Torso, Red Legs, Black Cowboy Hat	old044	0.85
+365-1	fig-006468	1	LEGOLAND Female, Black Torso, White Legs, Red Hair	old050	0.75
 3658-1	fig-007785	1	Criminal, Prison Shirt with #50380, Dark Bluish Gray Legs, Dark Bluish Gray Hat, Gold Tooth	cty0203	0.52
 3658-1	fig-007786	1	Policeman, Black Jacket with Zipper, Radio, Badge, and 'POLICE' on Back, White Helmet with Visor	cty0228	0.5
 3658-1	fig-007787	1	Policeman, Black Jacket with Zipper, Radio, Badge, and 'POLICE' on Back, White Cap (3626b Head)	cty0231	0.43
@@ -5956,7 +5964,29 @@ set	figurine	quantite	nom	bricklink	ressemblance
 42705-1	fig-017963	1	Autumn, White Torso, Bright Light Orange Pants, Red Scarf	frnd0917	0.52
 42705-1	fig-017964	1	Aliya, Coral Shirt, Dark Red Skirt	frnd0918	0.65
 42705-1	fig-017966	1	Zac, Bright Light Yellow Jacket, Red Pants	frnd0919	0.66
+42706-1	fig-018393	1	Nova, Black Shirt, Dark Turquoise Shirt, Dark Turquoise Shorts	frnd0922	0.58
+42706-1	fig-018394	1	Aliya, Tan Shirt, Dark Pink Skirt	frnd0891	0.58
+42708-1	fig-018395	1	Autumn, Bright Light Orange Shirt, Sand Blue Shorts	frnd0877	0.55
+42708-1	fig-018396	1	Liann, White Shirt, Bright Light Blue Legs	frnd0861	0.51
+42709-1	fig-015763	1	Nova, Medium Lavender Top, Dark Turquoise Shorts	frnd0922	0.53
+42709-1	fig-018397	1	Leo, White Shirt, Dark Blue Pants	frnd0712	0.5
+42709-1	fig-018398	1	Amara		0.0
 4271-1	fig-000544	1	Green Torso with T, Green Legs, White Cap	pln159	0.61
+42711-1	fig-018399	1	Aliya, White Shirt, White Skirt	frnd0891	0.62
+42711-1	fig-018400	1	Paisley, Coral Shirt, Medium Azure Pants	frnd0916	0.41
+42712-1	fig-018401	1	Aliya, Blue Shirt, Dark Pink Skirt	frnd0870	0.55
+42712-1	fig-018402	1	Olly, White Shirt, Dark Purple Pants	frnd0898	0.47
+42713-1	fig-018393	1	Nova, Black Shirt, Dark Turquoise Shirt, Dark Turquoise Shorts	frnd0922	0.58
+42713-1	fig-018403	1	Aliya, White Shirt, Blue Pants	frnd0870	0.52
+42714-1	fig-015763	1	Nova, Medium Lavender Top, Dark Turquoise Shorts	frnd0922	0.53
+42714-1	fig-018400	1	Paisley, Coral Shirt, Medium Azure Pants	frnd0916	0.41
+42715-1	fig-018396	1	Liann, White Shirt, Bright Light Blue Legs	frnd0861	0.51
+42715-1	fig-018404	1	Victoria, Dark Turquoise Dress, Chocolate Stain	frnd0880	0.34
+42715-1	fig-018405	1	Lucie		0.0
+42718-1	fig-018397	1	Leo, White Shirt, Dark Blue Pants	frnd0712	0.5
+42718-1	fig-018406	1	Aliya, White Shirt, Dark Pink Skirt, Sunglasses	frnd0891	0.53
+42718-1	fig-018407	1	Daisy	dis187	0.38
+42718-1	fig-018408	1	Liann, Dark Turquoise Jacket, Bright Light Blue Pants	frnd0919	0.48
 4274-1	fig-008412	1	Timmy, Green Wizard Hat, Black Legs	fre002	0.79
 4274-1	fig-008413	1	White Torso, Freestyle, White Legs, Black Cap	pln093	0.58
 4284-1	fig-001155	1	Man, White Suit, Blue Arm, Light Gray Legs, White Cap	trn112	0.52
