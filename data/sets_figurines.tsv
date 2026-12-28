@@ -1,4 +1,4 @@
-#date 2026-12-27
+#date 2026-12-28
 set	figurine	quantite	nom	bricklink	ressemblance
 0003977811-1	fig-001926	1	Kai (Legacy)	njo0492	0.85
 0011-2	fig-000225	1	Policeman, Black Suit with Pocket and Badge, White Hat (3626a Head)	cop001	0.48
@@ -5987,6 +5987,16 @@ set	figurine	quantite	nom	bricklink	ressemblance
 42718-1	fig-018406	1	Aliya, White Shirt, Dark Pink Skirt, Sunglasses	frnd0891	0.53
 42718-1	fig-018407	1	Daisy	dis187	0.38
 42718-1	fig-018408	1	Liann, Dark Turquoise Jacket, Bright Light Blue Pants	frnd0919	0.48
+42719-1	fig-018397	1	Leo, White Shirt, Dark Blue Pants	frnd0712	0.5
+42719-1	fig-018409	1	Liann, Dark Turquoise Jacket, Bright Light Blue Shorts, Butterfly	frnd0885	0.47
+42719-1	fig-018410	1	Nova, Dark Purple Hoodie, Sand Blue Pants	frnd0880	0.46
+42719-1	fig-018411	1	Irene, Black Shirt, Blue Pants, Blue/Black Hair	frnd0892	0.4
+42726-1	fig-018412	1	Aliya, Coral Shirt, Medium Azure Pants, Party Hat	frnd0873	0.41
+42726-1	fig-018413	1	Liann, Dark Turquoise Hoodie	frnd0880	0.52
+42726-1	fig-018414	1	Autumn, Bright Light Orange Hoodie	frnd0917	0.54
+42728-1	fig-018415	1	Lola	sw1394	0.41
+42728-1	fig-018416	1	Ryan, Bright Light Orange Shirt, Dark Orange Pants, Headphones	frnd0877	0.48
+42728-1	fig-018417	1	Liann, Dark Turquoise Jacket, Bright Light Orange Pants	frnd0887	0.48
 4274-1	fig-008412	1	Timmy, Green Wizard Hat, Black Legs	fre002	0.79
 4274-1	fig-008413	1	White Torso, Freestyle, White Legs, Black Cap	pln093	0.58
 4284-1	fig-001155	1	Man, White Suit, Blue Arm, Light Gray Legs, White Cap	trn112	0.52
@@ -23010,7 +23020,7 @@ set	figurine	quantite	nom	bricklink	ressemblance
 9781837252152-1	fig-018274	1	Cole	njo0199	0.85
 9781837252169-1	fig-014190	1	Darth Vader, White Skin, 50231 Cape, Robe Hem and Stripes on Legs	sw1502	0.51
 9781837252176-1	fig-017971	1	Hermione Granger, Gryffindor Robes Open, Hair in Bun	hp617	0.59
-9781837252367-1	fig-018391	1	Kid, Tan Sweater, Dark Blue Legs, Dark Brown Hair	cty2026	0.57
+9781837252367-1	fig-018391	1	Oliver Frost, Tan Sweater, Dark Blue Legs, Dark Brown Hair	cty2026	0.53
 9781837252367-1	fig-018392	1	Snowman, Top Hat, Scarf	hol432	0.63
 9781837252510-1	fig-015361	1	Iron Man Mark 43 Armor, Red Panels	sh1103	0.5
 9781837252718-1	fig-011354	1	Harry Potter, Gryffindor Robes Closed, Short Legs	hp624	0.67
