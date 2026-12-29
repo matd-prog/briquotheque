@@ -1,4 +1,4 @@
-#date 2026-12-28
+#date 2026-12-29
 set	figurine	quantite	nom	bricklink	ressemblance
 0003977811-1	fig-001926	1	Kai (Legacy)	njo0492	0.85
 0011-2	fig-000225	1	Policeman, Black Suit with Pocket and Badge, White Hat (3626a Head)	cop001	0.48
@@ -334,7 +334,7 @@ set	figurine	quantite	nom	bricklink	ressemblance
 10224-1	fig-008325	1	Red Torso, Dark Green Legs, Reddish Brown Hair	pln174	0.48
 10224-1	fig-008326	1	Dark Bluish Grey Torso, Jacket, Dark Purple Legs, Black Hair	cty0329	0.43
 10225-1	fig-002687	1	Astromech Droid, R2-D2, Light Bluish Gray Dome	sw0217a	0.87
-10228-1	fig-001190	1	Lord Vampyre / Vampire	mof013	0.65
+10228-1	fig-001190	1	Lord Vampyre / Vampire, Glow In The Dark Head	mof013	0.45
 10228-1	fig-003309	2	Ghost with Open Mouth and Brick Built Legs	gen046	0.48
 10228-1	fig-003315	1	Monster Butler / Frankenstein	mof020	0.85
 10228-1	fig-003316	1	Lord Vampyre's Bride	mof008	1.0
@@ -20737,7 +20737,7 @@ set	figurine	quantite	nom	bricklink	ressemblance
 850932-1	fig-001170	1	Arctic Explorer, Hood, Printed Green Goggles	cty0493	0.78
 850932-1	fig-007213	1	Arctic Explorer, Hood, Printed Orange Goggles, Woman	cty0492	0.72
 850935-1	fig-009537	1	Graduate, Male	gen055	0.75
-850936-1	fig-001190	1	Lord Vampyre / Vampire	mof013	0.4
+850936-1	fig-018418	1	Lord Vampyre / Vampire,White Head	sw0525	0.32
 850939-1	fig-006810	1	Santa, Coat and Belt, Plain Red Legs, Santa Hat, Brown Eyebrows	hol036	0.74
 850939-1	fig-006811	1	Boy, White and Blue Hoodie, Short Dark Purple Legs, Reddish Brown Hair	hol035	0.68
 850967-1	fig-001110	1	Naya, White Plaid Top, Sand Green Skirt	frnd0086	0.7
@@ -22478,7 +22478,7 @@ set	figurine	quantite	nom	bricklink	ressemblance
 9467-1	fig-001246	3	Ghost with Open Mouth	cty0321	0.42
 9467-1	fig-003303	1	Ann Lee	mof002	1.0
 9467-1	fig-003305	1	Frank Rock	mof015	1.0
-9468-1	fig-001190	1	Lord Vampyre / Vampire	mof013	0.65
+9468-1	fig-001190	1	Lord Vampyre / Vampire, Glow In The Dark Head	mof013	0.45
 9468-1	fig-002229	1	Skeleton, Standard Face, Ball Joint Arms (3626b Head)	gen047	0.52
 9468-1	fig-003299	1	Jack McHammer	mof006	1.0
 9468-1	fig-003307	1	Doctor Rodney Rathbone	mof005	1.0
