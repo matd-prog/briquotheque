@@ -1,4 +1,4 @@
-#date 2026-12-29
+#date 2026-12-30
 type	code	bricklink	ressemblance	nom	theme	annee	image	vu_le	sets
 figurine	fig-018417		0.48	Liann, Dark Turquoise Jacket, Bright Light Orange Pants	Friends	2027	https://cdn.rebrickable.com/media/sets/fig-018417/186074.jpg	2026-12-28	42728-1
 figurine	fig-018416		0.48	Ryan, Bright Light Orange Shirt, Dark Orange Pants, Headphones	Friends	2027	https://cdn.rebrickable.com/media/sets/fig-018416/186076.jpg	2026-12-28	42728-1
@@ -457,7 +457,7 @@ figurine	fig-017891		0.5	Kid, White Torso, Dark Blue Legs, Dark Orange Hair	Crea
 figurine	fig-017890		0.47	Kid, Dark Turquoise Tracksuit, Black Hair	Creator / Creator 3-in-1	2026			31389-1
 figurine	fig-017889		0.41	Ice Cream Seller, White Torso, Dark Pink Legs, White Hat	Creator / Creator 3-in-1	2026			31389-1
 figurine	fig-017887	sh1140	0.76	Bane, Prison Clothes	Super Heroes DC / Batman	2026	https://cdn.rebrickable.com/media/sets/fig-017887/177090.jpg		L0002272-1
-figurine	fig-017886		0.68	Anti-Venom, Neck Bracket	Super Heroes Marvel / Spider-Man	2026			L0002284-1
+figurine	fig-017886		0.68	Anti-Venom, Neck Bracket	Super Heroes Marvel / Spider-Man	2026	https://cdn.rebrickable.com/media/sets/fig-017886/186144.jpg		L0002284-1
 figurine	fig-017885	gen198	0.89	Leonardo da Vinci, Black Cap, Neck Bracket	Other	2026	https://cdn.rebrickable.com/media/sets/fig-017885/177277.jpg		40902-1
 figurine	fig-017882	sh1149	0.92	Hulk, Dark Purple Legs	Super Heroes Marvel / Avengers	2026			L0002278-1
 figurine	fig-017881		0.56	Park Guest, Medium Azure Torso, Dark Blue Legs, Reddish Brown Hair	Disney	2026			43302-1
@@ -910,7 +910,7 @@ figurine	fig-017330		0.59	Sage, Reddish Orange Top, Bright Light Blue Pants	Frie
 figurine	fig-017329		0.62	Leo, Bright Light Orange Vest, Dark Blue Pants	Friends	2026	https://cdn.rebrickable.com/media/sets/fig-017329/167206.jpg		42675-1 42679-1
 figurine	fig-017328		0.58	Paisley, White Top, Bright Light Blue Pants	Friends	2026	https://cdn.rebrickable.com/media/sets/fig-017328/167208.jpg		42675-1 42684-1
 figurine	fig-017326		0.59	Mandalorian, Light Nougat Head	Star Wars	2026	https://cdn.rebrickable.com/media/sets/fig-017326/166348.jpg		75449-1
-figurine	fig-017325		0.56	Mandalorian, Umber Brown Head	Star Wars	2026	https://cdn.rebrickable.com/media/sets/fig-017325/166347.jpg		75449-1
+figurine	fig-017325		0.56	Mandalorian, Umber Brown Head	Star Wars	2026	https://cdn.rebrickable.com/media/sets/fig-017325/166347.jpg		75449-1 L0002244-1
 figurine	fig-017324	sw1490	0.97	Cad Bane	Star Wars	2026	https://cdn.rebrickable.com/media/sets/fig-017324/166345.jpg		75437-1
 figurine	fig-017323	sw1489	1.0	Cobb Vanth	Star Wars	2026	https://cdn.rebrickable.com/media/sets/fig-017323/166346.jpg		75437-1
 figurine	fig-017322		0.61	Race Driver, McLaren	Speed Champions	2026	https://cdn.rebrickable.com/media/sets/fig-017322/166652.jpg		77257-1
@@ -1947,6 +1947,8 @@ objet	10018250-1	10018250		Red Tile 1x1 Jibbitz	Gear	2026	https://cdn.rebrickabl
 objet	10018249-1	10018249		Spaceship Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10018249-1/177999.jpg		
 objet	10018248-1	10018248		Red Tile 2x2 Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10018248-1/177991.jpg		
 objet	10018247-1	10018247		Castle Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10018247-1/178003.jpg		
+set	66839-1	66839-1		F1 Collector's Pack	Speed Champions	2027	https://cdn.rebrickable.com/media/sets/66839-1/186128.jpg	2026-12-30	
+set	L0002244-1	L0002244-1		Mandalorian Super Commando	Star Wars	2026	https://cdn.rebrickable.com/media/sets/l0002244-1/186149.jpg	2026-12-30	
 set	50038-1	50038-1		Parakeets on Floral Branch	Creator	2027	https://cdn.rebrickable.com/media/sets/50038-1/186116.jpg	2026-12-29	
 set	50029-1	50029-1		Ticket Booth	Icons	2027	https://cdn.rebrickable.com/media/sets/50029-1/186105.jpg	2026-12-28	
 set	42243-9	42243-9		Mighty Machines Series 1 - Complete - All Sets	Technic	2027	https://cdn.rebrickable.com/media/sets/42243-9/185085.jpg	2026-12-25	
