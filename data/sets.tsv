@@ -1,4 +1,4 @@
-#date 2026-12-31
+#date 2027-01-01
 code	nom	annee	theme	pieces	figurines
 0003977811-1	Ninjago: Book of Adventures	2022	Books / Activity Books with LEGO Parts	1	1
 001-1	Gears	1965	System / Samsonite	43	0
@@ -9402,6 +9402,10 @@ code	nom	annee	theme	pieces	figurines
 5090-1	Asian Family	1995	Duplo	11	0
 5091-1	Hispanic Family	1995	Duplo	11	0
 5092-1	Sleeping Bags	1994	Service Packs	2	0
+5093-1	Battery Train with Polarity Switch	1993	Service Packs	5	0
+5094-1	Window and Shower Curtain	1994	Service Packs	3	0
+5095-1	Fence	1989	Service Packs	5	0
+5096-1	Brick 2 x 2, Millwing	1989	Service Packs	2	0
 5098-1	Toolo Screwdriver	1992	Service Packs	1	0
 5099-1	Pneumatic Valves	1997	Service Packs / Technic	1	0
 50999-1	Friendship Box	2005	Clikits	1	0
@@ -11323,7 +11327,7 @@ code	nom	annee	theme	pieces	figurines
 6392-1	Airport	1985	Town / Classic Town	538	8
 6392262-1	Christmas 4-in-1 Builds	2021	Seasonal / Christmas	60	0
 6393-1	Big Rig Truck Stop	1987	Town / Classic Town	635	5
-6394-1	Metro Park & Service Tower	1988	Town / Classic Town	627	6
+6394-1	Metro Park & Service Tower	1988	Town / Classic Town	628	6
 6394783-1	Lunar New Year 4-in-1 Builds	2022	Chinese Traditional Festivals	60	0
 6394850-1	Hangzhou Brand Store Opening Associate Figure	2021	LEGO Brand Store	129	0
 6394851-1	Disneytown Brand Store Opening Associate Figure	2021	LEGO Brand Store	129	0
@@ -11662,7 +11666,7 @@ code	nom	annee	theme	pieces	figurines
 6550806-1	Gingerbread Lane	2024	Seasonal / Christmas	150	2
 6550957-1	LUCCA Comics & Games Tile	2024	Promotional	1	0
 6551-1	Checkered Flag 500	1992	Town / Classic Town	193	6
-6551694-1	LEGO Masters Torso - Black and White	2025	Promotional	1	0
+6551694-1	LEGO Masters Torso - Black and White	2025	Promotional	1	1
 6552-1	Rocky River Retreat	1993	Town / Classic Town	241	2
 6553-1	Crisis News Crew	1997	Town / Outback	136	3
 65535-1	X-Pod Play Off Game Pack	2004	Creator / X-Pod	2	0
@@ -11956,7 +11960,7 @@ code	nom	annee	theme	pieces	figurines
 6626047-1	Landspeeder	2026	Star Wars	55	0
 6626049-1	N-1 Starfighter	2026	Star Wars	43	0
 6626051-1	Bantha	2026	Promotional	64	0
-6626053-1	Lightsaber	2026	Star Wars	43	0
+6626053-1	Lightsaber	2026	Star Wars	44	0
 6626055-1	Monster Truck	2026	LEGO Brand Store	49	0
 6626057-1	Bush Plane	2026	City	43	0
 6626060-1	Sports Car	2026	Promotional	49	0
@@ -15458,7 +15462,7 @@ code	nom	annee	theme	pieces	figurines
 76338-1	Mech Battle: Spider-Man vs. Doc Ock	2026	Super Heroes Marvel / Spider-Man	315	3
 76339-1	The Fantastic Four H.E.R.B.I.E.	2026	Super Heroes Marvel	747	0
 7634-1	Tractor	2009	City / Farm	78	1
-76340-1	Super Heroes Marvel Advent Calendar 2026	2026	Seasonal / Advent / Marvel	316	7
+76340-1	Super Heroes Marvel Advent Calendar 2026	2026	Seasonal / Advent / Marvel	317	7
 76341-1	Ravager Jumpsuit Groot	2026	Super Heroes Marvel / The Infinity Saga	604	0
 76342-1	Spider-Man vs. Mysterio: The Daily Bugle	2026	Super Heroes Marvel / Spider-Man	789	7
 76343-1	Epic Battle: Hulkbuster vs. The Hulk	2026	Super Heroes Marvel / The Infinity Saga	413	2
@@ -19297,7 +19301,7 @@ Build-a-Mini-2022	2022 Build-A-Minifigure Station Exclusive Parts	2022	Other / D
 Build-a-Mini-2023	2023 Build-A-Minifigure Station Exclusive Parts	2023	Other / Database Sets	43	1
 Build-a-Mini-2024	2024 Build-A-Minifigure Station Exclusive Parts	2024	Other / Database Sets	52	0
 Build-a-Mini-2025	2025 Build-A-Minifigure Station Exclusive Parts	2025	Other / Database Sets	81	6
-Build-a-Mini-2026	2026 Build-A-Minifigure Station Exclusive Parts	2026	Other / Database Sets	155	34
+Build-a-Mini-2026	2026 Build-A-Minifigure Station Exclusive Parts	2026	Other / Database Sets	155	35
 C3PO-1	C-3PO	2020	Promotional	60	0
 C8500-1	Robotops (8500 + 8501 + 8502 + 8503)	1999	Technic / Throwbot Slizer	96	0
 C8504-1	Ultrarex (8504 + 8505 + 8506 + 8507)	1999	Technic / Throwbot Slizer	88	0
@@ -19390,7 +19394,7 @@ DACHSHUND-1	Dachshund	2018	Promotional	104	0
 DALLAS-1	LEGO Store Grand Opening Exclusive Set, NorthPark Center, Dallas, TX	2009	LEGO Brand Store	92	0
 DANISHHEART-1	Danish Heart	2023	Seasonal / Christmas	16	0
 DATABASE-0	Unsorted Unused Parts Database Set	2023	Other / Database Sets	17	0
-DATABASE-1	Unused Parts Database Set - Pre-1965	1965	Other / Database Sets	201	0
+DATABASE-1	Unused Parts Database Set - Pre-1965	1965	Other / Database Sets	203	0
 DATABASE-2	Unused Parts Database Set -1966 to 200﻿0	2000	Other / Database Sets	217	0
 DATABASE-2001	2001 - Unused Parts Database Set	2001	Other / Database Sets	68	0
 DATABASE-2002	2002 - Unused Parts Database Set	2002	Other / Database Sets	29	0
@@ -19660,6 +19664,7 @@ KINGOFPRUSSIA-1	LEGO Store Grand Opening Exclusive Set, King of Prussia Mall, PA
 KK2VP1-1	Danju / Vladek Bonus Pack	2004	Castle / Knights Kingdom II	1	0
 KK2VP2-1	Jayko / Vladek Bonus Pack	2004	Castle / Knights Kingdom II	1	0
 KK2VP3-1	Rascus / Santis Bonus Pack	2004	Castle / Knights Kingdom II	1	0
+KLADNO2020-1	Kladno Christmas Puzzle Promotional 2020 - 20 Let V Kladně	2020	Promotional	1	0
 KNIGHTBUS-1	Knight Bus	2019	Harry Potter	36	0
 KRAATA-1	Database Set for Kraata	2003	Other / Database Sets	258	0
 KRANA-1	Database Set for Krana Masks	2002	Other / Database Sets	144	0

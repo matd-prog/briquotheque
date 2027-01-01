@@ -1,4 +1,4 @@
-#date 2026-12-31
+#date 2027-01-01
 set	figurine	quantite	nom	bricklink	ressemblance
 0003977811-1	fig-001926	1	Kai (Legacy)	njo0492	0.85
 0011-2	fig-000225	1	Policeman, Black Suit with Pocket and Badge, White Hat (3626a Head)	cop001	0.48
@@ -8145,7 +8145,7 @@ set	figurine	quantite	nom	bricklink	ressemblance
 60051-1	fig-009291	1	Reporter, Red Jacket, Black Legs, Dark Orange Hair	cty0510	0.53
 60052-1	fig-009287	1	Train Worker, Woman, Orange Safety Vest with Train Logo over Olive Green Hoodie, Light Bluish Gray Legs, Red Cap with Ear Defenders	trn236	0.41
 60052-1	fig-009288	1	Man, Green Overalls over Red Shirt, Green Cap, Goatee Beard	edu012	0.43
-60052-1	fig-012304	1	Man, Blue Jacket with Orange Stripes, Dark Blue Legs, Red Cap, Sunglasses	cty0500a	0.61
+60052-1	fig-012304	1	Man, Blue Jacket with Orange Stripes, Dark Blue Legs, Red Cap, Sunglasses, Back Printing	cty0500	0.6
 60052-1	fig-012305	1	Train Worker, Orange Safety Vest with Train Logo over Olive Green Hoodie, Dark Bluish Gray Legs, Red Hard Hat, Black Beard	trn235a	0.47
 60053-1	fig-009718	1	Racer, White and Green Jumpsuit with Octan Logo, Red Helmet with Visor	cty0389a	0.46
 60054-1	fig-001171	1	Worker, Blue Jacket with Orange Stripes, Blue Legs, Red Hard Hat, Goatee Beard and Safety Glasses	cty0483	0.44
@@ -10919,6 +10919,7 @@ set	figurine	quantite	nom	bricklink	ressemblance
 6551-1	fig-008606	1	Woman, Red and White Striped Tank Top, Blue Legs, Black Hair	par043	0.58
 6551-1	fig-008607	1	Man, Black Suit and Bow Tie, White Cap	cop012	0.54
 6551-1	fig-008608	1	Man, White Torso with Red and Blue Stripes, White Legs, Red Helmet with Visor	ver002	0.59
+6551694-1	fig-018420	1	LEGO Masters Minifigure	gen196	0.57
 6552-1	fig-008609	1	Man, Green Jacket, Blue Legs, Red Cap, Blue Sunglasses	pck001	0.65
 6552-1	fig-008836	1	Woman, Blue and Light Gray Jogging Suit, Light Gray Cowboy Hat, Backpack	par046	0.7
 6553-1	fig-008549	2	Man, White Shirt with TV Logo, Blue Cap, Sunglasses	ext011	0.58
@@ -11622,7 +11623,7 @@ set	figurine	quantite	nom	bricklink	ressemblance
 6895-1	fig-000406	1	Blacktron I (3626a Head)	sp001	0.65
 6896-1	fig-000065	1	M:Tron	sp054	0.95
 6897-1	fig-000030	1	Space Police II	sp037	0.61
-6897-1	fig-000061	1	Blacktron II, 3626a Head	sp002	0.32
+6897-1	fig-000062	1	Blacktron II, 3626b Head	sp002	0.32
 6898-1	fig-000113	1	Ice Planet, White Hair	sp018	0.78
 6899-1	fig-000753	1	Exploriens Spaceman, with Radio on Belt	sp008	0.45
 6899-1	fig-000754	1	Exploriens Spaceman, with Breathing Apparatus	sp012	0.62
@@ -23302,6 +23303,7 @@ Build-a-Mini-2026	fig-018378	1	Baseball Player	col047	0.52
 Build-a-Mini-2026	fig-018379	1	Basketball Player	nike002	0.93
 Build-a-Mini-2026	fig-018380	1	Sumo Wrestler	col043	0.52
 Build-a-Mini-2026	fig-018381	1	Cyclist	cty2022	0.52
+Build-a-Mini-2026	fig-018419	1	Balloon Pilot	drm117	0.41
 CELEB2015-1	fig-001408	1	C-3PO, Pearl Gold, Colorful Wires, Plain Legs	sw0700	0.79
 CELEBVI-1	fig-001228	1	Boba Fett, Balaclava Head	sw0431	1.0
 CITYBOOK-1	fig-011559	1	Astronaut, Gold Visor, Goatee Beard	cty1755	0.6

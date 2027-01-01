@@ -1,5 +1,6 @@
-#date 2026-12-31
+#date 2027-01-01
 type	code	bricklink	ressemblance	nom	theme	annee	image	vu_le	sets
+figurine	fig-018419		0.41	Balloon Pilot	Other / Database Sets	2026		2027-01-01	Build-a-Mini-2026
 figurine	fig-018417		0.48	Liann, Dark Turquoise Jacket, Bright Light Orange Pants	Friends	2027	https://cdn.rebrickable.com/media/sets/fig-018417/186074.jpg	2026-12-28	42728-1
 figurine	fig-018416		0.48	Ryan, Bright Light Orange Shirt, Dark Orange Pants, Headphones	Friends	2027	https://cdn.rebrickable.com/media/sets/fig-018416/186076.jpg	2026-12-28	42728-1
 figurine	fig-018415		0.41	Lola	Friends	2027	https://cdn.rebrickable.com/media/sets/fig-018415/186079.jpg	2026-12-28	42728-1
@@ -242,7 +243,7 @@ figurine	fig-018138		0.56	Knight Armor	Icons	2026	https://cdn.rebrickable.com/me
 figurine	fig-018137		0.65	Mayor	Icons	2026	https://cdn.rebrickable.com/media/sets/fig-018137/181374.jpg		11383-1
 figurine	fig-018136		0.58	Butler	Icons	2026	https://cdn.rebrickable.com/media/sets/fig-018136/181355.jpg		11383-1
 figurine	fig-018135		0.68	Batman, Batman Returns Cowl	Super Heroes DC / Batman	2026	https://cdn.rebrickable.com/media/sets/fig-018135/181154.jpg		76355-1
-figurine	fig-018134		0.37	Doctor Doom	Super Heroes Marvel / Avengers	2026			76345-1
+figurine	fig-018134		0.37	Doctor Doom	Super Heroes Marvel / Avengers	2026	https://cdn.rebrickable.com/media/sets/fig-018134/186157.jpg		76345-1
 figurine	fig-018133	bob041	0.82	Squidward Tentacles	Icons	2026			11386-1
 figurine	fig-018132	bob039	0.83	Patrick Star	Icons	2026	https://cdn.rebrickable.com/media/sets/fig-018132/182737.jpg		11386-1
 figurine	fig-018131		0.36	Gary	Icons	2026			11386-1
@@ -925,8 +926,8 @@ figurine	fig-017313	dp239	0.87	Anna	Disney / Frozen	2026	https://cdn.rebrickable
 figurine	fig-017311		0.51	Race Driver, Lime Torso, Light Bluish Grey Legs, White Helmet	City	2026	https://cdn.rebrickable.com/media/sets/fig-017311/171339.jpg		60489-1
 figurine	fig-017310		0.56	Pilot, Black Suit, Helmet	City	2026	https://cdn.rebrickable.com/media/sets/fig-017310/171337.jpg		60489-1
 figurine	fig-017309	cty1966	0.77	Snowplow Driver, Lime Safety Vest, Dark Green Legs, Dark Bluish Grey Beanie	City / Traffic	2026	https://cdn.rebrickable.com/media/sets/fig-017309/177022.jpg		60490-1
-figurine	fig-017308		0.48	Race Driver, Blue Suit, Dark Brown Hair	City / Traffic	2026			60491-1
-figurine	fig-017307		0.48	Race Driver, Blue Suit, Black Hair	City / Traffic	2026			60491-1
+figurine	fig-017308		0.48	Race Driver, Blue Suit, Dark Brown Hair	City / Traffic	2026	https://cdn.rebrickable.com/media/sets/fig-017308/186160.jpg		60491-1
+figurine	fig-017307		0.48	Race Driver, Blue Suit, Black Hair	City / Traffic	2026	https://cdn.rebrickable.com/media/sets/fig-017307/186159.jpg		60491-1
 figurine	fig-017306	cty1965	0.79	Recycling Worker, Lime Safety Vest, Dark Green Legs, Dark Brown Hair	City / Traffic	2026	https://cdn.rebrickable.com/media/sets/fig-017306/169133.jpg		60495-1
 figurine	fig-017305	cty1964	0.83	Recycling Worker, Lime Safety Vest, Dark Green Legs, Dark Bluish Grey Beanie	City / Traffic	2026	https://cdn.rebrickable.com/media/sets/fig-017305/169131.jpg		60495-1
 figurine	fig-017304		0.5	LEGO Employee, Dark Blue Torso, Bright Light Blue Legs, Reddish Brown Hair	City / Traffic	2026	https://cdn.rebrickable.com/media/sets/fig-017304/169906.jpg		60500-1
@@ -1146,6 +1147,10 @@ figurine	fig-017053		0.47	Monkey Suit	Collectible Minifigures / Series 28 Minifi
 figurine	fig-017052		0.47	Goldfish Suit	Collectible Minifigures / Series 28 Minifigures	2026	https://cdn.rebrickable.com/media/sets/fig-017052/165941.jpg		71051-3
 figurine	fig-017051		0.47	Cat Suit	Collectible Minifigures / Series 28 Minifigures	2026	https://cdn.rebrickable.com/media/sets/fig-017051/165936.jpg		71051-2
 figurine	fig-017050		0.47	Peacock Suit	Collectible Minifigures / Series 28 Minifigures	2026	https://cdn.rebrickable.com/media/sets/fig-017050/165931.jpg		71051-1
+objet	16502-1	16502		Torch Light	Gear / Houseware	2027	https://cdn.rebrickable.com/media/sets/16502-1/186164.jpg	2027-01-01	
+objet	16817-1	16817		Alien Book Light	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/16817-1/186167.jpg	2027-01-01	
+objet	16438-1	16438		Minifigure Light	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/16438-1/183870.jpg	2027-01-01	
+objet	16437-1	16437		Blue Astronaut Minifigure Light	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/16437-1/183885.jpg	2027-01-01	
 objet	TOWEL-7	TOWEL-7		Multi Kids Bath Pool Beach Towel	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/towel-7/185807.jpg	2026-12-25	
 objet	JA0378925-1	JA0378925		Nike x LEGO Collection Basketball	Gear	2026	https://cdn.rebrickable.com/media/sets/ja0378925-1/185922.jpg	2026-12-23	
 objet	IU7619425-1	IU7619425		Nike x LEGO Collection Big Kids' Basketball Shorts	Gear / Clothing & Footwear	2026	https://cdn.rebrickable.com/media/sets/iu7619425-1/185916.jpg	2026-12-23	
@@ -1219,16 +1224,14 @@ objet	115888-1	115888		Dubai Pen - Nougat	Gear / Stationery and Office Supplies	
 objet	115886-1	115886		Dubai Pen - Red	Gear / Stationery and Office Supplies	2026	https://cdn.rebrickable.com/media/sets/115886-1/185679.jpg	2026-12-18	
 objet	114781-1	114781		Barcelona Passport Holder	Gear	2026		2026-12-18	
 objet	114596-1	114596		Paris Passport Holder	Gear	2026		2026-12-18	
-objet	PP16438LEGMVN-1	PP16438LEGMVN		Minifigure Light	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/pp16438legmvn-1/183870.jpg	2026-12-03	
-objet	PP16437LEGMVN-1	PP16437LEGMVN		Blue Astronaut Minifigure Light	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/pp16437legmvn-1/183885.jpg	2026-12-03	
 objet	16819-1	16819		Eat. Sleep. Build. Repeat. Mug	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/16819-1/183875.jpg	2026-12-03	
-objet	16776-1	16776		Posable Minifigure Light	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/16776-1/183880.jpg	2026-12-03	
+objet	16776-1	16776		Posable Minifigure Light	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/16776-1/186163.jpg	2026-12-03	
 objet	16775-1	16775		Chest Money Box	Gear / Storage	2026	https://cdn.rebrickable.com/media/sets/16775-1/183867.jpg	2026-12-03	
 objet	16763-1	16763		Brick 2 x 2 Water Bottle	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/16763-1/183868.jpg	2026-12-03	
 objet	16761-1	16761		Fridge Magnets	Gear	2026	https://cdn.rebrickable.com/media/sets/16761-1/183877.jpg	2026-12-03	
 objet	16760-1	16760		Set of 8 Coasters	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/16760-1/183869.jpg	2026-12-03	
 objet	16653-1	16653		Flower Clip Light	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/16653-1/183883.jpg	2026-12-03	
-objet	16593-1	16593		Brick Mug	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/16593-1/183871.jpg	2026-12-03	
+objet	16593-1	16593		Brick Mug	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/16593-1/186165.jpg	2026-12-03	
 objet	16587-1	16587		Minifigure Head Mug	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/16587-1/183872.jpg	2026-12-03	
 objet	16586-1	16586		Bottle Buddy	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/16586-1/183881.jpg	2026-12-03	
 objet	16585-1	16585		Heat Change Mug	Gear / Houseware	2026	https://cdn.rebrickable.com/media/sets/16585-1/183876.jpg	2026-12-03	
@@ -1954,7 +1957,7 @@ set	66839-1	66839-1		F1 Collector's Pack	Speed Champions	2027	https://cdn.rebric
 set	L0002244-1	L0002244-1		Mandalorian Super Commando	Star Wars	2026	https://cdn.rebrickable.com/media/sets/l0002244-1/186149.jpg	2026-12-30	
 set	50038-1	50038-1		Parakeets on Floral Branch	Creator	2027	https://cdn.rebrickable.com/media/sets/50038-1/186116.jpg	2026-12-29	
 set	50029-1	50029-1		Ticket Booth	Icons	2027	https://cdn.rebrickable.com/media/sets/50029-1/186105.jpg	2026-12-28	
-set	42243-9	42243-9		Mighty Machines Series 1 - Complete - All Sets	Technic	2027	https://cdn.rebrickable.com/media/sets/42243-9/185085.jpg	2026-12-25	
+set	42243-9	42243-9		Mighty Machines Series 2 - Complete - All Sets	Technic	2027	https://cdn.rebrickable.com/media/sets/42243-9/185085.jpg	2026-12-25	
 set	42243-8	42243-8		Combine Harvester	Technic	2027	https://cdn.rebrickable.com/media/sets/42243-8/185963.jpg	2026-12-25	
 set	42243-7	42243-7		Forest Forwarder	Technic	2027	https://cdn.rebrickable.com/media/sets/42243-7/185964.jpg	2026-12-25	
 set	42243-6	42243-6		Forest Harvester	Technic	2027	https://cdn.rebrickable.com/media/sets/42243-6/185962.jpg	2026-12-25	
