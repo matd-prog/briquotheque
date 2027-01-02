@@ -125,13 +125,34 @@ Tout le code et les données sont dans ce dépôt ; ce fichier sert à reprendre
     « Figothèque » toujours acceptées. INPI vérifié par Mathias (02/10) : une seule marque
     « BRIQUOTHEQUE » (n° 1695257, Wienerberger, 1991, classe 19 matériaux de construction), EXPIRÉE le 25/09/2021 ->
     nom libre en France. EUIPO « Briquothèque » et « Briquotheque » : 0 marque -> nom libre en France et dans l'UE ; dépôt éventuel classes 9 et 42 avant une diffusion commerciale.
-  · v215 (02/01/2027) : POLITIQUE DE CONFIDENTIALITÉ pour Google Play (demande de Mathias). confidentialite.html (en
+  · v216 (02/01/2027) : POLITIQUE DE CONFIDENTIALITÉ pour Google Play (demande de Mathias). confidentialite.html (en
     français ; ancre #suppression = lien de suppression de compte demandé par Google), d'après le code : données sur
     l'appareil, Brickognize (photos à reconnaître), Supabase (compte, sauvegarde, amis, échanges, base commune, valeur),
     rapports 🐞, position pour « Magasins proches » (Overpass, non gardée), GitHub Pages. Lien « 🔒 Confidentialité » en
     bas de chaque écran (index.html et contribuer.html). Fiche Google Play (textes fr/en/de/es, captures 9:16 sans prix,
     bannière 1024×500, icône 512, réponses « Sécurité des données » et classification) : Artifact « Fiche Google Play »
     https://claude.ai/artifact/WRWwzz4H1sab6k6c49Vc5U, copie dans android/fiche_play du dépôt privé.
+  · Catalogue JB (02/01/2027, données et outils seulement, l'appli reste en v215) : LE SITE JB NE MONTRE PLUS LES FIGURINES
+    ÉPUISÉES (281 -> 190 ; 140 disparues dont 30 encore en vente au relevé du 30/09, leurs 30 pages vérifiées en 404 ; 49
+    nouvelles). outils/catalogue_jb.py les garde : dernier prix, dispo « non » (redeviennent « oui » si le site les
+    remontre). Lecture incomplète (page illisible, catégorie vide, listes qui ne concordent pas, prix absents, plus de la
+    moitié des figurines en vente disparues, pages toujours là) -> fichier inchangé, code de sortie 1. Résultat : 330
+    figurines, 190 en vente, 140 épuisées. Leurs liens mènent à une page JB qui n'existe plus ; les photos sont en ligne.
+    outils/brickshell_jb.py respecte « retry-after » (60 s) entre 4 essais ; refusé quand même le 02/01/2027 (429 à chaque
+    essai) -> ancienne liste gardée (68). Plus rien n'est retiré non plus des listes brickshellcases et eBay (codes
+    utilisés par la base commune, les versos, les résumés d'image). eBay.de : +31 annonces (224), 3 écartées et 20 noms
+    corrigés ou rattachés dans data/jb_exclus.tsv après contrôle des photos (« World Cup 2014 » = « WORLD CUP HERO –
+    ALLEMAGNE » de la base commune, confirmé par Mathias : fusionnées).
+    outils/empreintes_jb.js et outils/vision_jb.js ne calculent que ce qui manque (--tout pour tout refaire ; pour la
+    vision, il faut alors le dépôt privé) ; anciennes photos plentymarkets lues à leur adresse actuelle (plentyone), ce qui
+    ajoute les 55 figurines des archives. Empreintes 334 -> 438, résumés d'image 700 -> 842, aucune photo manquante.
+  · v215 (20/12) : CODES INCONNUS DE BRICKLINK (relevé des prix : 5 erreurs 404 à chaque passage). Liste envoyée par
+    l'écran Valeur : un numéro de set tapé sans « -1 » dans un onglet de figurines (polybag 5002938) part en SET 5002938-1
+    s'il est dans le catalogue des sets (aucun porte-clés de la collection ne l'est) ; une figurine de série à plusieurs
+    figurines (Babysitter 71013-16 = col259 + bébé col260) part figurine par figurine (les coffrets en « -1 », 5004421-1,
+    restent des sets). Vérifié sur la sauvegarde : seules les lignes GEAR 5002938 et SET 71013-16 disparaissent.
+    Reste : SW75340 (Clone Commander du calendrier 75340 = sw1146) à corriger par Mathias dans sa collection ;
+    GEAR 850807 (porte-clés doré) et 6433840 (statuette de la Guêpe, 90398pb046) à vérifier sur BrickLink.
   · v214 (30/11) : VERSO REPRIS POUR UN 2E EXEMPLAIRE (Mathias : « le verso ne change jamais, il n'y a que le recto qui
     change avec le numéro »). Base._reprendreVerso (appelé par _deja) : figurine déjà dans la base avec un verso -> ce
     verso (et son texte) est repris, étape verso masquée, message « 📜 Verso repris… » ; autre nom choisi ensuite -> le
@@ -1233,10 +1254,11 @@ Point jamais vérifié : ouverture du fichier dans Excel sur ordinateur.
 ## Tâche automatique
 
 « Mise à jour catalogue JB » (trig_011Ds34iarCiCVXumdMSDeEY) : le 2 de chaque mois à 6h50
-(Paris), relance outils/catalogue_jb.py, outils/brickshell_jb.py, outils/empreintes_jb.js, puis outils/ebay_jb.py ;
-publie data/jb.tsv, data/jb_brickshell.tsv, data/jb_empreintes.tsv et data/jb_ebay.tsv s'il y a du
-changement. Chaque source est indépendante : l'échec de l'une ne bloque pas les autres. Essai du 28/09 : terminé sans publication
-(normal), mais compte rendu non lu : on ne sait pas encore si la tâche a le droit de publier.
+(Paris), relance outils/catalogue_jb.py, outils/brickshell_jb.py, outils/ebay_jb.py, puis outils/empreintes_jb.js et
+outils/vision_jb.js ; publie data/jb.tsv, jb_brickshell.tsv, jb_ebay.tsv, jb_empreintes.tsv et jb_vision.tsv s'il y a du
+changement. Chaque source est indépendante : l'échec de l'une ne bloque pas les autres. Instructions de la tâche
+mises à jour le 02/01/2027, à la demande de Mathias (reconnaissance par image ajoutée, figurines épuisées gardées, contrôle
+complet avant publication). Premier passage avec ce texte : 02/02/2027, compte rendu à vérifier.
 
 ## Domaines autorisés dans l'environnement
 

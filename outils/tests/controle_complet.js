@@ -13,7 +13,8 @@
 // Options : --donnees <collection.json>  sauvegarde du dépôt privé (sauvegarde/collection.json) au lieu de la collection
 //                                        d'essai (plus de figurines, donc plus de textes contrôlés)
 //           --langues fr,en              langues à contrôler (par défaut : toutes, en largeur téléphone ; fr et de aussi
-//                                        en largeur ordinateur)
+//                                        en largeur ordinateur) ; « fr:1300 » = une autre largeur. Plus rapide : lancer un
+//                                        contrôle par langue en même temps (fr, en, de, es, fr:1300, de:1300)
 // Fin : une ligne par langue et largeur ; code de sortie 1 s'il y a une erreur ou un fichier manquant.
 
 const { chromium } = require("playwright");
@@ -23,7 +24,7 @@ const RACINE = path.resolve(__dirname, "../..");
 const arg = n => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : null; };
 const DONNEES = arg("--donnees");
 const LANGUES = (arg("--langues") || "").split(",").filter(Boolean);
-const PASSAGES = LANGUES.length ? LANGUES.map(l => [l, 412])
+const PASSAGES = LANGUES.length ? LANGUES.map(l => { const [langue, largeur] = l.split(":"); return [langue, +largeur || 412]; }) // « fr » ou « fr:1300 »
   : [["fr", 412], ["en", 412], ["de", 412], ["es", 412], ["fr", 1300], ["de", 1300]];
 // actions de l'accueil laissées de côté : choix de fichier, géolocalisation, envoi ou remplacement de données
 const SAUF = new Set(["base-depuis-excel", "magasins-autour", "sauvegarde-en-ligne", "restaurer-en-ligne", "connexion-plus-tard",

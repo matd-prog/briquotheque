@@ -1,4 +1,4 @@
-#date 2026-11-28
+#date 2027-01-02
 code	nom	annee	theme	pieces	figurines
 0003977811-1	Ninjago: Book of Adventures	2022	Books / Activity Books with LEGO Parts	1	1
 001-1	Gears	1965	System / Samsonite	43	0
@@ -424,7 +424,7 @@ code	nom	annee	theme	pieces	figurines
 10354-1	The Lord of the Rings: The Shire	2025	Icons	2017	9
 10355-1	Blacktron Renegade	2025	Icons	1151	4
 10356-1	Star Trek: U.S.S. Enterprise NCC-1701-D	2025	Icons	3600	9
-10357-1	Shelby Cobra 427 S/C	2025	Icons	1248	0
+10357-1	Shelby Cobra 427 S/C	2025	Icons	1249	0
 10358-1	Transformers: Soundwave	2025	Icons	1505	0
 10359-1	Fountain Garden	2025	Icons	1302	0
 10360-1	Shuttle Carrier Aircraft	2025	Icons	2417	0
@@ -461,7 +461,7 @@ code	nom	annee	theme	pieces	figurines
 10413-1	Daily Routines: Bath Time	2024	Duplo	15	0
 10414-1	Daily Routines: Eating & Bedtime	2024	Duplo	28	0
 10415-1	Big Feelings & Emotions	2024	Duplo / Basic Set	23	0
-10416-1	Caring for Animals at the Farm	2024	Duplo	74	0
+10416-1	Caring for Animals at the Farm	2024	Duplo / Town	74	0
 10417-1	Mack at the Race	2024	Duplo / Disney / Cars	14	0
 10418-1	Elsa & Bruni in the Enchanted Forest	2024	Duplo / Disney / Disney Princess	31	0
 10419-1	Caring for Bees & Beehives	2024	Duplo	22	0
@@ -966,7 +966,7 @@ code	nom	annee	theme	pieces	figurines
 1098-1	Hang Glider	1998	Town / Extreme Team	19	1
 10980-1	Green Building Plate	2022	Duplo / Basic Set	1	0
 10981-1	Growing Carrot	2023	Duplo	11	0
-10982-1	Fruit and Vegetable Tractor	2023	Duplo	19	0
+10982-1	Fruit and Vegetable Tractor	2023	Duplo / Town	19	0
 10983-1	Organic Market	2023	Duplo	40	0
 10984-1	Organic Garden	2023	Duplo	43	0
 10985-1	Wind Turbine and Electric Car	2023	Duplo / Town	16	0
@@ -1037,15 +1037,25 @@ code	nom	annee	theme	pieces	figurines
 11043-1	Cool Creative Box	2025	Classic	510	0
 11044-1	Creative Build-and-Play Box	2025	Classic	750	0
 11045-1	Creative Colorful Bricks	2026	Classic	820	0
+11046-1	Creative Flower Garden with Animals	2027	Classic	333	0
 1105-1	Crawler Tracks	1977	Service Packs	2	0
 1106-1	Battery Tender	1977	Service Packs / Train	2	0
 1106-2	Basic Building Set	1999	Universal Building Set / Classic Basic	431	2
 1107-1	Signal and Direction-Change Switch	1977	Service Packs / Train	4	0
 1108-1	Magnetic Couplings	1977	Service Packs / Train	4	0
+11088-1	Princess Belle in the Enchanted Castle	2027	Duplo / Disney / Disney Princess	40	0
 1109-1	Magnetic Couplings for Railway Car	1977	Service Packs / Train	4	0
+11091-1	Baby Farm Animal Nursery	2027	Duplo / Town	15	0
+11092-1	Fire Station and Fire Truck with Ladder	2027	Duplo / Town	80	0
+11093-1	F1 & LEGO Racing F1 ACADEMY Race Cars	2027	Duplo	25	0
+11094-1	Farm Animals at the Barn with Tractor	2027	Duplo / Town	47	0
+11096-1	3 in 1 Wild Animals with Babies	2027	Duplo / Town	61	0
+11098-1	Hopsy Stacking & Counting Tower	2027	Duplo	21	0
 111-1	Universal Building Set	1977	Universal Building Set	174	0
 111-2	Starter Train Set without Motor	1966	Train / 4.5V	118	0
 1110-1	Train Wheels	1977	Service Packs / Train	8	0
+11100-1	Bath Time Fun: Animals in Floating Rings	2027	Duplo	16	0
+11102-1	Airport: First Time Flying on an Airplane	2027	Duplo / Town	23	0
 1111-1	Rubber Rims for Locomotive Wheels	1977	Service Packs / Train	8	0
 1112-1	Train Sliding Wheel Blocks	1977	Service Packs / Train	2	0
 1113-1	Motor Frame and Couplers	1977	Service Packs	5	0
@@ -1098,8 +1108,12 @@ code	nom	annee	theme	pieces	figurines
 112217-1	Kai vs. Boa Destructor	2022	Ninjago	13	2
 112218-1	Lloyd vs. Overlord	2022	Ninjago	12	2
 112219-1	Jay Vs. Nindroid	2022	Ninjago	11	2
+11222-1	Spidey Monster Truck vs. Green Goblin	2027	Super Heroes Marvel / Spider-Man / Spidey and His Amazing Friends	86	0
 112220-1	Kai vs. Ghoultar	2022	Ninjago	14	2
 112221-1	Lloyd vs. Cobra Mechanic	2022	Ninjago	14	2
+11223-1	Spidey Helicopter, Hulk & Electro's Car	2027	Super Heroes Marvel / Spider-Man / Spidey and His Amazing Friends	114	0
+11227-1	Gabby's Dollhouse and Doozie's Doghouse	2027	Gabby's Dollhouse	133	0
+11229-1	Creative Flowers	2027	Other	117	0
 1123-1	Ball and Socket Couplings, Articulated Joint	1977	Service Packs	8	0
 112322-1	Zane vs Garmadon	2023	Ninjago	13	2
 112323-1	Wu vs Ghost	2023	Ninjago	12	2
@@ -1162,6 +1176,9 @@ code	nom	annee	theme	pieces	figurines
 11389-1	Project Hail Mary	2026	Icons	830	2
 1139-1	Motor-Mount Plate with Magnetic Couplers	1981	Service Packs / Train	5	0
 11390-1	Dragon Ball: Shenron & Goku	2026	Icons	1764	1
+11391-1	Clock Tower	2027	Modular Buildings	3264	0
+11392-1	Dune: Shai-Hulud - Sandworm of Arrakis	2027	Icons	1837	0
+11394-1	French Bulldog Puppy	2027	Icons	1417	0
 114-1	Universal Building Set	1977	Universal Building Set	390	0
 114-2	Small Train Set	1966	Train / 4.5V	88	0
 1140-1	12V Light Bricks	1981	Service Packs	2	0
@@ -1193,7 +1210,17 @@ code	nom	annee	theme	pieces	figurines
 11512-1	Hanging Golden Pothos	2026	Botanicals	372	0
 11513-1	Dark Flower Arrangement	2026	Botanicals	562	0
 11514-1	Cosmos Flowers	2026	Botanicals	171	0
+11515-1	Peony Bouquet	2027	Botanicals	633	0
+11516-1	Cherry Blossom Branches	2027	Botanicals	405	0
+11518-1	Lovely Plants	2027	Botanicals	274	0
+11519-1	Wild Orchid	2027	Botanicals	606	0
 1152-1	Electric Wire	1977	Service Packs / Train	2	0
+11532-1	Buttercup Flowers	2027	Botanicals	78	0
+11533-1	Malva Flowers	2027	Botanicals	56	0
+11534-1	Bluebell Flowers	2027	Botanicals	57	0
+11535-1	Sweet Pea Flowers	2027	Botanicals	69	0
+11536-1	Nasturtium Flowers	2027	Botanicals	75	0
+11537-1	Chicory Flowers	2027	Botanicals	73	0
 1154-1	Battery Control Unit	1986	Service Packs / Technic	1	0
 116-1	Starter Train Set with Motor	1967	Train / 4.5V	362	0
 116-2	Deluxe Motorized Train Set	1968	Train / 4.5V	364	0
@@ -2237,6 +2264,7 @@ code	nom	annee	theme	pieces	figurines
 2000475-1	FLL Competitions Medal - Build it Yours	2021	FIRST LEGO League	18	0
 2000480-1	Personal Learning Kit Prime	2022	Educational and Dacta / SPIKE	110	1
 2000481-1	Personal Learning Kit Essential	2022	Educational and Dacta / SPIKE	102	0
+2000482-1	FLL Discover Trophy	2023	FIRST LEGO League	18	0
 2000483-1	LE Coral Science Marketing Kit	2025	Educational and Dacta	126	3
 20005-1	Winged Rahi (Klakk)	2008	Bionicle	38	0
 2000556-1	Six Bricks	2021	Educational and Dacta / Duplo and Explore	12	0
@@ -2498,7 +2526,7 @@ code	nom	annee	theme	pieces	figurines
 21122-1	The Nether Fortress	2015	Minecraft	571	4
 21123-1	The Iron Golem	2016	Minecraft	208	3
 21124-1	The End Portal	2016	Minecraft	559	3
-21125-1	The Jungle Tree House	2016	Minecraft	707	4
+21125-1	The Jungle Tree House	2016	Minecraft	706	4
 21126-1	The Wither	2016	Minecraft	318	4
 21127-1	The Fortress	2016	Minecraft	984	4
 21128-1	The Village	2016	Minecraft	1600	9
@@ -2820,11 +2848,19 @@ code	nom	annee	theme	pieces	figurines
 21594-1	The Skeleton	2026	Minecraft	502	0
 21595-1	The Ender Dragon	2026	Minecraft	710	0
 21596-1	Evoker Village Attack	2026	Minecraft	607	9
-21597-1	Ghast Station	2026	Minecraft	755	4
+21597-1	Ghast Station	2026	Minecraft	754	4
 21598-1	Underwater Adventure	2026	Minecraft	310	3
+21599-1	The Forest Attack	2027	Minecraft	66	0
 216-1	2 x 10 Bricks	1958	System / Supplemental	5	0
 2160-1	Crystal Scavenger	1997	Aquazone / Aquaraiders I	114	1
 2160-2	Soccer Pen	2006	Gear / Stationery and Office Supplies	11	0
+21600-1	The Jungle Fort Skeleton Attack	2027	Minecraft	175	0
+21601-1	The Baby Wolf House	2027	Minecraft	205	0
+21602-1	The Blaze Battle Arena	2027	Minecraft	182	0
+21603-1	The Mineshaft Cave Expedition	2027	Minecraft	347	0
+21604-1	The Pig	2027	Minecraft	397	0
+21605-1	The Nether Fortress	2027	Minecraft	433	0
+21606-1	The Castle Joust	2027	Minecraft	442	0
 2161-1	Aqua Dozer	1997	Aquazone / Aquaraiders I	137	1
 2161-2	Basketball Pen	2006	Gear / Stationery and Office Supplies	13	0
 2162-1	Hydro Reef Wrecker	1997	Aquazone / Aquaraiders I	288	2
@@ -4311,12 +4347,28 @@ code	nom	annee	theme	pieces	figurines
 30734-1	Mini F1 ACADEMY Car	2026	Speed Champions	58	0
 30735-1	Hot Rod Car	2026	Technic	83	0
 30736-1	White Seaplane	2026	Technic	82	0
+30737-1	My Cute Yellow Duck	2027	Duplo / Basic Set	8	0
+30739-1	Cute Orange Fox	2027	Creator	69	0
 3074-1	Red Ninja's Dragon Glider	1999	Ninja	20	1
 3074-2	Red Ninja's Dragon Glider	1999	Ninja	20	1
+30740-1	Birthday Party Crab	2027	Creator	56	0
+30741-1	Chicken in Egg Race Car	2027	Creator	68	0
+30742-1	Heart with Flower	2027	Creator	63	0
+30744-1	Firefighting ATV	2027	City / Fire	38	0
+30745-1	Anna's Sandwich Stand Visit	2027	Disney / Frozen	38	0
+30747-1	Liann's Car & Puppy	2027	Friends	65	0
+30748-1	Ras' Tiger Speedor	2027	Ninjago	47	0
+30749-1	Boba Fett's Starship	2027	Star Wars	78	0
 3075-1	Ninja Master's Boat	1999	Ninja	22	1
 3075-2	Ninja Master's Boat	1999	Ninja	22	1
+30751-1	Neville's Herbology Lesson	2027	Harry Potter	70	0
+30752-1	Batman 1989 Batmobile	2027	Super Heroes DC / Batman	70	0
+30753-1	Thor's Goat Boat	2027	Super Heroes Marvel / Avengers	59	0
+30757-1	The Desert Attack	2027	Minecraft	42	2
+30758-1	Toad's Pizza Kitchen	2027	Super Mario	36	0
 3076-1	White Ninja's Attack Cart	1999	Ninja	23	1
 3076-2	White Ninja's Attack Cart	1999	Ninja	23	1
+30761-1	Sun, Earth and Moon in Orbit Mini-Build	2027	Technic	62	0
 30762-1	Retro Video Game Batman	2026	Super Heroes DC / Batman	5	1
 3077-1	Ninja Shogun's Small Fort	1999	Ninja	21	1
 3077-2	Ninja Shogun's Small Fort	1999	Ninja	21	1
@@ -4580,6 +4632,7 @@ code	nom	annee	theme	pieces	figurines
 3122-1	1-2-3 Marie	2001	Scala	27	0
 31220-1	Claude Monet – Bridge over a Pond of Water Lilies	2026	LEGO Art	3179	0
 31221-1	Gustav Klimt – The Kiss	2026	LEGO Art	4000	0
+31222-1	Vincent van Gogh – Almond Blossom	2027	LEGO Art	2906	0
 3123-1	Emma's Chill-Out Kitchen	2001	Scala	66	0
 3124-1	Indie's Stable	2001	Scala	117	0
 3125-1	Preschool Playtable	2004	Duplo	18	0
@@ -4617,10 +4670,20 @@ code	nom	annee	theme	pieces	figurines
 31392-1	Music Decor Piano with Cat	2026	Creator / Creator 3-in-1	485	0
 31393-1	Forest Animals: Gray Wolf	2026	Creator / Creator 3-in-1	657	0
 31394-1	Cute Animals: Red Panda	2026	Creator / Creator 3-in-1	297	0
+31395-1	Cute Animals: Baby Penguins	2027	Creator / Creator 3-in-1	190	0
+31396-1	Magical Mermaid	2027	Creator / Creator 3-in-1	245	0
+31397-1	Kawaii Style Bento Box	2027	Creator / Creator 3-in-1	274	0
+31398-1	Mecha Super Robot	2027	Creator / Creator 3-in-1	222	0
+31399-1	Micro Cyber Spaceship	2027	Creator / Creator 3-in-1	126	0
 314-1	Police Boat	1976	Boat	53	2
 314-2	Large & Small Wheels & Turn-Table	1963	System / Supplemental	35	0
 3140-1	Dancing Circle Dress for Girls	1999	Scala	4	0
+31400-1	Cute Animals: Playful Bunny	2027	Creator / Creator 3-in-1	244	0
+31401-1	Wild Animals: Tropical Macaw Parrot	2027	Creator / Creator 3-in-1	326	0
+31403-1	Cool Skateboard Deck Art	2027	Creator / Creator 3-in-1	244	0
+31404-1	Music Decor: Beautiful Pink Guitar	2027	Creator / Creator 3-in-1	394	0
 3141-1	Snuggly Baby Wear	1999	Scala	4	0
+31411-1	Beautiful Butterflies with a Flower	2027	Creator / Creator 3-in-1	231	0
 3142-1	Marie's Room	1999	Scala	125	0
 3143-1	Camping Trip	1999	Scala	82	0
 3144-1	Horse Stable	1999	Scala	40	0
@@ -4882,6 +4945,12 @@ code	nom	annee	theme	pieces	figurines
 341-2	Cathy Cat's & Morty Mouse's Cottage	1979	Fabuland	115	0
 341-3	Warehouse	1968	System / Samsonite	123	0
 3410-1	Field Expander	2000	Sports / Soccer	53	4
+34101-1	Melodii - Music Unicorn	2027	Cutelings	146	0
+34102-1	Sunnii – Flower Bunny	2027	Cutelings	146	0
+34103-1	Charlii – Trendy Cat	2027	Cutelings	135	0
+34104-1	Swiftii - Adventure Puppy	2027	Cutelings	137	0
+34105-1	Yummii - Picnic Panda	2027	Cutelings	139	0
+34106-1	Spriinkles - Birthday Party Elephant	2027	Cutelings	149	0
 3411-1	Team Transport	2000	Sports / Soccer	133	6
 3412-1	Point Shooting	2000	Sports / Soccer	24	1
 3413-1	Goal Keeper	2000	Sports / Soccer	27	1
@@ -5494,6 +5563,7 @@ code	nom	annee	theme	pieces	figurines
 4000046-1	LEGO Inside Tour Anniversary Collection	2025	LEGO Exclusive	1912	0
 4000048-1	Bugatti Type 35	2026	LEGO Exclusive	1600	0
 4000049-1	Vintage LEGO Logo	2026	LEGO Exclusive	1614	0
+4000050-1	LEGO Operaciones de México	2026	LEGO Exclusive	545	0
 40001-1	Santa Claus	2009	Seasonal / Christmas	42	0
 40002-1	Christmas Tree	2009	Seasonal / Christmas	61	0
 40003-1	Snowman	2009	Seasonal / Christmas	44	0
@@ -5529,10 +5599,11 @@ code	nom	annee	theme	pieces	figurines
 4002019-1	Yuletide Squadron Xmas-Wing Starfighter	2019	LEGO Exclusive	1039	3
 4002020-1	Celebrating 40 Years of Hands-on Learning	2020	LEGO Exclusive	919	1
 4002021-1	The Temple of Celebrations	2021	LEGO Exclusive	1312	12
-4002022-1	10 Years Of Friendship	2022	Friends	1211	7
+4002022-1	10 Years Of Friendship	2022	LEGO Exclusive	1211	7
 4002023-1	Gingerbread House	2023	Seasonal / Christmas	1465	4
 4002024-1	LEGO Factories National Animals	2024	LEGO Exclusive	1601	0
 4002025-1	Toy Store	2025	LEGO Exclusive	1769	7
+4002026-1	Joy of Creation	2026	LEGO Exclusive	1176	0
 40021-1	Spiders Set	2011	Seasonal / Halloween	54	0
 40022-1	Mini Santa Set	2011	Seasonal / Christmas	72	0
 40023-1	Holiday Stocking	2011	Seasonal / Christmas	76	0
@@ -5687,7 +5758,7 @@ code	nom	annee	theme	pieces	figurines
 40176-1	Scarif Stormtrooper	2017	Star Wars	25	1
 40177-1	City Jungle Explorer Kit	2017	City / Jungle	40	1
 40178-1	Iconic VIP Set	2017	LEGO Brand Store	205	2
-40179-1	Personalised Mosaic Portrait	2016	Sculptures / Mosaic	4502	0
+40179-1	Personalised Mosaic Portrait	2016	Sculptures / Mosaic	4702	0
 4018-1	Ship	2001	Creator / Early Creator	12	0
 40180-1	Bricktober Theater	2014	Promotional / Bricktober	164	0
 40181-1	Bricktober Pizza Place	2014	Promotional / Bricktober	139	0
@@ -6207,7 +6278,7 @@ code	nom	annee	theme	pieces	figurines
 40698-1	Books Are My Passion	2024	LEGO Ideas and CUUSOO	285	1
 40699-1	Retro Record Player	2024	Promotional	310	0
 4070-1	Stand Camera	2001	Studios	7	0
-40700-1	Winter Holiday Train	2024	Seasonal / Christmas	294	0
+40700-1	Winter Holiday Train	2024	Creator	294	0
 40700600-1	New York Play & Display Case	2025	Gear / Storage	6	0
 40701-1	Ballerina & Nutcracker Scene	2024	Seasonal / Christmas	244	1
 40702-1	Christmas Picture Frame	2024	Seasonal / Christmas	209	0
@@ -6379,6 +6450,8 @@ code	nom	annee	theme	pieces	figurines
 40900-1	Scary Haunted Tree	2026	Seasonal / Halloween	218	0
 40901-1	Ministry Munchies & The Daily Prophet Stands	2026	Harry Potter	150	3
 40902-1	Tribute to Leonardo da Vinci	2026	Other	251	1
+40903-1	Mini Poinsettias	2026	Botanicals	232	0
+40904-1	Festive Gingerbread Lantern	2026	Creator	126	0
 40905-1	Birthday Cupcake	2026	Seasonal	174	1
 40906-1	Restaurants of the World: Japan	2026	Other	289	1
 40907-1	Restaurants of the World: Mexico	2026	Other	326	1
@@ -6388,11 +6461,11 @@ code	nom	annee	theme	pieces	figurines
 40911-1	Mini Pokémon Center	2026	Pokémon	233	0
 40912-1	Sea Serpent	2026	LEGO Ideas and CUUSOO	241	2
 40913-1	Vintage Parade Car	2026	Icons	243	2
-40914-1	Retro Jukebox	2026	Other	287	1
+40914-1	Retro Jukebox	2026	Promotional	287	1
 40915-1	Lion Dance	2026	Seasonal / Chinese (Lunar) New Year	480	4
 40916-1	Floral Picture Frame	2026	Botanicals	310	0
 40917-1	The Darksaber	2026	Star Wars	278	0
-40918-1	Winter Snow Globe	2026	Other	231	0
+40918-1	Winter Snow Globe	2026	Seasonal / Christmas	231	0
 40919-1	Gremlins Gizmo and Stripe Figures	2026	Brickheadz	230	0
 40920-1	Bugs Bunny	2026	Other	605	0
 40921-1	Up-Scaled Blue Astronaut Minifigure	2026	Other	793	1
@@ -6415,8 +6488,14 @@ code	nom	annee	theme	pieces	figurines
 40972-1	Crocs	2026	Promotional	7	1
 40973-1	Crocs Multi	2026	Promotional	16	1
 40975-1	Mini Hogwarts Castle	2026	Harry Potter	700	1
+40976-1	Prosperity Lion	2026	Chinese Traditional Festivals	411	0
+40977-1	Hearts of Love	2027	Seasonal / Valentine	158	0
 4098-1	High Flyers	2003	Creator / Designer Sets	197	0
 4099-1	Robobots	2003	Creator / Designer Sets	326	0
+40992-1	Harry, Draco & Hagrid Figures	2027	Brickheadz	382	0
+40993-1	Hula Stitch & Experiment 626	2027	Brickheadz	333	0
+40994-1	Batman Figures 10th Anniversary	2027	Brickheadz	482	0
+40995-1	The Lord of the Rings: Heroes & Villains Figures	2027	Brickheadz	530	0
 41-1	Train Wagon Wheels in Red	1977	Service Packs / Train	4	0
 410-1	Payloader	1973	Legoland / Construction	28	0
 4100-1	Maximum Wheels	2003	Creator / Designer Sets	293	0
@@ -6857,9 +6936,9 @@ code	nom	annee	theme	pieces	figurines
 41516-1	Tentro	2014	Mixels	69	0
 41517-1	Balk	2014	Mixels	68	0
 41518-1	Glomp	2014	Mixels	64	0
-4151847-1	Bionicle Trading Card Game 1: Gali & Pohatu	2001	Bionicle	3	0
-4151848-1	Bionicle Trading Card Game 1: Tahu & Kopaka	2001	Bionicle	3	0
-4151849-1	Bionicle Trading Card Game 1: Onua & Lewa	2001	Bionicle	3	0
+4151847-1	Bionicle Trading Card Game 1: Gali & Pohatu	2001	Gear	3	0
+4151848-1	Bionicle Trading Card Game 1: Tahu & Kopaka	2001	Gear	3	0
+4151849-1	Bionicle Trading Card Game 1: Onua & Lewa	2001	Gear	3	0
 41519-1	Glurt	2014	Mixels	62	0
 4152-1	Large Freestyle Bucket	1995	Freestyle	409	0
 41520-1	Torts	2014	Mixels	48	0
@@ -7480,7 +7559,20 @@ code	nom	annee	theme	pieces	figurines
 42240-1	Aston Martin Aramco AMR25 F1 Car	2026	Technic	1547	0
 42241-1	Green Bugatti Chiron Pur Sport Hypercar	2026	Technic	773	0
 42242-1	Mercedes-Benz Unimog U 5023 with Crane	2026	Technic	1189	0
+42243-1	Bulldozer	2027	Technic	39	0
+42243-2	Forage Harvester	2027	Technic	50	0
+42243-3	Round Bale Lifter	2027	Technic	40	0
+42243-4	Grapple Skidder	2027	Technic	45	0
+42243-5	Tractor with Round Baler	2027	Technic	53	0
+42243-6	Forest Harvester	2027	Technic	52	0
+42243-7	Forest Forwarder	2027	Technic	57	0
+42243-8	Combine Harvester	2027	Technic	47	0
+42244-1	Dune Buggy	2027	Technic	113	0
+42246-1	Monster Jam Classroom Crusher Pull-Back	2027	Technic	320	0
+42247-1	Monster Jam DinoSPIKE Pull-Back	2027	Technic	249	0
+42248-1	Ferrari F80	2027	Technic	2689	0
 4225-1	Challenger Set 350	1998	Universal Building Set / Classic Basic	244	1
+42254-1	Solar System Planets in Orbit	2027	Technic	572	0
 4226-1	Freestyle Bucket	1998	Universal Building Set / Classic Basic	517	2
 4228383-1	Vakama Promotional Set	2003	Bionicle	2	0
 4229-1	Brick Pack 300	1998	Universal Building Set / Classic Basic	812	0
@@ -7603,9 +7695,22 @@ code	nom	annee	theme	pieces	figurines
 42703-1	Mermaid Roller Coaster Ride	2026	Friends	874	5
 42704-1	Heartlake City Grand Hotel	2026	Friends	1411	6
 42705-1	Cozy Fall Forest Cabin	2026	Friends	1229	4
+42706-1	Baby Panda Playground	2027	Friends	81	2
+42708-1	Bunny Spring Picnic	2027	Friends	184	2
+42709-1	Pet Care & Play Center	2027	Friends	366	3
 4271-1	FreeStyle Box	1998	Freestyle	180	1
+42711-1	Handbag & Accessories Shop	2027	Friends	119	2
 4271170-1	Yoda Carabiner Pen	2005	Gear / Stationery and Office Supplies	7	0
 4271174-1	R2-D2 Carabiner Pen	2008	Gear / Stationery and Office Supplies	5	0
+42712-1	Dog Fashion Show	2027	Friends	225	2
+42713-1	Yummy Donut Truck	2027	Friends	94	2
+42714-1	Birthday Party Cupcake	2027	Friends	158	2
+42715-1	Heartlake City Chocolate & Candy Store	2027	Friends	372	3
+42717-1	Family Dollhouse	2027	Friends	212	0
+42718-1	Friendship Party Bus	2027	Friends	676	4
+42719-1	Heartlake City Shopping Mall	2027	Friends	852	4
+42726-1	Birthday Pajama Party	2027	Friends	313	3
+42728-1	Heartlake City Art & Design School	2027	Friends	711	3
 4274-1	Freestyle Playdesk	1998	Freestyle	508	2
 4274258-1	Vintage Pen (Yellow)	2005	Gear / Stationery and Office Supplies	12	0
 4274259-1	Vintage Pen (Red)	2005	Gear / Stationery and Office Supplies	13	0
@@ -7637,6 +7742,7 @@ code	nom	annee	theme	pieces	figurines
 4293-1	Classic Value Pack	1999	Universal Building Set / Classic Basic	817	0
 4293136-1	Dino Attack Parachute	2006	Dino Attack / Dino 2010	4	1
 4294-1	Helicopter ANA Promotional Set	2002	Promotional / Airlines	16	0
+4294196-1	Photo Frame Fire Fighter	2006	Gear	52	1
 4296-1	Green Strata	2004	Duplo / Basic Set	260	0
 4296983-1	Dino 2010 Parachute	2006	Dino Attack / Dino 2010	4	1
 4297-1	Lightning Streak	2002	Racers	20	1
@@ -7655,7 +7761,7 @@ code	nom	annee	theme	pieces	figurines
 43015-1	Lionel Messi – Football Legend	2026	Editions	958	0
 43016-1	Cristiano Ronaldo – Football Legend	2026	Editions	854	0
 43017-1	McLaren Mastercard F1 Team Oscar Piastri Helmet	2026	Editions	793	1
-43018-1	Lionel Messi – Celebration	2026	Editions	1428	0
+43018-1	Lionel Messi – Celebration	2026	Editions	1431	0
 43019-1	Football	2026	Editions	1498	0
 43020-1	FIFA World Cup Official Trophy	2026	Editions	2842	1
 43021-1	Nike Dunk Trickshot	2025	Nike	454	1
@@ -7671,8 +7777,10 @@ code	nom	annee	theme	pieces	figurines
 43031-1	Olivia Rodrigo’s Dual Guitar	2026	Editions	1228	2
 43032-1	FIFA World Cup 2026 Official Emblem	2026	Editions	298	0
 43033-1	2026 U.S. Soccer National Team Jersey	2026	Editions	167	2
+43036-1	Lamine Yamal – Football Highlights	2027	Editions	430	0
 4304-1	Chopper Cop	1998	Town / Town Jr.	24	1
 4305-1	Xcyber	1997	Space / UFO	36	1
+43057-1	F1 Race Week Calendar 2027	2027	Editions	1006	0
 4306-1	Rings	1980	Scala	15	0
 4307-1	Rings	1980	Scala	15	0
 4308-1	Racing Car	2004	Racers	28	0
@@ -7850,6 +7958,15 @@ code	nom	annee	theme	pieces	figurines
 43305-1	Piglet's Birthday Fun	2026	Disney	544	1
 43306-1	Lotso	2026	Disney / Toy Story	570	0
 43307-1	Alien with Pizza Planet Rocket Ride	2026	Disney / Toy Story	714	0
+43308-1	Twirling Elsa & Snowgies	2027	Disney / Frozen	99	3
+43309-1	Twirling Olaf & Bruni	2027	Disney / Frozen	98	1
+43310-1	Aurora's Mini Castle	2027	Disney / Disney Princess	132	0
+43311-1	Jasmine's Mini Palace	2027	Disney / Disney Princess	116	0
+43313-1	Ariel's Magical Underwater Palace	2027	Disney / Disney Princess	117	0
+43314-1	Cats and Dogs Magical Castle Fun	2027	Disney / Disney Princess	283	0
+43315-1	Elsa and The Nokk's Adventure	2027	Disney / Frozen	97	0
+43324-1	Lady and the Tramp	2027	Disney	1044	0
+43340-1	Sulley, Mike & Boo	2027	Disney	1052	0
 4335-1	Black Robots Pod	2004	Creator / X-Pod	50	0
 4336-1	Picture Frame and Mirror	1980	Scala	48	0
 4337-1	Dragon Pod	2005	Creator / X-Pod	52	0
@@ -8734,6 +8851,7 @@ code	nom	annee	theme	pieces	figurines
 5002212-1	Chewbacca Buildable Watch with Toy	2013	Gear / Clocks and Watches	31	1
 5002506-1	Minifigures: Character Encyclopedia	2013	Books / Non-fiction Books	6	1
 5002773-1	Legends of Chima: Brickmaster: The Quest for CHI	2013	Books / Activity Books with LEGO Parts	187	2
+50028-1	Year of the Goat	2026	Seasonal / Chinese (Lunar) New Year	167	0
 5002812-1	Classic Spaceman Minifigure	2014	Space	18	2
 5002813-1	Train Ornament	2014	Seasonal / Christmas / Creator	26	0
 5002887-3	The LEGO Book - New Edition	2018	Books / Non-fiction Books	1	0
@@ -8741,6 +8859,7 @@ code	nom	annee	theme	pieces	figurines
 5002888-3	LEGO Minifigure Year by Year: A Visual History (Lennox Version)	2013	Books / Non-fiction Books	12	3
 5002889-1	DC Universe Super Heroes: Batman Visual Dictionary	2012	Books / Non-fiction Books	4	1
 5002890-1	Friends: Brickmaster: Treasure Hunt in Heartlake City	2012	Books / Activity Books with LEGO Parts	103	2
+50029-1	Ticket Booth	2027	Icons	237	0
 5002919-1	Scenery and Dagger Trap	2015	Ninjago	25	0
 5002920-1	Accessory Pack	2015	Ninjago	27	0
 5002928-1	Party Polybag	2015	Friends	11	0
@@ -8918,6 +9037,7 @@ code	nom	annee	theme	pieces	figurines
 5003482-1	WeDo Homeschool STEM Pack	2014	Educational and Dacta / Mindstorms / WeDo	1	0
 5003486-1	Early Simple Machines III Pack	2014	Educational and Dacta / Duplo and Explore	1	0
 5003488-1	EV3 Space Challenge and Activity Pack	2014	Educational and Dacta / Mindstorms	1	0
+50038-1	Parakeets on Floral Branch	2027	Creator	409	0
 5004-1	Keys for Windup Motor	1987	Service Packs	2	0
 5004059-1	Energy Parts Pack	2014	Educational and Dacta / Technic	46	0
 5004076-1	Minifigure Gift Set (Target Exclusive)	2014	Collectible Minifigures	30	4
@@ -9013,7 +9133,7 @@ code	nom	annee	theme	pieces	figurines
 5005209-1	Minifigure Display Case (The LEGO Batman Movie)	2017	Gear / Storage	16	0
 5005212-1	Darth Vader and Boba Fett Buildable Watch with Toy	2017	Gear / Clocks and Watches	40	2
 5005230-1	Zane's Kendo Training Pod	2018	Ninjago	28	1
-5005231-1	Training Kit	2018	Ninjago	22	0
+5005231-1	Training Kit	2018	Ninjago	25	0
 5005233-1	Hamleys Royal Guard	2017	Collectible Minifigures	5	1
 5005236-1	Friends Clubhouse	2018	Friends	29	1
 5005237-1	Friendship Rings	2018	Friends	31	0
@@ -9276,15 +9396,17 @@ code	nom	annee	theme	pieces	figurines
 5010106-1	Shelf (All Colors)	2025	Gear	3	0
 5010173-1	Happy Hummingbird	2026	Seasonal	156	0
 5010203-1	Brick Clog (All Colors)	2026	Gear / Clothing & Footwear	3	0
-5010305-1	The Mandalorian and Grogu	2026	Star Wars	140	0
+5010305-1	The Mandalorian and Grogu	2026	Star Wars	144	0
 5010321-1	Minecraft: Visual Dictionary	2025	Books / Non-fiction Books	3	1
 5010353-1	Tiny Pets: Corgi	2026	Books / Activity Books with LEGO Parts	56	0
 5010355-1	ReBuild Activity Cards: Space	2024	Gear / Tabletop Games and Puzzles	25	0
 5010356-1	ReBuild Activity Cards: Animals	2024	Gear / Tabletop Games and Puzzles	25	0
 5010357-1	ReBuild Activity Cards: Magic	2024	Gear / Tabletop Games and Puzzles	25	0
-5010358-1	ReCreate Activity Cards: Castle	2025	Gear / Tabletop Games and Puzzles	26	0
+5010358-1	ReCreate Activity Cards: Castle	2025	Gear / Tabletop Games and Puzzles	25	0
 5010359-1	ReCreate Activity Cards: Tech	2025	Gear / Tabletop Games and Puzzles	25	0
 5010388-1	Play Box	2026	Other	121	0
+5010880-1	Retro Space M-Tron	2026	Promotional	150	1
+5010930-1	Minecraft: The End Adventure: Search & Find Sticker Activity	2026	Books / Activity Books with LEGO Parts	7	1
 5011-1	9V Basic Motor	1992	Service Packs	1	0
 5011029-1	Ninjago: Destiny's Bounty Adventures	2026	Gear / Tabletop Games and Puzzles	125	4
 5011071-1	Gingerbread House	2026	Promotional	149	0
@@ -9379,6 +9501,11 @@ code	nom	annee	theme	pieces	figurines
 509-1	38 Slimbricks Assorted Sizes	1965	System / Supplemental	38	0
 5090-1	Asian Family	1995	Duplo	11	0
 5091-1	Hispanic Family	1995	Duplo	11	0
+5092-1	Sleeping Bags	1994	Service Packs	2	0
+5093-1	Battery Train with Polarity Switch	1993	Service Packs	5	0
+5094-1	Window and Shower Curtain	1994	Service Packs	3	0
+5095-1	Fence	1989	Service Packs	5	0
+5096-1	Brick 2 x 2, Millwing	1989	Service Packs	2	0
 5098-1	Toolo Screwdriver	1992	Service Packs	1	0
 5099-1	Pneumatic Valves	1997	Service Packs / Technic	1	0
 50999-1	Friendship Box	2005	Clikits	1	0
@@ -10841,9 +10968,29 @@ code	nom	annee	theme	pieces	figurines
 60510-1	City Advent Calendar 2026	2026	Seasonal / Advent / City	256	7
 60511-1	Vintage Steam Train	2026	City / Trains	579	5
 60512-1	Mountain Bike Adventure Van	2026	City / Off-Road	260	2
+60513-1	Rides - The LEGO Van	2027	City / Traffic	70	1
+60514-1	Rides - Garbage Recycling Truck	2027	City / Traffic	62	1
+60515-1	Popcorn Tuk-Tuk	2027	City / Traffic	136	0
+60516-1	Green Stunt Plane	2027	City / Airport	79	0
+60517-1	Dump Truck, Bulldozer & Cement Mixer	2027	City / Construction	107	0
+60518-1	Off-Road Truck	2027	City / Off-Road	118	0
+60519-1	Ice Cream Truck	2027	City / Traffic	215	0
 6052-1	My First Vehicle Set	2011	Duplo	90	0
+60520-1	Panda Tour Bus	2027	City / Traffic	309	0
+60521-1	Race Car vs. Speed Boat	2027	City	249	0
+60526-1	F1 Alpine & Cadillac Race Cars	2027	City / Traffic	99	0
+60527-1	F1 Pit Wall & Williams & Aston Martin F1 Race Cars	2027	City / Traffic	528	0
+60528-1	F1 Truck with RB22, VCARB & Haas F1 Race Cars	2027	City / Traffic	1276	0
 6053-1	My First LEGO Town	2011	Make & Create / Bricks & More	709	2
+60530-1	F1 Driver with Mercedes-AMG Race Car	2027	City / Traffic	86	0
+60532-1	Police Car Chase	2027	City / Police	103	0
+60533-1	Police Helicopter Prison Break	2027	City / Police	211	0
+60534-1	Police Truck & Undercover Police Car	2027	City / Police	563	0
+60535-1	Modular Police Station with Police Car	2027	City	1124	0
+60536-1	High Speed Electric Passenger Train	2027	City / Trains	1204	0
+60539-1	Interstellar Space Shuttle	2027	City / Space	263	0
 6054-1	Forestmen's Hideout	1988	Castle / Forestmen	202	2
+60541-1	Fire, Police & Construction Parade Truck	2027	City / Traffic	274	0
 6055-1	Prisoner Convoy	1985	Castle / Lion Knights	116	4
 6056-1	Dragon Wagon	1993	Castle / Dragon Knights	109	2
 6057-1	Sea Serpent	1992	Castle / Black Knights	128	5
@@ -11300,7 +11447,7 @@ code	nom	annee	theme	pieces	figurines
 6392-1	Airport	1985	Town / Classic Town	538	8
 6392262-1	Christmas 4-in-1 Builds	2021	Seasonal / Christmas	60	0
 6393-1	Big Rig Truck Stop	1987	Town / Classic Town	635	5
-6394-1	Metro Park & Service Tower	1988	Town / Classic Town	631	6
+6394-1	Metro Park & Service Tower	1988	Town / Classic Town	628	6
 6394783-1	Lunar New Year 4-in-1 Builds	2022	Chinese Traditional Festivals	60	0
 6394850-1	Hangzhou Brand Store Opening Associate Figure	2021	LEGO Brand Store	129	0
 6394851-1	Disneytown Brand Store Opening Associate Figure	2021	LEGO Brand Store	129	0
@@ -11414,7 +11561,7 @@ code	nom	annee	theme	pieces	figurines
 6447-1	Dumper	1999	Town / City Center	48	2
 645-1	Police Helicopter	1979	Town / Classic Town	56	1
 645-2	Milk Float & Trailer	1971	Legoland / Vehicle	57	0
-6450-1	Mobile Police Truck	1986	Town / Classic Town	84	1
+6450-1	Mobile Police Truck	1986	Town / Classic Town	78	1
 6451-1	River Response	1998	Town / Res-Q	153	3
 6451545-1	Sewing Machine	2022	Promotional	41	0
 6451546-1	Thread	2022	Promotional	19	0
@@ -11487,6 +11634,7 @@ code	nom	annee	theme	pieces	figurines
 649-2	1:87 Mercedes Shell Tanker	1966	System / HO 1:87 Vehicles	2	0
 6490-1	Amazon Crossing	1997	Town / Outback	119	1
 6490363-1	By The Fireplace	2023	Seasonal / Christmas	148	1
+6490364-1	Together We Can	2023	LEGO Exclusive	2	0
 6491-1	Rocket Racer	1996	Time Cruisers	58	1
 6491111-1	Sinterklaas Carrot	2023	Seasonal / Christmas	61	0
 6491112-1	Black Cat	2023	Seasonal / Halloween	26	0
@@ -11593,6 +11741,8 @@ code	nom	annee	theme	pieces	figurines
 6532683-1	Progress Flag	2024	LEGO Brand Store	65	0
 6532688-1	Cataclaws	2024	Seasonal / Christmas	54	0
 6532689-1	Micro Train	2024	Promotional / Bricktober	36	0
+6532690-1	Reindeer	2024	Promotional	24	0
+6532691-1	Gingerbread House	2024	Promotional	35	0
 6532695-1	Tree	2024	Animal Crossing	50	0
 6533-1	Police 4x4	1992	Town / Classic Town	62	1
 6534-1	Beach Bandit	1992	Town / Classic Town	44	1
@@ -11636,7 +11786,7 @@ code	nom	annee	theme	pieces	figurines
 6550806-1	Gingerbread Lane	2024	Seasonal / Christmas	150	2
 6550957-1	LUCCA Comics & Games Tile	2024	Promotional	1	0
 6551-1	Checkered Flag 500	1992	Town / Classic Town	193	6
-6551694-1	LEGO Masters Torso - Black and White	2025	Promotional	1	0
+6551694-1	LEGO Masters Minifig	2025	Promotional	3	1
 6552-1	Rocky River Retreat	1993	Town / Classic Town	241	2
 6553-1	Crisis News Crew	1997	Town / Outback	136	3
 65535-1	X-Pod Play Off Game Pack	2004	Creator / X-Pod	2	0
@@ -11768,6 +11918,7 @@ code	nom	annee	theme	pieces	figurines
 6585063-1	Hangzhou Grand Opening	2025	LEGO Brand Store	146	3
 6585064-1	Disneyland Paris Grand Opening	2025	LEGO Brand Store	146	3
 6586-1	Polar Scout	2000	Town / Arctic	56	1
+6586965-1	Play Day 2025 - Duck Marionette	2025	LEGO Exclusive	89	0
 6586973-1	I [Heart] LEGO Store Kraków Tile	2025	LEGO Brand Store	1	0
 6586975-1	Riyadh Grand Opening	2025	LEGO Brand Store	158	3
 6586987-1	Kraków Grand Opening	2025	LEGO Brand Store	158	3
@@ -11826,12 +11977,14 @@ code	nom	annee	theme	pieces	figurines
 6605793-1	Gold Standard Holiday Train	2025	LEGO Brand Store	43	0
 6606-1	Road Repair Set	1983	Town / Classic Town	26	1
 6606280-1	Building our Singapore Together	2025	Promotional	3	1
+6606295-1	Holiday Train	2025	Seasonal / Christmas	131	0
 6607-1	Service Truck	1982	Town / Classic Town	25	1
 6608-1	Tractor	1982	Town / Classic Town	21	1
 6608666-1	Giraffe Playtime	2025	Promotional / Bricktober	108	0
 6609-1	Race Car	1980	Town / Classic Town	17	1
 661-1	Spirit of St. Louis	1976	Legoland / Airport	50	0
 6610-1	Shell Petrol Pumps	1981	Town / Classic Town	29	1
+6610129-1	Penguin Holiday	2025	Seasonal / Christmas	25	0
 6610131-1	Toy Soldier	2025	Seasonal / Christmas	22	0
 6611-1	Fire Chief's Car	1981	Town / Classic Town	20	1
 6611591-1	Cresent Moon	2026	LEGO Brand Store	37	0
@@ -11927,7 +12080,7 @@ code	nom	annee	theme	pieces	figurines
 6626047-1	Landspeeder	2026	Star Wars	55	0
 6626049-1	N-1 Starfighter	2026	Star Wars	43	0
 6626051-1	Bantha	2026	Promotional	64	0
-6626053-1	Lightsaber	2026	Star Wars	43	0
+6626053-1	Lightsaber	2026	Star Wars	44	0
 6626055-1	Monster Truck	2026	LEGO Brand Store	49	0
 6626057-1	Bush Plane	2026	City	43	0
 6626060-1	Sports Car	2026	Promotional	49	0
@@ -12023,6 +12176,7 @@ code	nom	annee	theme	pieces	figurines
 6663053-1	Siege Tower	2026	The Hobbit and Lord of the Rings	111	0
 6664-1	Chopper Cops	1993	Town / Classic Town	71	2
 66642-1	Ultimate Designer Kit	2020	DOTS	2	0
+6664297-1	Japan Anniversary Minifigure	2026	LEGO Brand Store	8	2
 66648-1	Swing Ride	2020	Promotional / Bricktober	106	0
 66649-1	Carousel	2020	Promotional / Bricktober	109	0
 6665-1	River Runners	1994	Town / Classic Town	77	3
@@ -12035,7 +12189,7 @@ code	nom	annee	theme	pieces	figurines
 66684-1	Vehicles Gift Set	2021	City	5	0
 6668941-1	Trophy	2026	Pokémon	41	0
 6669-1	Diesel Daredevil	1991	Town / Classic Town	90	1
-6669168-1	Sports Car	2026	LEGO Brand Store	54	0
+6669168-1	Race Car	2026	LEGO Brand Store	54	0
 667-1	1:87 VW 1500	1964	System / HO 1:87 Vehicles	1	0
 6670-1	Rescue Rig	1993	Town / Classic Town	114	1
 6670124-1	Giraffe Surprise	2026	Promotional / Bricktober	101	0
@@ -12045,12 +12199,18 @@ code	nom	annee	theme	pieces	figurines
 6670926-1	I [Heart] LEGO Store Promenade Temecula Tile	2026	LEGO Brand Store	1	0
 6670939-1	Macy's Parade 100 Santa Soars	2026	Seasonal / Christmas	145	1
 6671-1	Utility Repair Lift	1989	Town / Classic Town	107	1
+6671007-1	I [Heart] LEGO Store Praha Centrum Tile	2026	LEGO Brand Store	1	0
+6671145-1	Mini Santa's Workshop	2026	Seasonal / Christmas	134	2
 6672-1	Safari Off-Road Vehicle	1990	Town / Classic Town	67	2
 6673-1	Solo Trainer	1990	Town / Classic Town	74	1
 6674-1	Crane Truck	1988	Town / Classic Town	94	1
 6674871-1	Tall Ship	2026	LEGO Brand Store	45	0
 6675-1	Road & Trail 4x4	1988	Town / Classic Town	81	1
+6675220-1	Tropical Parrot	2027	Promotional	41	0
+6675223-1	Princess Peach’s Castle	2026	Promotional	55	0
 6675226-1	Father's Day Frame	2027	Promotional	27	0
+6675229-1	Ferrari F80	2027	Promotional	50	0
+6675833-1	I [Heart] LEGO Store Fritz Farm Tile	2026	LEGO Brand Store	1	0
 6675835-1	I [Heart] LEGO Store Norwich Tile	2026	LEGO Brand Store	1	0
 6675836-1	I [Heart] LEGO Store Lakeside Tile	2026	LEGO Brand Store	1	0
 6675837-1	Witch's Flight	2026	Promotional	153	0
@@ -12065,10 +12225,12 @@ code	nom	annee	theme	pieces	figurines
 6678777-1	Christmas Sticker Sheet	2026	Gear / Seasonal	1	0
 6679-1	Dark Shark	1991	Town / Classic Town	83	2
 6679-2	Exxon Tow Truck	1980	Town / Classic Town	79	1
+6679942-1	Santa	2026	Promotional	29	0
 668-1	1:87 Ford Taunus 17M	1964	System / HO 1:87 Vehicles	1	0
 6680-1	Ambulance	1981	Town / Classic Town	63	2
 66802-1	Ultimate Formula 1 Collector's Pack	2025	Speed Champions	1	0
 6680477-1	Soap Box Racer	2026	Promotional	38	1
+6680479-1	Dreidal	2026	Promotional	44	0
 6680480-1	Jolly Roger Mosaic	2026	One Piece	52	0
 6680481-1	Baroque Works Mosaic	2026	One Piece	89	0
 6681-1	Police Van	1981	Town / Classic Town	81	1
@@ -12077,6 +12239,7 @@ code	nom	annee	theme	pieces	figurines
 6683-1	Burger Stand	1983	Town / Classic Town	69	2
 6684-1	Police Patrol Squad	1984	Town / Classic Town	81	2
 6685-1	Fire Copter 1	1982	Town / Classic Town	99	1
+6685803-1	Ugly Sweater	2026	Promotional	70	0
 6686-1	Backhoe	1984	Town / Classic Town	89	1
 6687-1	Turbo Prop I	1987	Town / Classic Town	78	2
 6687605-1	Praha Tram	2026	Promotional	50	0
@@ -12091,12 +12254,24 @@ code	nom	annee	theme	pieces	figurines
 6695501-1	Giftbox	2026	Promotional	46	0
 6696-1	Exxon Fuel Tanker	1984	Town / Classic Town	107	1
 6697-1	Rescue-I Helicopter	1985	Town / Classic Town	85	2
+6697005-1	I [Heart] LEGO Store Osaka Lucua South Tile	2026	LEGO Brand Store	1	0
 6698-1	RV with Speedboat	1986	Town / Classic Town	129	1
 6699-1	Cycle Fix-It Shop	1987	Town / Classic Town	81	2
 670-1	Mobile Crane	1978	Town / Classic Town	56	1
 670-3	1:87 Jaguar E-Type with Garage	1964	System / HO 1:87 Vehicles	3	0
+67001-1	Spider-Man vs. Demogoblin	2027	Super Heroes Marvel / Spider-Man	82	0
+67002-1	Scarlet Spider Mech vs. Lasher	2027	Super Heroes Marvel / Spider-Man	146	0
+67003-1	Mech Battle: Doctor Doom vs. Thor	2027	Super Heroes Marvel / Avengers	237	0
+67004-1	Epic Battle: Spider-Man vs Green Goblin	2027	Super Heroes Marvel / Spider-Man	242	0
+67005-1	Marvel What if...? Doctor Strange Supreme	2027	Super Heroes Marvel	814	0
+67006-1	The Marvel Skyline	2027	Super Heroes Marvel	1261	0
+67008-1	Batman Returns Batmobile & Duck	2027	Super Heroes DC / Batman	672	0
+67009-1	Arkham Batman Batmobile	2027	Super Heroes DC / Batman	317	0
 6701-1	Minifig Pack	1983	Space / Supplemental	36	6
+67012-1	The Joker Wall Art Comic Cover	2027	Super Heroes DC / Batman	1849	0
 6702-1	Minifig Pack	1986	Space / Supplemental	43	6
+67022-1	Spider-Man 3 Logo: 2in1	2027	Super Heroes Marvel / Spider-Man	496	0
+67023-1	Marvel Rivals: Jeff the Land Shark	2027	Super Heroes Marvel	495	0
 6703-1	Space Mini-Figures	1988	Space / Supplemental	42	6
 6704-1	Minifig Pack	1991	Space / Supplemental	44	6
 6705-1	Space Explorers	1994	Space / Supplemental	40	5
@@ -13546,18 +13721,18 @@ code	nom	annee	theme	pieces	figurines
 71048-7	Longboarder	2025	Collectible Minifigures / Series 27 Minifigures	9	1
 71048-8	Bogeyman	2025	Collectible Minifigures / Series 27 Minifigures	9	1
 71048-9	Cupid	2025	Collectible Minifigures / Series 27 Minifigures	9	1
-71049-1	RB20	2025	Collectible Minifigures / Formula 1	29	0
-71049-10	Haas	2025	Collectible Minifigures / Formula 1	29	0
-71049-11	F1 ACADEMY	2025	Collectible Minifigures / Formula 1	29	0
-71049-12	F1 Car	2025	Collectible Minifigures / Formula 1	29	0
-71049-2	Mercedes-AMG	2025	Collectible Minifigures / Formula 1	29	0
-71049-3	Ferrari	2025	Collectible Minifigures / Formula 1	29	0
-71049-4	McLaren	2025	Collectible Minifigures / Formula 1	29	0
-71049-5	Aston Martin	2025	Collectible Minifigures / Formula 1	29	0
-71049-6	Alpine	2025	Collectible Minifigures / Formula 1	29	0
-71049-7	Williams	2025	Collectible Minifigures / Formula 1	29	0
-71049-8	VCARB	2025	Collectible Minifigures / Formula 1	29	0
-71049-9	Sauber	2025	Collectible Minifigures / Formula 1	29	0
+71049-1	RB20	2025	Collectible Minifigures / Formula 1 Series 1	29	0
+71049-10	Haas	2025	Collectible Minifigures / Formula 1 Series 1	29	0
+71049-11	F1 ACADEMY	2025	Collectible Minifigures / Formula 1 Series 1	29	0
+71049-12	F1 Car	2025	Collectible Minifigures / Formula 1 Series 1	29	0
+71049-2	Mercedes-AMG	2025	Collectible Minifigures / Formula 1 Series 1	29	0
+71049-3	Ferrari	2025	Collectible Minifigures / Formula 1 Series 1	29	0
+71049-4	McLaren	2025	Collectible Minifigures / Formula 1 Series 1	29	0
+71049-5	Aston Martin	2025	Collectible Minifigures / Formula 1 Series 1	29	0
+71049-6	Alpine	2025	Collectible Minifigures / Formula 1 Series 1	29	0
+71049-7	Williams	2025	Collectible Minifigures / Formula 1 Series 1	29	0
+71049-8	VCARB	2025	Collectible Minifigures / Formula 1 Series 1	29	0
+71049-9	Sauber	2025	Collectible Minifigures / Formula 1 Series 1	29	0
 71050-1	Miles Morales / Spider-Man	2025	Collectible Minifigures / Spider-Man - Across the Spider-Verse	7	1
 71050-10	Peter B. Parker / Spider-Man & May 'Mayday' Parker	2025	Collectible Minifigures / Spider-Man - Across the Spider-Verse	8	2
 71050-11	Patrick O'Hara / Web-Slinger	2025	Collectible Minifigures / Spider-Man - Across the Spider-Verse	9	1
@@ -13606,6 +13781,18 @@ code	nom	annee	theme	pieces	figurines
 71053-7	Merlin	2026	Collectible Minifigures / Shrek	8	1
 71053-8	Pinocchio	2026	Collectible Minifigures / Shrek	5	1
 71053-9	Big Bad Wolf	2026	Collectible Minifigures / Shrek	5	1
+71054-1	Spring Elf	2027	Collectible Minifigures / Series 30 Minifigures	7	1
+71054-10	Teddy Bear Fan	2027	Collectible Minifigures / Series 30 Minifigures	9	2
+71054-11	Dog Agility Trainer	2027	Collectible Minifigures / Series 30 Minifigures	10	1
+71054-12	Gameshow Host	2027	Collectible Minifigures / Series 30 Minifigures	7	1
+71054-2	Florist	2027	Collectible Minifigures / Series 30 Minifigures	11	1
+71054-3	Champion Knight	2027	Collectible Minifigures / Series 30 Minifigures	10	1
+71054-4	Spa Customer	2027	Collectible Minifigures / Series 30 Minifigures	9	1
+71054-5	Cyber Samurai	2027	Collectible Minifigures / Series 30 Minifigures	7	1
+71054-6	Neo Drifter	2027	Collectible Minifigures / Series 30 Minifigures	8	1
+71054-7	Kaiju Crab Monster	2027	Collectible Minifigures / Series 30 Minifigures	10	1
+71054-8	Gondola Fan	2027	Collectible Minifigures / Series 30 Minifigures	8	1
+71054-9	Treehouse Defender	2027	Collectible Minifigures / Series 30 Minifigures	8	1
 7106-1	Droid Escape	2001	Star Wars	45	2
 711-1	Jeep CJ-5	1977	Legoland / Vehicle	58	0
 7110-1	Landspeeder	1999	Star Wars	49	2
@@ -14093,7 +14280,18 @@ code	nom	annee	theme	pieces	figurines
 71870-1	The Twin Titan Mechs	2026	Ninjago	1708	3
 71871-1	Battle at the Dragon's Blade	2026	Ninjago	1017	4
 71872-1	Ultra Dragon Battle	2026	Ninjago	2178	4
+71873-1	Cole vs. Evil Cole Spinner	2027	Ninjago	58	0
+71875-1	Lloyd vs. Ras Spinner Battle	2027	Ninjago	153	0
+71876-1	Kai's Red Fire Dragon	2027	Ninjago	191	0
+71877-1	Jay's Transforming Jet	2027	Ninjago	365	0
+71879-1	Zane's Transforming Mech	2027	Ninjago	493	0
 7188-1	King's Carriage Ambush	2011	Castle / Kingdoms	285	4
+71880-1	Arin's Transforming Bike	2027	Ninjago	108	0
+71881-1	Kai's Dual Pull-Back Racers	2027	Ninjago	370	0
+71882-1	Gardoz the Transforming Dragon	2027	Ninjago	757	0
+71883-1	Destiny's Bounty	2027	Ninjago	1283	0
+71888-1	Ivo's Ninja Dojo	2027	Ninjago	3495	0
+71889-1	Earth Mech Battle Unit	2027	Ninjago	733	0
 7189-1	Mill Village Raid	2011	Castle / Kingdoms	666	6
 7190-1	Millennium Falcon	2000	Star Wars	671	6
 7191-1	X-wing Fighter	2000	Star Wars / Ultimate Collector Series	1304	1
@@ -14132,13 +14330,22 @@ code	nom	annee	theme	pieces	figurines
 72045-1	Mario Kart – Shy Guy & P-Wing	2025	Super Mario	249	0
 72046-1	Game Boy	2025	Super Mario	421	0
 72050-1	Mario Kart – Luigi & Mach 8	2026	Super Mario	2234	0
-72051-1	Donkey Kong Arcade	2026	Super Mario	1367	0
+72051-1	Donkey Kong Arcade	2026	Super Mario	1371	0
+72052-1	Mario's Pipe Jump	2027	Super Mario	61	0
+72054-1	Mario Kart – Racing with Mario	2027	Super Mario	84	0
+72055-1	Mario's Beach Adventures	2027	Super Mario	196	0
+72056-1	Mario Kart – Luigi & Bowser Jr.'s Race	2027	Super Mario	104	0
+72057-1	Yoshi at Mario's House	2027	Super Mario	147	0
+72058-1	Mario Kart – Bowser's Rumbling Race	2027	Super Mario	409	0
 7206-1	Fire Helicopter	2010	City / Fire	342	3
+72060-1	Fire Mario & Bowser's Castle	2027	Super Mario	850	0
+72061-1	Fire Luigi vs. Koopa Troopa Battle	2027	Super Mario	241	0
 7207-1	Fire Boat	2010	City / Fire	308	4
 7208-1	Fire Station	2010	City / Fire	664	4
 7209-1	Pteranodon	2004	Creator / Designer Sets	28	0
 721-1	Steam Locomotive	1969	Train / 12V	115	0
 7210-1	Apatosaurus	2004	Creator / Designer Sets	33	0
+72118-1	All-in-One Activator (with SMART Brick)	2027	Other	81	0
 7212-1	Sky Squad	2003	Creator / Designer Sets	129	0
 7213-1	Off-Road Fire Truck & Fireboat	2010	City / Fire	388	3
 7214-1	Sea Plane	2004	Town / World City	123	1
@@ -14330,7 +14537,7 @@ code	nom	annee	theme	pieces	figurines
 7436-1	Sporty's Jumping Gym	2003	Duplo / Little Robots	12	0
 7437-1	Gardening with Stripy	2003	Duplo / Little Robots	24	0
 7439-1	Stretchy's Junk Yard	2003	Duplo / Little Robots	39	0
-744-1	Universal Building Set	1980	Universal Building Set	553	0
+744-1	Universal Building Set	1980	Universal Building Set	555	0
 7441-1	Tiny & Friends	2003	Duplo / Little Robots	58	0
 7442-1	Tiny's Lift Cart	2004	Duplo / Little Robots	4	0
 7443-1	Stretchy's Junk Cart	2004	Duplo / Little Robots	4	0
@@ -14723,7 +14930,7 @@ code	nom	annee	theme	pieces	figurines
 75338-1	Ambush on Ferrix	2022	Star Wars	679	3
 75339-1	Death Star Trash Compactor Diorama	2022	Star Wars	802	6
 7534-1	Stylin' Citrus Jewels-n-More	2005	Clikits	67	0
-75340-1	Star Wars Advent Calendar 2022	2022	Seasonal / Advent / Star Wars	329	7
+75340-1	Star Wars Advent Calendar 2022	2022	Seasonal / Advent / Star Wars	329	8
 75341-1	Luke Skywalker's Landspeeder	2022	Star Wars / Ultimate Collector Series	1890	2
 75342-1	Republic Fighter Tank	2022	Star Wars	262	6
 75343-1	Dark Trooper Helmet	2022	Star Wars	693	0
@@ -14793,7 +15000,7 @@ code	nom	annee	theme	pieces	figurines
 75401-1	Ahsoka's Jedi Interceptor	2025	Star Wars	290	3
 75402-1	ARC-170 Starfighter	2025	Star Wars	497	4
 75403-1	Grogu with Hover Pram	2025	Star Wars	1048	1
-75404-1	Acclamator-Class Assault Ship	2025	Star Wars	450	0
+75404-1	Acclamator-Class Assault Ship	2025	Star Wars	452	0
 75405-1	Home One Starcruiser	2025	Star Wars	559	0
 75406-1	Kylo Ren's Command Shuttle	2025	Star Wars	387	0
 75407-1	Brick-Built Star Wars Logo	2025	Star Wars	700	0
@@ -14854,8 +15061,18 @@ code	nom	annee	theme	pieces	figurines
 7546-1	Tropical Breeze Jewels 'n' More	2006	Clikits	73	0
 75460-1	New Republic X-Wing Starfighter	2026	Star Wars	558	3
 75461-1	Up-Scaled Darth Vader Minifigure	2026	Star Wars	1028	0
+75463-1	Luke Skywalker's X-Wing Microfighter	2027	Star Wars	120	0
+75464-1	Anakin Skywalker's Jedi Starfighter	2027	Star Wars	160	0
+75466-1	Darth Vader 2 in 1 Wall Art	2027	Star Wars	628	0
+75467-1	A New Hope Movie Poster	2027	Star Wars	3209	0
+75470-1	Mustafar Duel	2027	Star Wars	372	0
+75476-1	Endor Battle Pack	2027	Star Wars	168	0
+75478-1	Rebel Y-Wing Starfighter	2027	Star Wars	677	0
 7548-1	Fun Flamingo Frames 'n' More	2006	Clikits	79	0
+75480-1	Duel on Bespin	2027	Star Wars	718	0
+75482-1	Up-Scaled Luke Skywalker Minifigure	2027	Star Wars	981	0
 7549-1	Totally Tropical Decor Set	2006	Clikits	132	0
+75495-1	Stormtrooper (Concept Art) Helmet	2027	Star Wars	832	0
 755-1	Left and Right Switches	1974	Train / 12V	12	0
 75512-1	Millennium Falcon Cockpit	2018	Star Wars	203	2
 75522-1	Mini Droid Commander	2019	Star Wars	62	3
@@ -15406,7 +15623,7 @@ code	nom	annee	theme	pieces	figurines
 76338-1	Mech Battle: Spider-Man vs. Doc Ock	2026	Super Heroes Marvel / Spider-Man	315	3
 76339-1	The Fantastic Four H.E.R.B.I.E.	2026	Super Heroes Marvel	747	0
 7634-1	Tractor	2009	City / Farm	78	1
-76340-1	Super Heroes Marvel Advent Calendar 2026	2026	Seasonal / Advent / Marvel	316	7
+76340-1	Super Heroes Marvel Advent Calendar 2026	2026	Seasonal / Advent / Marvel	317	7
 76341-1	Ravager Jumpsuit Groot	2026	Super Heroes Marvel / The Infinity Saga	604	0
 76342-1	Spider-Man vs. Mysterio: The Daily Bugle	2026	Super Heroes Marvel / Spider-Man	789	7
 76343-1	Epic Battle: Hulkbuster vs. The Hulk	2026	Super Heroes Marvel / The Infinity Saga	413	2
@@ -15525,7 +15742,12 @@ code	nom	annee	theme	pieces	figurines
 76476-1	The Ministry of Magic – Collectors' Edition	2026	Harry Potter	3492	15
 76477-1	Norbert: Hagrid's Baby Dragon	2026	Harry Potter	483	0
 76478-1	Book Nook: Dumbledore's Office	2026	Harry Potter	1182	2
+76479-1	Harry Meets Dobby	2027	Harry Potter	101	0
 7648-1	MT-21 Mobile Mining Unit	2008	Space / Mars Mission	130	2
+76481-1	Privet Drive	2027	Harry Potter	545	0
+76482-1	Gryffindor Common Room	2027	Harry Potter	735	0
+76483-1	First Year at Hogwarts Castle	2027	Harry Potter	768	0
+76487-1	Hogwarts Express & Platform 9¾	2027	Harry Potter	771	0
 7649-1	MT-201 Ultra-Drill Walker	2008	Space / Mars Mission	759	3
 7654-1	Droids Battle Pack	2007	Star Wars	102	7
 7655-1	Clone Troopers Battle Pack	2007	Star Wars	58	4
@@ -15704,6 +15926,8 @@ code	nom	annee	theme	pieces	figurines
 77080-1	Supply Drop	2026	Fortnite	314	3
 77081-1	KIT	2026	Fortnite	1230	1
 77082-1	Rave Cave	2026	Fortnite	1963	7
+77084-1	P-1000	2027	Fortnite	1103	0
+77088-1	Guaco's Tacos	2027	Fortnite	193	0
 7709-1	Sentai Fortress	2006	Exo-Force	1458	8
 77092-1	Great Deku Tree 2-in-1	2024	The Legend of Zelda	2500	4
 77093-1	Ocarina of Time – The Final Battle	2026	The Legend of Zelda	1003	3
@@ -15758,6 +15982,7 @@ code	nom	annee	theme	pieces	figurines
 77264-1	Jaguar Project 7 & Land Rover Defender	2026	Speed Champions	747	2
 7727-1	Freight Steam Train	1983	Train / 12V	570	2
 7728-1	Jet Pack	2008	Space / Mars Mission	25	1
+77280-1	Lamborghini Fenomeno Super Sports Car	2027	Speed Champions	280	0
 7729-1	Alien Flyer	2008	Space / Mars Mission	19	1
 7730-1	Electric Goods Train	1980	Train / 12V	520	2
 7731-1	Mail Van	2008	City / Traffic	66	1
@@ -15829,7 +16054,7 @@ code	nom	annee	theme	pieces	figurines
 77981-1	Velociraptor, Stegosaurus & Pteranodon Rescue	2026	Jurassic World	171	2
 77982-1	Spinosaurus Dinosaur Escape	2026	Jurassic World	822	2
 77983-1	Mosasaurus Dinosaur Boat Attack	2026	Jurassic World	703	3
-77984-1	Jurassic Park Jeep Wrangler	2026	Jurassic World	1926	1
+77984-1	Jurassic Park Jeep Wrangler	2026	Jurassic World	1924	1
 77985-1	Dinosaur Fossils: Triceratops	2026	Jurassic World	1154	1
 7799-1	Cargo Chopper	2008	Creator	40	0
 780-1	Road Construction Set	1976	Legoland / Construction	159	0
@@ -15938,7 +16163,7 @@ code	nom	annee	theme	pieces	figurines
 79007-1	Battle at the Black Gate	2013	The Hobbit and Lord of the Rings / The Lord of the Rings	656	5
 79008-1	Pirate Ship Ambush	2013	The Hobbit and Lord of the Rings / The Lord of the Rings	757	9
 7901-1	Airplane Mechanic	2006	City / Airport	31	1
-79010-1	The Goblin King Battle	2012	The Hobbit and Lord of the Rings / The Hobbit	840	8
+79010-1	The Goblin King Battle	2012	The Hobbit and Lord of the Rings / The Hobbit	841	8
 79011-1	Dol Guldur Ambush	2013	The Hobbit and Lord of the Rings / The Hobbit	217	3
 79012-1	Mirkwood Elf Army	2013	The Hobbit and Lord of the Rings / The Hobbit	276	6
 79013-1	Lake-town Chase	2013	The Hobbit and Lord of the Rings / The Hobbit	470	5
@@ -16154,6 +16379,8 @@ code	nom	annee	theme	pieces	figurines
 8012-1	Super Battle Droid	2002	Technic / Star Wars	378	0
 80120-1	Prosperity Carp Leaping	2026	Chinese Traditional Festivals	736	0
 80121-1	Ancient Moon-Gazing Inn	2026	Chinese Traditional Festivals	1530	9
+80122-1	Auspicious Pixiu Under Fortune Tree	2026	Chinese Traditional Festivals	879	0
+80123-1	Spring Festival Voyage	2026	Chinese Traditional Festivals	1529	7
 8014-1	Clone Walker Battle Pack	2009	Star Wars	80	4
 8015-1	Assassin Droids Battle Pack	2009	Star Wars	94	5
 8016-1	Hyena Droid Bomber	2009	Star Wars	236	3
@@ -16666,7 +16893,7 @@ code	nom	annee	theme	pieces	figurines
 850682-1	Bilbo Baggins Magnet	2013	Gear / Magnets	5	1
 850686-1	Notebook with Studs	2013	Gear / Stationery and Office Supplies	83	0
 8507-1	Electro / Energy Slizer	1999	Technic / Throwbot Slizer	37	0
-850702-1	Classic Picture Frame	2013	Other	53	1
+850702-1	Classic Picture Frame	2013	Other	55	1
 850751-1	Orlando Picture Frame	2013	Legoland Parks	102	0
 850752-1	Paris Key Chain	2013	Gear / Key Chain	3	0
 850760-1	I [Heart] Paris Magnet [Male]	2013	Gear / Magnets	6	1
@@ -17835,7 +18062,7 @@ code	nom	annee	theme	pieces	figurines
 9091-1	Playhouse Set	2010	Educational and Dacta / Duplo and Explore	125	0
 9092-1	Crazy Demon	2012	Racers	86	1
 9093-1	Bone Cruncher	2012	Racers	87	1
-9094-1	Star Striker	2012	Racers	89	1
+9094-1	Star Striker	2012	Racers	88	1
 9095-1	Nitro Predator	2012	Racers	87	1
 910-1	Universal Building Set	1976	Universal Building Set	318	3
 910001-1	Castle in the Forest	2021	BrickLink Designer Program	1954	6
@@ -17858,7 +18085,7 @@ code	nom	annee	theme	pieces	figurines
 910031-1	General Store	2024	BrickLink Designer Program	1906	5
 910032-1	Parisian Street	2024	BrickLink Designer Program	3532	7
 910033-1	Old Train Engine Shed	2024	BrickLink Designer Program	2339	6
-910034-1	Brick Cross	2024	BrickLink Designer Program	3050	8
+910034-1	Brick Cross	2024	BrickLink Designer Program	3049	8
 910035-1	Logging Railway	2024	BrickLink Designer Program	2731	3
 910036-1	Ocean House	2024	BrickLink Designer Program	2208	4
 910037-1	Mushroom House	2024	BrickLink Designer Program	964	3
@@ -17883,7 +18110,7 @@ code	nom	annee	theme	pieces	figurines
 910056-1	Off-Road Adventure	2026	BrickLink Designer Program	978	3
 910057-1	Outlaw Forest Den	2026	BrickLink Designer Program	2623	10
 910058-1	Sequoia Tree Trail	2026	BrickLink Designer Program	3187	10
-910059-1	Privateer Frigate Fortuna	2026	BrickLink Designer Program	4086	20
+910059-1	Privateer Frigate Fortuna	2026	BrickLink Designer Program	4092	20
 910060-1	Sushi Restaurant	2026	BrickLink Designer Program	3604	15
 910061-1	Antique Collection	2026	BrickLink Designer Program	1504	5
 910062-1	Alchemist's Shop	2026	BrickLink Designer Program	2319	9
@@ -18872,6 +19099,10 @@ code	nom	annee	theme	pieces	figurines
 9781837252152-1	Ninjago: Dragons Rising: Cole's Mech Mission	2026	Books / Activity Books with LEGO Parts	30	1
 9781837252169-1	Star Wars: The Dark Lord	2026	Books / Activity Books with LEGO Parts	7	1
 9781837252176-1	Harry Potter: Magical Lessons	2026	Books / Activity Books with LEGO Parts	17	1
+9781837252367-1	North Pole Adventures	2026	Books / Activity Books with LEGO Parts	16	2
+9781837252510-1	Marvel Super Heroes: Iron-Man: Hero in Action	2026	Books / Activity Books with LEGO Parts	5	1
+9781837252718-1	Harry Potter: Journey to Hogwarts	2027	Books / Activity Books with LEGO Parts	25	1
+9781837252770-1	Minecraft: Mob House Mission: Search & Find Sticker Activity	2027	Books / Activity Books with LEGO Parts	5	1
 9781838526771-1	Star Wars: Official Annual 2020	2019	Books / Activity Books with LEGO Parts	5	1
 9781912564644-1	City: Join the Police	2018	Books / Activity Books with LEGO Parts	10	1
 9781912564972-1	Ninjago: Annual 2019	2018	Books / Activity Books with LEGO Parts	16	1
@@ -18988,10 +19219,11 @@ code	nom	annee	theme	pieces	figurines
 9788325347192-1	Star Wars: W służbie Imperium	2025	Books / Activity Books with LEGO Parts	5	1
 9788325347208-1	Harry Potter: Playtime Companions	2025	Books / Activity Books with LEGO Parts	7	1
 9788325347215-1	Ninjago: Dragons Rising: The Heat is On	2025	Books / Activity Books with LEGO Parts	10	1
-9788325348380-1	Ninjago: Dragons Rising: Time to Play	2025	Books / Activity Books with LEGO Parts	16	1
+9788325348380-1	Ninjago: Dragons Rising: Time to Play	2025	Books / Activity Books with LEGO Parts	8	1
 9788325348397-1	Harry Potter: Time to Play!	2025	Books / Activity Books with LEGO Parts	8	1
-9788325348403-1	DC Comics Super Heroes: Time to Play	2025	Books / Activity Books with LEGO Parts	5	1
+9788325348403-1	DC Comics Super Heroes: Time to Play	2025	Books / Activity Books with LEGO Parts	9	1
 9788325348410-1	Friends: Time to Play	2025	Books / Activity Books with LEGO Parts	6	1
+9788325348427-1	Jurassic World: Time to Play	2025	Books / Activity Books with LEGO Parts	7	1
 9788325348434-1	DREAMZzz: Time to Play	2025	Books / Activity Books with LEGO Parts	11	1
 9788325348441-1	City: Time to Play	2025	Books / Activity Books with LEGO Parts	6	1
 9788325349042-1	Falcon: Droga do Kapitana Ameryki	2026	Books / Activity Books with LEGO Parts	32	1
@@ -19011,7 +19243,6 @@ code	nom	annee	theme	pieces	figurines
 9797-2	Mindstorms Education NXT Base Set	2013	Educational and Dacta / Mindstorms / NXT	491	0
 979760-1	Mars Exploration	2003	Educational and Dacta / Mindstorms	810	0
 9798-1	NXT Rechargeable Battery	2006	Mindstorms / NXT	1	0
-9798217121762-1	Minecraft: The End Adventure: Search & Find Sticker Activity	2026	Books / Activity Books with LEGO Parts	7	1
 9798217311316-1	Marvel: Read. Build. Create. (2026 Edition)	2026	Books / Non-fiction Books	5	1
 9798217311330-1	Star Wars: Read. Build. Create. (2026 Edition)	2026	Books / Non-fiction Books	8	2
 9798217311361-1	Harry Potter: Read. Build. Create. (2026 Edition)	2026	Books / Non-fiction Books	6	1
@@ -19173,6 +19404,7 @@ code	nom	annee	theme	pieces	figurines
 ACP6001-1	City: ReCreate Activity Cards: No Limits	2025	Gear / Tabletop Games and Puzzles	25	0
 ACP6605-1	ReCreate Activity Cards: Ocean	2025	Gear / Tabletop Games and Puzzles	25	0
 ACP6606-1	ReCreate Activity Cards: Summer	2025	Gear / Tabletop Games and Puzzles	25	0
+ACP6614S1-1	ReCreate Activity Cards Build it! Off We Go	2026	Gear / Tabletop Games and Puzzles	25	0
 ALM6150-1	Friends: Heartlake Adventures	2024	Books / Activity Books with LEGO Parts	6	1
 ALPHARETTA-1	LEGO Store Grand Opening Exclusive Set, North Point Mall, Alpharetta, GA	2012	LEGO Brand Store	15	3
 AMFLAG-1	American Flag with Sticker For Stars	2002	Seasonal	63	0
@@ -19221,6 +19453,8 @@ BORDEAUX-1	Grand Opening of the LEGO Store in Bordeaux	2016	LEGO Brand Store	12	
 BOWDOIN-1	Bowdoin Polar Bear	2013	Promotional	36	0
 BRAINTREE-1	LEGO Store Grand Opening Exclusive Commemorative Set, South Shore Plaza, Braintree, MA	2008	LEGO Brand Store	58	0
 BRANDENBURGTOR-1	Brandenburg Tor	2024	LEGO Brand Store	34	0
+BRICKCON-1	Pokéball	2026	Promotional	14	0
+BRICKCON-2	Premier Ball	2026	Promotional	14	0
 BRICKSWORLD3-1	Ice Hockey - Resorts World Sentosa Grand Opening	2021	LEGO Brand Store	147	0
 BULL-1	Bull	2019	LEGO Brand Store	64	0
 BUNNY-1	Bunny	2019	Seasonal / Easter	32	0
@@ -19231,12 +19465,12 @@ Build-a-Mini-0	Build-A-Minifigure Station Exclusive Parts	2018	Other / Database 
 Build-a-Mini-2018	2018 Build-A-Minifigure Station Exclusive Parts	2018	Other / Database Sets	3	0
 Build-a-Mini-2019	2019 Build-A-Minifigure Station Exclusive Parts	2019	Other / Database Sets	34	0
 Build-a-Mini-2020	2020 Build-A-Minifigure Station Exclusive Parts	2020	Other / Database Sets	23	0
-Build-a-Mini-2021	2021 Build-A-Minifigure Station Exclusive Parts	2021	Other / Database Sets	30	0
-Build-a-Mini-2022	2022 Build-A-Minifigure Station Exclusive Parts	2022	Other / Database Sets	55	0
-Build-a-Mini-2023	2023 Build-A-Minifigure Station Exclusive Parts	2023	Other / Database Sets	42	0
+Build-a-Mini-2021	2021 Build-A-Minifigure Station Exclusive Parts	2021	Other / Database Sets	32	2
+Build-a-Mini-2022	2022 Build-A-Minifigure Station Exclusive Parts	2022	Other / Database Sets	76	9
+Build-a-Mini-2023	2023 Build-A-Minifigure Station Exclusive Parts	2023	Other / Database Sets	43	1
 Build-a-Mini-2024	2024 Build-A-Minifigure Station Exclusive Parts	2024	Other / Database Sets	52	0
-Build-a-Mini-2025	2025 Build-A-Minifigure Station Exclusive Parts	2025	Other / Database Sets	71	0
-Build-a-Mini-2026	2026 Build-A-Minifigure Station Exclusive Parts	2026	Other / Database Sets	69	0
+Build-a-Mini-2025	2025 Build-A-Minifigure Station Exclusive Parts	2025	Other / Database Sets	81	6
+Build-a-Mini-2026	2026 Build-A-Minifigure Station Exclusive Parts	2026	Other / Database Sets	159	35
 C3PO-1	C-3PO	2020	Promotional	60	0
 C8500-1	Robotops (8500 + 8501 + 8502 + 8503)	1999	Technic / Throwbot Slizer	96	0
 C8504-1	Ultrarex (8504 + 8505 + 8506 + 8507)	1999	Technic / Throwbot Slizer	88	0
@@ -19329,7 +19563,7 @@ DACHSHUND-1	Dachshund	2018	Promotional	104	0
 DALLAS-1	LEGO Store Grand Opening Exclusive Set, NorthPark Center, Dallas, TX	2009	LEGO Brand Store	92	0
 DANISHHEART-1	Danish Heart	2023	Seasonal / Christmas	16	0
 DATABASE-0	Unsorted Unused Parts Database Set	2023	Other / Database Sets	17	0
-DATABASE-1	Unused Parts Database Set - Pre-1965	1965	Other / Database Sets	201	0
+DATABASE-1	Unused Parts Database Set - Pre-1965	1965	Other / Database Sets	203	0
 DATABASE-2	Unused Parts Database Set -1966 to 200﻿0	2000	Other / Database Sets	217	0
 DATABASE-2001	2001 - Unused Parts Database Set	2001	Other / Database Sets	68	0
 DATABASE-2002	2002 - Unused Parts Database Set	2002	Other / Database Sets	29	0
@@ -19339,13 +19573,13 @@ DATABASE-2005	2005 - Unused Parts Database Set	2005	Other / Database Sets	82	0
 DATABASE-2006	2006 - Unused Parts Database Set	2006	Other / Database Sets	18	0
 DATABASE-2007	2007 - Unused Parts Database Set	2007	Other / Database Sets	22	0
 DATABASE-2008	2008 - Unused Parts Database Set	2008	Other / Database Sets	36	0
-DATABASE-2009	2009 - Unused Parts Database Set	2009	Other / Database Sets	33	0
+DATABASE-2009	2009 - Unused Parts Database Set	2009	Other / Database Sets	34	0
 DATABASE-2010	2010 - Unused Parts Database Set	2010	Other / Database Sets	45	0
 DATABASE-2011	2011 - Unused Parts Database Set	2011	Other / Database Sets	35	0
 DATABASE-2012	2012 - Unused Parts Database Set	2012	Other / Database Sets	67	0
 DATABASE-2013	2013 - Unused Parts Database Set	2013	Other / Database Sets	38	0
 DATABASE-2014	2014 - Unused Parts Database Set	2014	Other / Database Sets	31	0
-DATABASE-2015	2015 - Unused Parts Database Set	2015	Other / Database Sets	58	0
+DATABASE-2015	2015 - Unused Parts Database Set	2015	Other / Database Sets	59	0
 DATABASE-2016	2016 - Unused Parts Database Set	2016	Other / Database Sets	40	0
 DATABASE-2017	2017 - Unused Parts Database Set	2017	Other / Database Sets	45	0
 DATABASE-2018	2018 - Unused Parts Database Set	2018	Other / Database Sets	63	0
@@ -19354,9 +19588,9 @@ DATABASE-2020	2020 - Unused Parts Database Set	2020	Other / Database Sets	28	0
 DATABASE-2021	2021 - Unused Parts Database Set	2021	Other / Database Sets	38	0
 DATABASE-2022	2022 - Unused Parts Database Set	2022	Other / Database Sets	75	0
 DATABASE-2023	2023 - Unused Parts Database Set	2023	Other / Database Sets	55	0
-DATABASE-2024	2024 - Unused Parts Database Set	2024	Other / Database Sets	38	0
+DATABASE-2024	2024 - Unused Parts Database Set	2024	Other / Database Sets	39	0
 DATABASE-2025	2025 - Unused Parts Database Set	2025	Other / Database Sets	27	0
-DATABASE-2026	2026 - Unused Parts Database Set	2026	Other / Database Sets	32	0
+DATABASE-2026	2026 - Unused Parts Database Set	2026	Other / Database Sets	33	0
 DATABASE-HO-1	Database Set for 1:87 Mercedes Sport	1963	Other / Database Sets	11	0
 DATABASE-HO-2	Database Set for 1:87 VW Vans	1958	Other / Database Sets	26	0
 DATABASE-HO-3	Database Set for 1:87 VW Beetles (Short)	1958	Other / Database Sets	30	0
@@ -19426,7 +19660,7 @@ EG00013-1	Caribbean Raft	2023	Other	86	0
 EG00014-1	City Racer	2023	Other	152	0
 EG00016-1	Desert Market Stall	2023	Other	94	0
 EG00017-1	Medieval Throne	2023	Other	149	0
-EG00018-1	6 x Santa	2024	Seasonal / Christmas	18	0
+EG00018-1	6 x Santa	2024	Seasonal / Christmas	30	0
 EG00019-1	3x Harry Potter Wands	2023	Harry Potter	78	0
 EG00020-1	2K Drive Pack	2023	Other	147	0
 EG00021-1	3 x Reindeer	2024	Seasonal / Christmas	9	0
@@ -19501,6 +19735,7 @@ ELEPHANT-1	Elephant	2019	Promotional	11	0
 ELF-1	Mirkwood Elf - Desolation of Smaug Promotional	2013	The Hobbit and Lord of the Rings / The Hobbit	7	1
 ELIZABETH-1	LEGO Store Grand Opening Exclusive Set, Jersey Gardens, Elizabeth, NJ	2012	LEGO Brand Store	15	3
 ELMHURST-1	LEGO Store Grand Opening Exclusive Set, Queens Center Mall, Elmhurst, NY	2010	LEGO Brand Store	95	0
+ELVESTREEHOUSE-1	Enchanted Treehouse	2016	Elves	56	0
 EMMET-1	Emmet	2014	The LEGO Movie	5	1
 EMMETSCAR-1	Emmet's Car	2014	The LEGO Movie	40	0
 ESSEN-1	LEGO Store Grand Opening Exclusive Set, Essen	2012	LEGO Brand Store	10	0
@@ -19598,6 +19833,7 @@ KINGOFPRUSSIA-1	LEGO Store Grand Opening Exclusive Set, King of Prussia Mall, PA
 KK2VP1-1	Danju / Vladek Bonus Pack	2004	Castle / Knights Kingdom II	1	0
 KK2VP2-1	Jayko / Vladek Bonus Pack	2004	Castle / Knights Kingdom II	1	0
 KK2VP3-1	Rascus / Santis Bonus Pack	2004	Castle / Knights Kingdom II	1	0
+KLADNO2020-1	Kladno Christmas Puzzle Promotional 2020 - 20 Let V Kladně	2020	Promotional	1	0
 KNIGHTBUS-1	Knight Bus	2019	Harry Potter	36	0
 KRAATA-1	Database Set for Kraata	2003	Other / Database Sets	258	0
 KRANA-1	Database Set for Krana Masks	2002	Other / Database Sets	144	0
@@ -19618,6 +19854,7 @@ L0002206-1	Cole	2026	Ninjago	11	1
 L0002207-1	Acid Monster	2026	Ninjago	8	1
 L0002208-1	Arin	2026	Ninjago	12	1
 L0002209-1	Loyalist	2026	Ninjago	7	1
+L0002210-1	Kai	2026	Ninjago	6	1
 L0002212-1	Zane-Mech	2026	Ninjago	99	0
 L0002213-1	Kai vs. Rox	2026	Ninjago	13	2
 L0002214-1	Jay and Mutation Monster	2026	Ninjago	24	2
@@ -19633,6 +19870,7 @@ L0002225-1	Construction Worker with Roller	2026	City / Construction	34	1
 L0002226-1	Beach Quad	2026	City / Coast Guard	28	1
 L0002227-1	Firefighter with Helicopter	2026	City / Fire	28	1
 L0002228-1	Aeroplane	2026	City / Airport	30	1
+L0002229-1	Policeman and Robber	2026	City / Police	11	2
 L0002231-1	Phase 1 Clone Pilot	2025	Star Wars	5	1
 L0002232-1	Night Trooper	2026	Star Wars	5	1
 L0002233-1	Phase 2 Clone Pilot	2026	Star Wars	5	1
@@ -19645,6 +19883,8 @@ L0002239-1	Death Trooper	2026	Star Wars	5	1
 L0002240-1	332nd Clone Trooper	2026	Star Wars	1	1
 L0002241-1	K-2S0	2026	Star Wars	5	1
 L0002242-1	Crab Droid	2026	Star Wars	54	0
+L0002243-1	Sandcrawler	2026	Star Wars	74	0
+L0002244-1	Mandalorian Super Commando	2026	Star Wars	8	1
 L0002245-1	Jango Fett	2026	Star Wars	8	1
 L0002245-2	Jango Fett [Helmet Tin]	2026	Star Wars	8	1
 L0002246-1	Jungle Ranger and Stray	2026	Minecraft	19	2
@@ -19658,20 +19898,25 @@ L0002253-1	Parrot Handler with Skeleton, Skeleton Spawner and Dungeon	2026	Minec
 L0002254-1	Hero, Zombie and TNT Launcher	2026	Minecraft	24	2
 L0002256-1	Hero with Chest and Endermite	2026	Minecraft	14	1
 L0002258-1	Hero and Snow Golem	2026	Minecraft	29	2
+L0002259-1	Hero with Zombie and Slime	2026	Minecraft	14	2
 L0002260-1	Magma Cube	2026	Minecraft	39	1
 L0002261-1	Raptor and Volcano	2026	Jurassic World	28	0
 L0002262-1	Raptor in Enclosure	2026	Jurassic World	16	0
+L0002263-1	Raptor with Nest	2026	Jurassic World	16	0
 L0002265-1	Kitten and Vet's Office	2026	Friends	24	0
 L0002266-1	Corgi and Ice Cream Stand	2026	Friends	16	0
+L0002268-1	Kitten and Sewing Kit	2027	Friends	26	0
 L0002270-1	Mr. Freeze & Snowman	2026	Super Heroes DC / Batman	12	1
 L0002272-1	Bane in Prison	2026	Super Heroes DC / Batman	27	1
 L0002273-1	The Riddler	2026	Super Heroes DC / Batman	19	1
+L0002275-1	Batmobile	2026	Super Heroes DC / Batman	40	0
 L0002276-1	Black Panther with Hoverboard	2026	Super Heroes Marvel / Avengers	19	1
 L0002277-1	Iron Man	2026	Super Heroes Marvel / Avengers	22	1
 L0002277-2	Iron Man [Helmet Tin]	2026	Super Heroes Marvel / Avengers	22	1
 L0002278-1	Hulk vs. Red Hulk	2026	Super Heroes Marvel / Avengers	8	2
 L0002279-1	Iron Patriot	2026	Super Heroes Marvel / Avengers	17	1
 L0002280-1	Doctor Strange	2026	Super Heroes Marvel / The Infinity Saga	8	1
+L0002281-1	Ant-Man with Brick	2026	Super Heroes Marvel / The Infinity Saga	16	1
 L0002282-1	Venom with Mech	2026	Super Heroes Marvel / Spider-Man	29	1
 L0002283-1	Spider-Man with Spider-Crawler	2026	Super Heroes Marvel / Spider-Man	24	1
 L0002284-1	Anti-Venom	2026	Super Heroes Marvel / Spider-Man	10	1
@@ -19726,6 +19971,7 @@ LLCA03-1	Pelican Sculpture	2000	Legoland Parks	83	0
 LLCA04-1	Toy Soldier (Legoland California)	2003	Legoland Parks	171	0
 LLCA07-1	Holiday Gift Box (Red Box, Yellow Trim With Removable Top) (Legoland California)	2001	Legoland Parks	108	0
 LLCA08-1	LEGO Heart (Legoland California)	2004	Legoland Parks	58	0
+LLCA12-1	3D Witch	2004	Seasonal / Halloween	103	0
 LLCA13-1	Trumpet (Legoland California)	2004	Legoland Parks	178	0
 LLCA24-1	Las Vegas Skyline, Pyramid (LLCA Ambassador Pass Exclusive)	2005	Legoland Parks	103	0
 LLCA25-1	Las Vegas Skyline, Eiffel Tower (LLCA Ambassador Pass Exclusive)	2005	Legoland Parks	151	0
@@ -19915,6 +20161,7 @@ NBA-5	NBA Collectors Cards #5	2003	Other / Database Sets	6	0
 NBA-6	NBA Collectors Cards #6	2003	Other / Database Sets	6	0
 NBA-7	NBA Collectors Cards #7	2003	Other / Database Sets	6	0
 NBA-8	NBA Collectors Cards #8	2003	Other / Database Sets	6	0
+NEWARK-1	LEGO Store Grand Opening Exclusive Set, Christiana Mall, Newark, DE	2010	LEGO Brand Store	133	0
 NEWORLEANS-1	Grand Opening LEGO Store New Orleans, LA	2018	LEGO Brand Store	5	1
 NEXOKNIGHTS-1	Nexo Powers Wave 1 Power Shields	2017	Other / Database Sets	35	0
 NEXOKNIGHTS-2	Nexo Powers Wave 2 Power Shields	2017	Other / Database Sets	35	0
@@ -19930,7 +20177,6 @@ NTCG-1	Ninjago Trading Card Game - Series 1 Database Set	2016	Other / Database S
 NTCG-2	Ninjago Trading Card Game - Series 2 Database Set	2017	Other / Database Sets	235	0
 NUREMBERG-1	LEGO Store Grand Opening Exclusive Set, Nuremberg (Nürnberg), Germany	2010	LEGO Brand Store	126	0
 NUVA-1	Database Set for Nuva Masks	2002	Other / Database Sets	42	0
-Newark-1	LEGO Store Grand Opening Exclusive Set, Christiana Mall, Newark, DE	2010	LEGO Brand Store	133	0
 OKLAHOMACITY-1	LEGO Store Grand Opening Exclusive Set, Penn Square Mall, Oklahoma City, OK	2009	LEGO Brand Store	58	0
 OLAFBOX-1	Olaf Box	2019	Disney / Frozen	50	0
 OLDNORTHCHURCH-1	Old North Church	2014	Promotional	35	0
@@ -19986,6 +20232,7 @@ REDSOX-1	Red Sox Minifigure	1999	Promotional	4	1
 REDSOX2016-1	Red Sox Player	2016	Promotional	40	0
 REDSOX2019-1	Wally	2019	Promotional	56	0
 REDTEMPLE-1	Mini Temple	2017	Ninjago	35	0
+REINDEER-1	Festive Reindeer	2026	LEGO Brand Store / Pick A Model	33	0
 ROBORIDER-1	RoboRider Database Set	1999	Other / Database Sets	128	0
 ROBORIDER-2	RoboRider Database Set - Golden Wheels	1999	Other / Database Sets	16	0
 ROBOT-1	Robot	2022	Other	22	0
@@ -20100,9 +20347,9 @@ TOYFAIR2011-1	Star Wars Miniland Figures (Toy Fair 2011 Collector's Party)	2011	
 TOYFAIR2012-1	Marvel Super Heroes - Toy Fair 2012 Event Gift	2012	Super Heroes Marvel / Avengers	7	2
 TRADINGCARD-1	Create the World Trading Cards	2017	Other / Database Sets	141	0
 TRADINGCARD-12	Create the World Trading Cards (Danish/French Version)	2017	Other / Database Sets	144	0
-TRADINGCARD-15	Minecraft Trading Cards Series 1	2024	Other / Database Sets	21	0
-TRADINGCARD-16	Minecraft Trading Cards Series 2: Boom-Bastic	2025	Gear	296	0
-TRADINGCARD-18	Minecraft Trading Cards Series 3: On Fire	2026	Gear	253	0
+TRADINGCARD-15	Minecraft Trading Cards Series 1	2024	Other / Database Sets	272	0
+TRADINGCARD-16	Minecraft Trading Cards Series 2: Boom-Bastic	2025	Other / Database Sets	296	0
+TRADINGCARD-18	Minecraft Trading Cards Series 3: On Fire	2026	Other / Database Sets	253	0
 TRADINGCARD-2	Create the World Trading Cards: Incredible Inventions	2018	Other / Database Sets	141	0
 TRADINGCARD-3	Create the World Trading Cards: Living Amazingly	2020	Other / Database Sets	141	0
 TRADINGCARD-4	Knights Kingdom II Trading Cards	2005	Other / Database Sets	110	0
@@ -20112,7 +20359,7 @@ TRADINGCARD-7	Harry Potter Trading Cards Series 2	2024	Other / Database Sets	278
 TRADINGCARD-9	Vytváraj Svet Nálepiek: Úžasný Život (Slovak Version)	2022	Other / Database Sets	80	0
 TRADINGCOIN-1	The LEGO Movie 2 (Coins)	2019	Other / Database Sets	10	0
 TREE-1	Tree in the Woods	2019	LEGO Brand Store	53	0
-TREEORNAMENT-1	Tree	2014	Seasonal / Christmas	29	0
+TREEORNAMENT-1	Tree	2014	Seasonal / Christmas	23	0
 TRICERATOPS-1	Triceratops	2019	LEGO Brand Store	30	0
 TROPHY-1	Trophy	2025	Promotional	56	0
 TROY-1	LEGO Store Grand Opening Exclusive Set, Somerset Collection, Troy, MI	2010	LEGO Brand Store	103	0
@@ -20163,7 +20410,6 @@ TerapiI-1	Therapy I	1965	Educational and Dacta	1	0
 TerapiI-2	Therapy I with Duplo	1969	Educational and Dacta / Duplo and Explore	1	0
 TerapiII-1	Therapy II	1965	Educational and Dacta	1	0
 TerapiIII-1	Therapy III	1965	Educational and Dacta	1	0
-UGLYSWEATER-1	Ugly Sweater	2026	Promotional	70	0
 UNICORN-1	Unicorn	2022	Other	38	0
 UNITY-1	Unity x Lego Minifigure	2021	Promotional	8	1
 VALENTINE-1	Valentine's Day Card	2019	Seasonal / Valentine	40	0
@@ -20216,7 +20462,6 @@ lfv1-1	Le Fleuriste Collector Vase - Rapid Flore Pop Color	2010	Other	352	0
 lfv2-1	Le Fleuriste Collector Vase - Happy	2010	Other	297	0
 lfv3-1	Le Fleuriste Collector Vase - Monceau Fleurs Blue Chic	2010	Other	350	0
 llca10-1	Dragon Sculpture (Legoland California)	2000	Legoland Parks	70	0
-llca12-1	3D Witch	2004	Seasonal / Halloween	103	0
 llca21-1	Sitting Santa (Legoland California)	2005	Seasonal / Christmas	42	0
 llca22-1	Santa's Sleigh (Legoland California)	2005	Seasonal / Christmas	76	0
 llca23-1	Reindeer (Legoland California)	2005	Seasonal / Christmas	72	0

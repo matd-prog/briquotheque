@@ -32,6 +32,7 @@ l'étiquette n'a pas de QR code.
 Catalogue JB Spielwaren (`data/jb.tsv`) : figurines custom en vente sur jb-spielwaren.de
 (nom, catégorie, lien, adresse de la photo, sans copie des photos). Mise à jour :
 `python3 outils/catalogue_jb.py` (lit les catégories « Custom Minifigures », 1 page / 2 s).
+Les figurines que le site ne montre plus sont gardées (dernier prix, disponibilité « non ») ; lecture incomplète : rien ne change.
 
 Blister JB : bouton « Photographier un blister JB » ; l'appli cherche le nom sur la photo entière (sinon on encadre le nom), le lit
 (Tesseract.js inclus dans lib/tesseract, lecture dans le téléphone) et propose les figurines du
@@ -39,7 +40,8 @@ catalogue JB qui correspondent. Le n° d'exemplaire (ex. 189/250) est ajouté au
 
 Décor des blisters : `data/jb_empreintes.tsv` contient une « empreinte » (couleurs et disposition)
 de chaque photo de blister du catalogue JB, calculée par `node outils/empreintes_jb.js` avec le
-même code que l'appli (`js/empreinte.js`) ; les photos ne sont pas conservées. L'appli compare la
+même code que l'appli (`js/empreinte.js`) ; les photos ne sont pas conservées. Seules les figurines sans empreinte
+sont calculées (`--tout` pour tout refaire) ; de même pour la reconnaissance par image (`data/jb_vision.tsv`, `node outils/vision_jb.js`). L'appli compare la
 photo du blister à ces empreintes pour confirmer le nom lu, ou proposer les blisters ressemblants.
 
 Figurines JB revendues par brickshellcases.com (`data/jb_brickshell.tsv`, `python3 outils/brickshell_jb.py`) :

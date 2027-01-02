@@ -9,6 +9,8 @@ correspond à une figurine du catalogue du site (data/jb.tsv) ou de brickshellca
 (une ligne par nom, même format que data/jb.tsv) :
   code EBAY-<n° de la 1re annonce vue>, nom, catégorie, lien = recherche eBay.de (reste valable quand
   l'annonce se termine), photo de l'annonce (adresse seulement, la photo n'est pas copiée).
+Les figurines déjà dans data/jb_ebay.tsv sont toujours gardées telles quelles (même code EBAY-…, utilisé ailleurs :
+base commune, reconnaissance d'image, exclusions), même si leur annonce est terminée ; seules les nouvelles s'ajoutent.
 Pas d'empreintes de décor pour ces photos : essai du 29/09/2026, elles se ressemblent entre photos d'un
 même vendeur (fond, éclairage) et passaient devant le bon blister du catalogue (35 cas sur 40).
 
@@ -181,8 +183,17 @@ def main():
         g["annonces"].append(a)
         if detail: print(f"+ {titre}  ->  {nom}")
 
+    ancien = []
+    if os.path.exists(SORTIE):
+        with open(SORTIE, encoding="utf-8") as f:
+            ancien = [l.rstrip("\n").split("\t") for l in f if l.startswith("EBAY-")]
+    codes_connus = {a[0] for a in ancien}
+    noms_connus = {" ".join(mots(a[1], BRUIT)) for a in ancien}
+    ajoutees = []
     lignes = [f"#date {datetime.date.today().isoformat()}", "code\tnom\tcategorie\tlien\timage"]
     for cle, g in sorted(nouvelles.items()):
+        if cle in noms_connus or any(f"EBAY-{a['itemId'].split('|')[1]}" in codes_connus for a in g["annonces"]):
+            continue
         nom = g["noms"].most_common(1)[0][0]
         if nom.isupper() or nom.islower():
             nom = nom.title()
@@ -192,12 +203,14 @@ def main():
         image = re.sub(r"s-l\d+\.", "s-l500.", premiere["image"]["imageUrl"])
         lien = lien_recherche(nom)
         champs = [f"EBAY-{numero}", nom, categorie(premiere["title"]), lien, image]
-        lignes.append("\t".join(c.replace("\t", " ").replace("\n", " ") for c in champs))
+        ajoutees.append([c.replace("\t", " ").replace("\n", " ") for c in champs])
+    lignes += ["\t".join(c) for c in sorted(ancien + ajoutees, key=lambda c: normaliser(c[1]))]
     with open(SORTIE, "w", encoding="utf-8") as f:
         f.write("\n".join(lignes) + "\n")
     print(", ".join(f"{n} {k}" for k, n in stats.items()), file=sys.stderr)
     print(f"{len(vues_catalogue)} figurines du catalogue vues sur eBay.de ; "
-          f"{len(nouvelles)} figurines absentes du catalogue -> {os.path.normpath(SORTIE)}", file=sys.stderr)
+          f"{len(nouvelles)} figurines absentes du catalogue, dont {len(ajoutees)} nouvelles ; "
+          f"{len(ancien) + len(ajoutees)} en tout -> {os.path.normpath(SORTIE)}", file=sys.stderr)
 
 
 if __name__ == "__main__":

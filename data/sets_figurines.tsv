@@ -1,4 +1,4 @@
-#date 2026-11-28
+#date 2027-01-02
 set	figurine	quantite	nom	bricklink	ressemblance
 0003977811-1	fig-001926	1	Kai (Legacy)	njo0492	0.85
 0011-2	fig-000225	1	Policeman, Black Suit with Pocket and Badge, White Hat (3626a Head)	cop001	0.48
@@ -334,7 +334,7 @@ set	figurine	quantite	nom	bricklink	ressemblance
 10224-1	fig-008325	1	Red Torso, Dark Green Legs, Reddish Brown Hair	pln174	0.48
 10224-1	fig-008326	1	Dark Bluish Grey Torso, Jacket, Dark Purple Legs, Black Hair	cty0329	0.43
 10225-1	fig-002687	1	Astromech Droid, R2-D2, Light Bluish Gray Dome	sw0217a	0.87
-10228-1	fig-001190	1	Lord Vampyre / Vampire	mof013	0.65
+10228-1	fig-001190	1	Lord Vampyre / Vampire, Glow In The Dark Head	mof013	0.45
 10228-1	fig-003309	2	Ghost with Open Mouth and Brick Built Legs	gen046	0.48
 10228-1	fig-003315	1	Monster Butler / Frankenstein	mof020	0.85
 10228-1	fig-003316	1	Lord Vampyre's Bride	mof008	1.0
@@ -2321,7 +2321,7 @@ set	figurine	quantite	nom	bricklink	ressemblance
 21326-1	fig-011224	1	Tigger	idea087	1.0
 21326-1	fig-011225	1	Piglet, Scarf	idea088	0.92
 21326-1	fig-011226	1	Winnie the Pooh	idea086	1.0
-21326-1	fig-013704	1	Eeyeore, Bow	idea090	0.41
+21326-1	fig-013704	1	Eeyore, Bow	idea090	0.75
 21328-1	fig-011602	1	George Louis Costanza	idea092	1.0
 21328-1	fig-011603	1	Newman	idea093	1.0
 21328-1	fig-011604	1	Cosmo Kramer	idea094	1.0
@@ -3200,6 +3200,8 @@ set	figurine	quantite	nom	bricklink	ressemblance
 3074-2	fig-000156	1	Ninja, Red	cas050	1.0
 3075-1	fig-000474	1	Ninja, Master	cas051	1.0
 3075-2	fig-000474	1	Ninja, Master	cas051	1.0
+30757-1	fig-006478	1	Creeper	min222	0.78
+30757-1	fig-015903	1	Steve, Nougat Face	min279	0.73
 3076-1	fig-000069	1	Ninja, White	cas058	1.0
 3076-2	fig-000069	1	Ninja, White	cas058	1.0
 30762-1	fig-018151	1	Retro Video Game Batman	sh1152	0.49
@@ -4074,12 +4076,12 @@ set	figurine	quantite	nom	bricklink	ressemblance
 4002021-1	fig-011987	1	Snowman, Celebration	njo0730	0.62
 4002021-1	fig-011989	1	Master Wu, Golden, Celebration	njo0550	0.51
 4002022-1	fig-013068	1	Santa Claus	idea194	0.85
-4002022-1	fig-013216	1	Stephanie, Silver Top, Magenta Skirt, Bow	frnd0561	0.79
-4002022-1	fig-013217	1	Mia, Dark Purple Top, Olive Green Skirt, Sunglasses	frnd0562	0.67
-4002022-1	fig-013218	1	Olivia, Dark Blue Top, Bright Light Yellow Skirt, Glasses	frnd0563	0.69
-4002022-1	fig-013219	1	Andrea, Dark Turquoise Top, Dark Blue Skirt, Crown	frnd0551	0.72
-4002022-1	fig-013220	1	Emma, Coral Top, Medium Lavender Skirt, Bow	frnd0565	0.73
-4002022-1	fig-013221	1	Zobo	frnd0566	0.65
+4002022-1	fig-013216	1	Stephanie, Silver Top, Magenta Skirt, Bow	frnd0561	0.69
+4002022-1	fig-013217	1	Mia, Dark Purple Top, Olive Green Skirt, Sunglasses	frnd0562	0.57
+4002022-1	fig-013218	1	Olivia, Dark Blue Top, Bright Light Yellow Skirt, Glasses	frnd0563	0.59
+4002022-1	fig-013219	1	Andrea, Dark Turquoise Top, Dark Blue Skirt, Crown	frnd0551	0.62
+4002022-1	fig-013220	1	Emma, Coral Top, Medium Lavender Skirt, Bow	frnd0565	0.63
+4002022-1	fig-013221	1	Zobo	frnd0566	0.55
 4002023-1	fig-014486	1	Dark Tan Torso, Reddish Brown Overall, Reddish Brown Hair	hol349	0.5
 4002023-1	fig-014487	1	Bright Light Blue Torso, Dark Blue Legs, Reddish Brown Hair	hol350	0.6
 4002023-1	fig-014488	1	Kid, Bright Green Torso, Reddish Brown Legs, Reddish Brown Hair	twn488	0.49
@@ -4671,7 +4673,7 @@ set	figurine	quantite	nom	bricklink	ressemblance
 41015-1	fig-002342	1	Mia, White/Lime Top, Bright Light Blue Skirt	frnd0045	0.72
 41015-1	fig-002343	1	Andrew, Medium Blue Shirt, Dark Blue Trousers	frnd0066	0.7
 41015-1	fig-002344	1	Maya, White Top, Magenta Skirt	frnd0046	0.78
-41016-1	fig-000317	1	Lillie, Christmas Sweater, Red Skirt	frnd0054	0.42
+41016-1	fig-000317	1	Lily, Christmas Sweater, Red Skirt	frnd0054	0.52
 41016-1	fig-000533	1	Stephanie, Lavender Jacket, Scarf, Light Aqua Skirt	frnd0053	0.57
 41026-1	fig-001084	1	Olivia, White Top, Dark Blue Skirt	frnd0062	0.75
 41027-1	fig-001163	1	Mia, Sand Green Top, Bright Pink Skirt	frnd0061	0.76
@@ -5093,7 +5095,7 @@ set	figurine	quantite	nom	bricklink	ressemblance
 41378-1	fig-002649	1	Kacey, Dark Blue Wet Suit	frnd0322	0.53
 41379-1	fig-002146	1	Emma, Dark Pink Top, Light Aqua Skirt	frnd0309	0.82
 41379-1	fig-002653	1	Ethan, Sand Green Hoodie, Black Trousers, Open Mouth	frnd0240	0.61
-41379-1	fig-002662	1	Lillie, White Jacket, Sand Blue Trousers, Chef's Hat	frnd0295	0.5
+41379-1	fig-002662	1	Lily, White Jacket, Sand Blue Trousers, Chef's Hat	frnd0295	0.5
 41380-1	fig-002664	1	Emma, Dark Purple/Light Aqua Wet Suit, Glasses	frnd0305	0.58
 41380-1	fig-002665	1	Mia, Lime/Azure Wet Suit, Trans-Purple Glasses	frnd0304	0.43
 41381-1	fig-002673	1	Andrea, Dark Turquoise Wet Suit	frnd0308	0.55
@@ -5118,7 +5120,7 @@ set	figurine	quantite	nom	bricklink	ressemblance
 41392-1	fig-002720	1	Mia, Lime Top, Dark Purple Skirt	frnd0349	0.66
 41393-1	fig-002701	1	Stephanie, Yellow Top, White Apron	frnd0355	0.62
 41393-1	fig-002702	1	David, Lime Shirt, White Apron	frnd0356	0.72
-41393-1	fig-002706	1	Lillie, White Jacket, Dark Pink Trousers, Chef's Hat	frnd0354	0.6
+41393-1	fig-002706	1	Lily, White Jacket, Dark Pink Trousers, Chef's Hat	frnd0354	0.53
 41394-1	fig-002653	1	Ethan, Sand Green Hoodie, Black Trousers, Open Mouth	frnd0240	0.53
 41394-1	fig-002715	1	Emma, Dark Pink Top, Dark Pink Skirt	frnd0407	0.7
 41394-1	fig-002716	1	Dr. Maria, White Lab Coat, Dark Turquoise Trousers	frnd0358	0.66
@@ -5964,7 +5966,39 @@ set	figurine	quantite	nom	bricklink	ressemblance
 42705-1	fig-017963	1	Autumn, White Torso, Bright Light Orange Pants, Red Scarf	frnd0917	0.52
 42705-1	fig-017964	1	Aliya, Coral Shirt, Dark Red Skirt	frnd0918	0.65
 42705-1	fig-017966	1	Zac, Bright Light Yellow Jacket, Red Pants	frnd0919	0.66
+42706-1	fig-018393	1	Nova, Black Shirt, Dark Turquoise Shirt, Dark Turquoise Shorts	frnd0922	0.58
+42706-1	fig-018394	1	Aliya, Tan Shirt, Dark Pink Skirt	frnd0891	0.58
+42708-1	fig-018395	1	Autumn, Bright Light Orange Shirt, Sand Blue Shorts	frnd0877	0.55
+42708-1	fig-018396	1	Liann, White Shirt, Bright Light Blue Legs	frnd0861	0.51
+42709-1	fig-015763	1	Nova, Medium Lavender Top, Dark Turquoise Shorts	frnd0922	0.53
+42709-1	fig-018397	1	Leo, White Shirt, Dark Blue Pants	frnd0712	0.5
+42709-1	fig-018398	1	Amara		0.0
 4271-1	fig-000544	1	Green Torso with T, Green Legs, White Cap	pln159	0.61
+42711-1	fig-018399	1	Aliya, White Shirt, White Skirt	frnd0891	0.62
+42711-1	fig-018400	1	Paisley, Coral Shirt, Medium Azure Pants	frnd0916	0.41
+42712-1	fig-018401	1	Aliya, Blue Shirt, Dark Pink Skirt	frnd0870	0.55
+42712-1	fig-018402	1	Olly, White Shirt, Dark Purple Pants	frnd0898	0.47
+42713-1	fig-018393	1	Nova, Black Shirt, Dark Turquoise Shirt, Dark Turquoise Shorts	frnd0922	0.58
+42713-1	fig-018403	1	Aliya, White Shirt, Blue Pants	frnd0870	0.52
+42714-1	fig-015763	1	Nova, Medium Lavender Top, Dark Turquoise Shorts	frnd0922	0.53
+42714-1	fig-018400	1	Paisley, Coral Shirt, Medium Azure Pants	frnd0916	0.41
+42715-1	fig-018396	1	Liann, White Shirt, Bright Light Blue Legs	frnd0861	0.51
+42715-1	fig-018404	1	Victoria, Dark Turquoise Dress, Chocolate Stain	frnd0880	0.34
+42715-1	fig-018405	1	Lucie		0.0
+42718-1	fig-018397	1	Leo, White Shirt, Dark Blue Pants	frnd0712	0.5
+42718-1	fig-018406	1	Aliya, White Shirt, Dark Pink Skirt, Sunglasses	frnd0891	0.53
+42718-1	fig-018407	1	Daisy	dis187	0.38
+42718-1	fig-018408	1	Liann, Dark Turquoise Jacket, Bright Light Blue Pants	frnd0919	0.48
+42719-1	fig-018397	1	Leo, White Shirt, Dark Blue Pants	frnd0712	0.5
+42719-1	fig-018409	1	Liann, Dark Turquoise Jacket, Bright Light Blue Shorts, Butterfly	frnd0885	0.47
+42719-1	fig-018410	1	Nova, Dark Purple Hoodie, Sand Blue Pants	frnd0880	0.46
+42719-1	fig-018411	1	Irene, Black Shirt, Blue Pants, Blue/Black Hair	frnd0892	0.4
+42726-1	fig-018412	1	Aliya, Coral Shirt, Medium Azure Pants, Party Hat	frnd0873	0.41
+42726-1	fig-018413	1	Liann, Dark Turquoise Hoodie	frnd0880	0.52
+42726-1	fig-018414	1	Autumn, Bright Light Orange Hoodie	frnd0917	0.54
+42728-1	fig-018415	1	Lola	sw1394	0.41
+42728-1	fig-018416	1	Ryan, Bright Light Orange Shirt, Dark Orange Pants, Headphones	frnd0877	0.48
+42728-1	fig-018417	1	Liann, Dark Turquoise Jacket, Bright Light Orange Pants	frnd0887	0.48
 4274-1	fig-008412	1	Timmy, Green Wizard Hat, Black Legs	fre002	0.79
 4274-1	fig-008413	1	White Torso, Freestyle, White Legs, Black Cap	pln093	0.58
 4284-1	fig-001155	1	Man, White Suit, Blue Arm, Light Gray Legs, White Cap	trn112	0.52
@@ -5975,6 +6009,7 @@ set	figurine	quantite	nom	bricklink	ressemblance
 4291-1	fig-004385	1	Man, Blue Shirt, White Arm, Light Gray Legs	cty1270	0.42
 4291329-1	fig-000185	1	Policeman, Black Jacket with Pocket and Badge, White Hat, Smile, Brown Eyebrows	cty0128	0.4
 4293136-1	fig-010918	1	Viper with Rope Bundle	din010	0.35
+4294196-1	fig-000266	1	Fireman, Black Fire Jacket with Radio and Badge, White Helmet, Airtanks, Breathing Apparatus	cty0030	0.37
 4296983-1	fig-010918	1	Viper with Rope Bundle	din010	0.35
 4297-1	fig-016052	1	Lightning Streak	rac085	1.0
 4298-1	fig-016062	1	Blue Power	rac099	1.0
@@ -6398,6 +6433,9 @@ set	figurine	quantite	nom	bricklink	ressemblance
 43304-1	fig-017582	1	Woody, Happy, Plain Legs	dis194	0.87
 43304-1	fig-017583	1	Jessie, Sherriff Badge	dis193	0.77
 43305-1	fig-017453	1	Piglet	dis191	1.0
+43308-1	fig-017315	1	Elsa	dp240	0.8
+43308-1	fig-017522	2	Snowgie	dp238	0.8
+43309-1	fig-016018	1	Olaf, Micro-Doll Arms, Stick Hair, Bright Light Blue Mouth	dp231	0.77
 4383-1	fig-002025	1	Overalls Blue with Pocket, Witch Hat	ovr035	0.86
 4391-1	fig-005145	1	Ghost, White Legs	gen012	0.6
 4391-1	fig-006244	1	Skeleton, Standard Face, Top Hat, Ball Joint Arms	gen027	0.44
@@ -7560,6 +7598,8 @@ set	figurine	quantite	nom	bricklink	ressemblance
 5010103-1	fig-016515	1	Worker, Orange Safety Vest, Orange Legs, Red Helmet	cty1756	0.56
 5010104-1	fig-016516	1	Red Torso, Black Legs	twn517	0.56
 5010321-1	fig-017546	1	Makena	min259	0.72
+5010880-1	fig-018303	1	Baby, Racer, Black Body, Red Helmet	cty1944	0.47
+5010930-1	fig-015089	1	Ender Explorer, Wings	min258	0.73
 5011029-1	fig-017899	1	Nya	njo1043	0.83
 5011029-1	fig-017901	1	Cole	njo0199	0.85
 5011029-1	fig-017903	1	Zane	njo1039	0.83
@@ -8110,7 +8150,7 @@ set	figurine	quantite	nom	bricklink	ressemblance
 60051-1	fig-009291	1	Reporter, Red Jacket, Black Legs, Dark Orange Hair	cty0510	0.53
 60052-1	fig-009287	1	Train Worker, Woman, Orange Safety Vest with Train Logo over Olive Green Hoodie, Light Bluish Gray Legs, Red Cap with Ear Defenders	trn236	0.41
 60052-1	fig-009288	1	Man, Green Overalls over Red Shirt, Green Cap, Goatee Beard	edu012	0.43
-60052-1	fig-012304	1	Man, Blue Jacket with Orange Stripes, Dark Blue Legs, Red Cap, Sunglasses	cty0500a	0.61
+60052-1	fig-012304	1	Man, Blue Jacket with Orange Stripes, Dark Blue Legs, Red Cap, Sunglasses, Back Printing	cty0500	0.6
 60052-1	fig-012305	1	Train Worker, Orange Safety Vest with Train Logo over Olive Green Hoodie, Dark Bluish Gray Legs, Red Hard Hat, Black Beard	trn235a	0.47
 60053-1	fig-009718	1	Racer, White and Green Jumpsuit with Octan Logo, Red Helmet with Visor	cty0389a	0.46
 60054-1	fig-001171	1	Worker, Blue Jacket with Orange Stripes, Blue Legs, Red Hard Hat, Goatee Beard and Safety Glasses	cty0483	0.44
@@ -9783,6 +9823,8 @@ set	figurine	quantite	nom	bricklink	ressemblance
 60511-1	fig-017773	1	Man, Light Bluish Gray Cardigan, Dark Brown Legs, Light Bluish Gray Hair	idea205	0.73
 60512-1	fig-017763	1	Mountain Biker, Blue Jacket, Dark Blue Legs	cty2021	0.53
 60512-1	fig-017764	1	Woman, Dark Turquoise Jacket, Dark Purple Legs	hol416	0.7
+60513-1	fig-018303	1	Baby, Racer, Black Body, Red Helmet	cty1944	0.4
+60514-1	fig-018421	1			0.0
 6053-1	fig-009379	1	Kid, Orange Torso, Blue Legs, Black Hair	twn142	0.48
 6053-1	fig-009380	1	Blue Torso, Red Legs, Red Cap	pln167	0.61
 6054-1	fig-006858	1	Forestman (Forestmen), Yellow, White Plume	cas135	0.73
@@ -10252,14 +10294,14 @@ set	figurine	quantite	nom	bricklink	ressemblance
 6281-1	fig-005285	1	Skeleton, Standard Face, Conquistador Helmet	gen011	0.82
 6281-1	fig-005524	1	Pirate, Brown Shirt, Light Gray Legs, Brown Tricorne	pi037	0.72
 6281-1	fig-005536	1	Pirate, Green Vest, Peg Leg, Black Bicorne	pi050	0.62
-6285-1	fig-000382	1	Pirate, Blue Jacket, Light Gray Legs, Black Tricorne	pi005	0.73
-6285-1	fig-001073	1	Pirate, Blue Jacket, White Legs, Brown Bicorne, 3626b	pi009	0.66
-6285-1	fig-005099	1	Pirate, Blue Stripes, Blue Legs, Red Bandana, Gold Belt Buckle, 3626b	pi021	0.75
-6285-1	fig-005124	1	Pirate, Blue Stripes, White Legs, Red Bandana, Gold Belt Buckle, 3626b	pi073	0.78
-6285-1	fig-005149	1	Pirate, Red Stripes, Blue Legs, Blue Bandana	pi042	0.79
-6285-1	fig-005156	1	Pirate, Red Stripes, White Legs, Blue Bandana	pi043	0.82
-6285-1	fig-005262	1	Pirate, Captain, Light Gray Hook, Bicorne with Skull, 3626b	pi055	0.43
-6285-1	fig-005533	1	Pirate, Female, White Legs, Blue Bandana, 3626b	pi056	0.76
+6285-1	fig-000665	1	Pirate, Blue Stripes, White Legs, Red Bandana, 3626a	pi043	0.75
+6285-1	fig-000851	1	Pirate, Blue Jacket, White Legs, Brown Bicorne, 3626a	pi009	0.66
+6285-1	fig-005098	1	Pirate, Blue Stripes, Blue Legs, Red Bandana, Head Solid Stud	pi041	0.6
+6285-1	fig-005267	1	Pirate, Captain, Light Gray Hook, Bicorne with Skull, 3626a	pi055	0.43
+6285-1	fig-005532	1	Pirate, Female, White Legs, Blue Bandana, 3626a	pi056	0.76
+6285-1	fig-018304	1	Pirate, Blue Jacket, Light Gray Legs, Black Tricorne, 3626a Head	pi005	0.64
+6285-1	fig-018305	1	Pirate, Red Stripes, Blue Legs, Blue Bandana, 3626a Head	pi040	0.66
+6285-1	fig-018306	1	Pirate, Red Stripes, White Legs, Blue Bandana, 3626a Head	pi042	0.7
 6286-1	fig-000053	1	Pirate, Blue Jacket, Black Legs, Brown Tricorne	pi080	0.63
 6286-1	fig-000297	1	Pirate, Red/Black Stripes, Blue Legs, Blue Bandana	pi028	0.82
 6286-1	fig-005099	1	Pirate, Blue Stripes, Blue Legs, Red Bandana, Gold Belt Buckle, 3626b	pi031	0.53
@@ -10884,6 +10926,7 @@ set	figurine	quantite	nom	bricklink	ressemblance
 6551-1	fig-008606	1	Woman, Red and White Striped Tank Top, Blue Legs, Black Hair	par043	0.58
 6551-1	fig-008607	1	Man, Black Suit and Bow Tie, White Cap	cop012	0.54
 6551-1	fig-008608	1	Man, White Torso with Red and Blue Stripes, White Legs, Red Helmet with Visor	ver002	0.59
+6551694-1	fig-018420	1	LEGO Masters Minifigure	gen196	0.57
 6552-1	fig-008609	1	Man, Green Jacket, Blue Legs, Red Cap, Blue Sunglasses	pck001	0.65
 6552-1	fig-008836	1	Woman, Blue and Light Gray Jogging Suit, Light Gray Cowboy Hat, Backpack	par046	0.7
 6553-1	fig-008549	2	Man, White Shirt with TV Logo, Blue Cap, Sunglasses	ext011	0.58
@@ -11162,7 +11205,7 @@ set	figurine	quantite	nom	bricklink	ressemblance
 6628-2	fig-000285	4	Man, Blue Shirt, Blue Legs, Red Hard Hat	shell001	0.56
 6629-1	fig-000717	1	Doctor, Woman, White Jacket with Red Cross, Black Hair	doc008	0.76
 6629994-1	fig-017961	1	Pilot, Bright Light Blue Shirt, Dark Blue Legs, Dark Blue Cap	cty2002	0.68
-6629994-1	fig-017962	1	Passenger, Reddish Brown Torso, Dark Blue Legs, Reddish Brown Cap	cty2026	0.69
+6629994-1	fig-017962	1	Passenger, Reddish Brown Torso, Dark Blue Legs, Dark Brown Cap	cty2026	0.69
 6630-1	fig-000285	1	Man, Blue Shirt, Blue Legs, Red Hard Hat	but020	0.57
 6631-1	fig-000675	1	Man, Black Overalls, Red Hard Hat (3626a Head)	post005	0.45
 6632-1	fig-000225	1	Policeman, Black Suit with Pocket and Badge, White Hat (3626a Head)	air013	0.43
@@ -11216,6 +11259,8 @@ set	figurine	quantite	nom	bricklink	ressemblance
 6663-1	fig-000715	1	Man, White Top with Large Octan Logo, Green Legs, Red Cap	oct012	0.6
 6664-1	fig-005949	1	Policeman, Black Jacket with Zipper and Badge, White Helmet with Trans-Light Blue Visor	zip022	0.6
 6664-1	fig-007985	1	Policeman, Black Jacket with Zipper and Badge, White Helmet with Visor, Sunglasses	zip039	0.55
+6664297-1	fig-018382	1	Japan Anniversary Minifigure, Female	hol431	0.31
+6664297-1	fig-018383	1	Japan Anniversary Minifigure, Male	sw1534	0.3
 6665-1	fig-008828	1	Man, Green Jacket, Green Legs, Light Gray Cowbot Hat, Yellow Life Vest, Blue Sunglasses	pck009	0.53
 6665-1	fig-008829	1	Man, Brown Jacket, Blue Legs, Black Hair, Yellow Life Vest, Blue Sunglasses	jbr006	0.62
 6665-1	fig-008830	1	Woman, Blue and White Jogging Suit, Blue Cap, Yellow Life Vest	par045	0.62
@@ -11227,6 +11272,8 @@ set	figurine	quantite	nom	bricklink	ressemblance
 6670-1	fig-000728	1	Man, Green Jacket, Blue Legs, Blue Cap, Blue Sunglasses	pck003	0.61
 6670939-1	fig-015529	1	Santa, Black Boots, 3626cpr3560 Head, 102264 Hat	hol381	0.59
 6671-1	fig-000720	1	Man, Blue Overalls, Blue Cap, 3626a Head	ovr013	0.44
+6671145-1	fig-018299	1	Elf, Green Torso, Bright Green Hat	hol393	0.69
+6671145-1	fig-018358	1	Santa Claus	idea194	0.85
 6672-1	fig-008837	1	Man, Blue Torso, Red Legs, Light Gray Cowboy Hat	pln039	0.73
 6672-1	fig-008838	1	Man, Red Jacket with Zipper and Pockets, White Legs, Red Cap	jred006	0.66
 6673-1	fig-000160	1	Man, Blue Torso, Red Legs, Red Cap (3626a Head)	pln038	0.58
@@ -11583,7 +11630,7 @@ set	figurine	quantite	nom	bricklink	ressemblance
 6895-1	fig-000406	1	Blacktron I (3626a Head)	sp001	0.65
 6896-1	fig-000065	1	M:Tron	sp054	0.95
 6897-1	fig-000030	1	Space Police II	sp037	0.61
-6897-1	fig-000061	1	Blacktron II, 3626a Head	sp002	0.32
+6897-1	fig-000062	1	Blacktron II, 3626b Head	sp002	0.32
 6898-1	fig-000113	1	Ice Planet, White Hair	sp018	0.78
 6899-1	fig-000753	1	Exploriens Spaceman, with Radio on Belt	sp008	0.45
 6899-1	fig-000754	1	Exploriens Spaceman, with Breathing Apparatus	sp012	0.62
@@ -13867,6 +13914,19 @@ set	figurine	quantite	nom	bricklink	ressemblance
 71053-7	fig-018073	1	Merlin	colshr07	0.97
 71053-8	fig-018074	1	Pinocchio	colshr08	0.97
 71053-9	fig-018075	1	Big Bad Wolf	colshr09	1.0
+71054-1	fig-018362	1	Spring Elf	col484	0.41
+71054-10	fig-018367	1	Teddy Bear Fan	col477	0.33
+71054-10	fig-018368	1	Baby, Bear Costume	cty1823	0.4
+71054-11	fig-018366	1	Dog Agility Trainer	47205pb123	0.15
+71054-12	fig-018365	1	Gameshow Host		0.0
+71054-2	fig-018363	1	Florist	bdp108	0.62
+71054-3	fig-018364	1	Champion Knight	cas590	0.52
+71054-4	fig-018374	1	Spa Customer	bdp344	0.28
+71054-5	fig-018373	1	Cyber Samurai	njo1002	0.3
+71054-6	fig-018372	1	Neo Drifter	sh0784	0.04
+71054-7	fig-018371	1	Kaiju Crab Monster	col478	0.34
+71054-8	fig-018370	1	Gondola Fan	col477	0.4
+71054-9	fig-018369	1	Treehouse Defender	sc152	0.3
 7106-1	fig-003508	1	Astromech Droid, R2-D2, White Dome, 30361a Body	sw0028	0.65
 7106-1	fig-003509	1	C-3PO, Pearl Light Gold	sw0010	1.0
 7110-1	fig-001419	1	Luke Skywalker, White Robe, Yellow Skin (3626b Head)	sw0019	0.74
@@ -16287,6 +16347,7 @@ set	figurine	quantite	nom	bricklink	ressemblance
 75340-1	fig-013050	1	Astromech Droid, R2-D2, Red Holiday Sweater	sw1241	0.91
 75340-1	fig-013052	1	C-3PO, Blue Holiday Sweater	sw1238	0.88
 75340-1	fig-013054	1	Darth Vader, Vest with Sunset and Palm Tree Silhouettes	sw1239	0.56
+75340-1	fig-016260	1	GNK Power Droid (Gonk), Santa	sw1240	0.75
 75341-1	fig-001939	1	Luke Skywalker, White Robe, White Legs, No Cheek Lines	sw1198	0.75
 75341-1	fig-012591	1	C-3PO, Dual Molded Leg	sw1209	0.87
 75342-1	fig-002330	2	Battle Droid, One Bent Arm, One Straight Arm	sw1447	0.58
@@ -20317,6 +20378,13 @@ set	figurine	quantite	nom	bricklink	ressemblance
 80121-1	fig-017613	1	Tan Tunic, Dark Orange Medium Legs, Black Hair	hol424	0.56
 80121-1	fig-017614	1	Su Dongpo, Sand Blue Robes/Dress, Black Hair	hol419	0.55
 80121-1	fig-017615	1	Medium Lavender Dress, Black Hair	hol427	0.55
+80123-1	fig-018384	1	Tan Tunic, White Legs, Goat Mask	hol417	0.38
+80123-1	fig-018385	1	Olive Green Tunic, Dark Blue Legs, Black Hair	hp639	0.54
+80123-1	fig-018386	1	Dark Red Jacket, Medium Nougat Legs, Black Hair	hol412	0.52
+80123-1	fig-018387	1	Kid, Dark Turquoise Jacket, Blue Medium Legs, Black Hair, Scarf	twn551	0.45
+80123-1	fig-018388	1	Kid, Olive Green Jacket, Dark Tan Medium Legs, Black Hair	bdp308	0.57
+80123-1	fig-018389	1	Dark Red Sweater, Sand Blue Legs, Dark Brown Cap	bdp346	0.54
+80123-1	fig-018390	1	Dark Red Sweater, Tan Legs, Light Bluish Grey Hair	LLP039	0.53
 8014-1	fig-000303	2	Clone Trooper, Phase I Armor, Brown Eyes	sw0223	0.78
 8014-1	fig-003781	1	Clone Gunner, Phase I Armor	sw0221	0.54
 8014-1	fig-003782	1	Clone Commander, Black Pauldron and Kama	sw0196	0.52
@@ -20677,7 +20745,7 @@ set	figurine	quantite	nom	bricklink	ressemblance
 850932-1	fig-001170	1	Arctic Explorer, Hood, Printed Green Goggles	cty0493	0.78
 850932-1	fig-007213	1	Arctic Explorer, Hood, Printed Orange Goggles, Woman	cty0492	0.72
 850935-1	fig-009537	1	Graduate, Male	gen055	0.75
-850936-1	fig-001190	1	Lord Vampyre / Vampire	mof013	0.4
+850936-1	fig-018418	1	Lord Vampyre / Vampire,White Head	sw0525	0.32
 850939-1	fig-006810	1	Santa, Coat and Belt, Plain Red Legs, Santa Hat, Brown Eyebrows	hol036	0.74
 850939-1	fig-006811	1	Boy, White and Blue Hoodie, Short Dark Purple Legs, Reddish Brown Hair	hol035	0.68
 850967-1	fig-001110	1	Naya, White Plaid Top, Sand Green Skirt	frnd0086	0.7
@@ -22418,7 +22486,7 @@ set	figurine	quantite	nom	bricklink	ressemblance
 9467-1	fig-001246	3	Ghost with Open Mouth	cty0321	0.42
 9467-1	fig-003303	1	Ann Lee	mof002	1.0
 9467-1	fig-003305	1	Frank Rock	mof015	1.0
-9468-1	fig-001190	1	Lord Vampyre / Vampire	mof013	0.65
+9468-1	fig-001190	1	Lord Vampyre / Vampire, Glow In The Dark Head	mof013	0.45
 9468-1	fig-002229	1	Skeleton, Standard Face, Ball Joint Arms (3626b Head)	gen047	0.52
 9468-1	fig-003299	1	Jack McHammer	mof006	1.0
 9468-1	fig-003307	1	Doctor Rodney Rathbone	mof005	1.0
@@ -22960,6 +23028,11 @@ set	figurine	quantite	nom	bricklink	ressemblance
 9781837252152-1	fig-018274	1	Cole	njo0199	0.85
 9781837252169-1	fig-014190	1	Darth Vader, White Skin, 50231 Cape, Robe Hem and Stripes on Legs	sw1502	0.51
 9781837252176-1	fig-017971	1	Hermione Granger, Gryffindor Robes Open, Hair in Bun	hp617	0.59
+9781837252367-1	fig-018391	1	Oliver Frost, Tan Sweater, Dark Blue Legs, Dark Brown Hair	cty2026	0.53
+9781837252367-1	fig-018392	1	Snowman, Top Hat, Scarf	hol432	0.63
+9781837252510-1	fig-015361	1	Iron Man Mark 43 Armor, Red Panels	sh1103	0.5
+9781837252718-1	fig-011354	1	Harry Potter, Gryffindor Robes Closed, Short Legs	hp624	0.67
+9781837252770-1	fig-015903	1	Steve, Nougat Face	min279	0.63
 9781838526771-1	fig-012479	1	Biggs Darklighter, Black Hair	sw1038	0.77
 9781912564644-1	fig-001890	1	Mountain Police Chief, Dark Blue Shirt with Radio and Badge, Campaign Hat, Moustache	cty0888	0.46
 9781912564972-1	fig-003056	1	Zane with Neck Bracket (Sons of Garmadon)	njo0393	0.51
@@ -23065,10 +23138,11 @@ set	figurine	quantite	nom	bricklink	ressemblance
 9788325347192-1	fig-013737	1	TIE Pilot, Female	47394pb374	0.54
 9788325347208-1	fig-017521	1	Ginny Weasley, Closed Gryffindor Robes, Short Legs, Skirt	hp627	0.73
 9788325347215-1	fig-014782	1	Wyldfyre, Shoulder Guard	njo1081	0.63
-9788325348380-1	fig-003056	1	Zane with Neck Bracket (Sons of Garmadon)	njo0949	0.36
+9788325348380-1	fig-002152	1	Jay in Rebooted Outfit (Legacy), MANTER Torso	njo0998	0.27
 9788325348397-1	fig-006190	1	Ron Weasley, Gryffindor Sweater, Short Legs	hp628	0.76
-9788325348403-1	fig-005480	1	The Joker with Dark Purple Vest Over Green Shirt and Orange Bow Tie	sh1022	0.42
+9788325348403-1	fig-002198	1	Batman, Black Suit, Black Cape and Cowl, Yellow Batman Logo, White Headband (37157 Cape)	sh1021	0.71
 9788325348410-1	fig-013265	1	Aliya, White Top, Medium Blue Skirt	frnd0764	0.51
+9788325348427-1	fig-008917	1	Dr. Henry Wu, Scared	jw112	0.62
 9788325348434-1	fig-014167	1	Mateo, Utility Belt	drm003	0.69
 9788325348441-1	fig-012377	1	Astronaut, White, Space Helmet with Trans-Brown Visor, Orange Sunglasses (3626c Head)	cty1849	0.63
 9788325349042-1	fig-018149	1	Falcon, Neck Bracket	njo1017	0.45
@@ -23077,7 +23151,6 @@ set	figurine	quantite	nom	bricklink	ressemblance
 9789895640485-1	fig-006185	1	Albus Dumbledore, Dark Red Robes, Light Bluish Gray Hair and Beard	hp147	0.71
 9789999725156-1	fig-001926	1	Kai (Legacy)	njo0643	0.72
 9789999725477-1	fig-013755	1	Aki Jones, Bright Light Blue Jacket, White Legs, Dark Azure Hair	twn483	0.51
-9798217121762-1	fig-015089	1	Ender Explorer, Wings	min258	0.73
 9798217311316-1	fig-016035	1	Sam Wilson, Captain America Suit	sh1096	0.54
 9798217311330-1	fig-016923	1	Luke Skywalker, White Robe	sw1507	0.66
 9798217311330-1	fig-017085	1	Palpatine, Black Robe, Hood	sw1405	0.47
@@ -23185,6 +23258,59 @@ BORDEAUX-1	fig-010806	1	Chef, White Torso, Red Legs, Black Hair	twn187	0.67
 BORDEAUX-1	fig-010807	1	Kid, Blue Torso, Dark Red Legs, Tan Hair	cty0705	0.45
 BORDEAUX-1	fig-010808	1	White Torso, White Legs, Medium Nougat Hair	cty0706	0.51
 BYCOT-1	fig-017621	1	Build Your City of Tomorrow	gen115	0.74
+Build-a-Mini-2021	fig-011243	1	Bow Tie Bear	hol240	0.94
+Build-a-Mini-2021	fig-011289	1	Pug Costume Guy	col378	0.9
+Build-a-Mini-2022	fig-018331	1	Witch	hp502	0.85
+Build-a-Mini-2022	fig-018332	1	Jack-'o-Lantern Scarecrow Suit Guy	hol303	0.96
+Build-a-Mini-2022	fig-018333	1	Birthday Brick Suit Girl	hol298	0.95
+Build-a-Mini-2022	fig-018334	1	Chocolate Cake Suit Guy	hol296	0.95
+Build-a-Mini-2022	fig-018335	1	Chicken Suit Boy	hol299	0.94
+Build-a-Mini-2022	fig-018336	1	Birthday Clown	hol297	0.92
+Build-a-Mini-2022	fig-018337	1	Bat Suit Boy	hol302	0.94
+Build-a-Mini-2022	fig-018338	1	La Catrina	hol304	0.92
+Build-a-Mini-2022	fig-018339	1	Fairy Girl	hol300	0.92
+Build-a-Mini-2023	fig-018340	1	Clown Kid	njo0838	0.41
+Build-a-Mini-2025	fig-018323	1	Ghost Lady	hol398	0.92
+Build-a-Mini-2025	fig-018324	1	Mummy Costume Fan	hol396	0.48
+Build-a-Mini-2025	fig-018326	1	Santa, Gold	hol400	0.88
+Build-a-Mini-2025	fig-018327	1	Elf, Green/Lime Sweater	hol399	0.92
+Build-a-Mini-2025	fig-018328	1	Mrs. Claus, Red Skirt	hol376	0.92
+Build-a-Mini-2025	fig-018329	1	Witch Girl	hol397	0.92
+Build-a-Mini-2026	fig-018307	1	Mrs. Claus, Gold	hol376	0.63
+Build-a-Mini-2026	fig-018308	1	Christmas Tree Costume Fan	cty1934	0.47
+Build-a-Mini-2026	fig-018309	1	Frankenstein's Monster	hol435	0.86
+Build-a-Mini-2026	fig-018310	1	Zombie, Dark Red Dress	hol434	0.76
+Build-a-Mini-2026	fig-018311	1	Young Lloyd ZX	njo1064	0.94
+Build-a-Mini-2026	fig-018312	1	Young Sora	njo1062	0.92
+Build-a-Mini-2026	fig-018314	1	Young Arin	njo1063	0.92
+Build-a-Mini-2026	fig-018315	1	Mystake, Oni	njo1060	0.88
+Build-a-Mini-2026	fig-018316	1	Werewolf Costume Fan	hol436	0.94
+Build-a-Mini-2026	fig-018318	1	Nya, Bright Light Blue Kimono	njo1059	0.93
+Build-a-Mini-2026	fig-018320	1	Dareth, Reddish Brown Robe	njo1061	0.89
+Build-a-Mini-2026	fig-018322	1	P.I.X.A.L., Dark Purple	njo1058	0.67
+Build-a-Mini-2026	fig-018330	1	Pink Reindeer Costume Fan	col470	0.4
+Build-a-Mini-2026	fig-018343	1	17th Century Soldier	lor162	0.3
+Build-a-Mini-2026	fig-018344	1	Pirate Surfer	sh1108	0.39
+Build-a-Mini-2026	fig-018345	1	Hip-Hop Fan	min251	0.33
+Build-a-Mini-2026	fig-018346	1	Tooth Fairy	colshr11	0.39
+Build-a-Mini-2026	fig-018347	1	Caveman	col003	0.48
+Build-a-Mini-2026	fig-018348	1	Farmer Kid	hol420	0.35
+Build-a-Mini-2026	fig-018349	1	Wildlife Rescuer	jw091	0.06
+Build-a-Mini-2026	fig-018350	1	Robot Costume Fan	col471	0.47
+Build-a-Mini-2026	fig-018351	1	Coral Brick Costume	hol407	0.31
+Build-a-Mini-2026	fig-018352	1	Elephant Costume Fan	col472	0.47
+Build-a-Mini-2026	fig-018353	1	Stunt Driver	cty2003	0.78
+Build-a-Mini-2026	fig-018354	1	Firefighter	cty1942	0.53
+Build-a-Mini-2026	fig-018355	1	Backpacker	twn420	0.65
+Build-a-Mini-2026	fig-018356	1	Pilot	cty2002	0.77
+Build-a-Mini-2026	fig-018375	1	Diver	cty1872	0.69
+Build-a-Mini-2026	fig-018376	1	Soccer Referee	soc159	0.66
+Build-a-Mini-2026	fig-018377	1	Horse Rider	twn076	0.45
+Build-a-Mini-2026	fig-018378	1	Baseball Player	col047	0.52
+Build-a-Mini-2026	fig-018379	1	Basketball Player	nike002	0.93
+Build-a-Mini-2026	fig-018380	1	Sumo Wrestler	col043	0.52
+Build-a-Mini-2026	fig-018381	1	Cyclist	cty2022	0.52
+Build-a-Mini-2026	fig-018419	1	Balloon Pilot	drm117	0.41
 CELEB2015-1	fig-001408	1	C-3PO, Pearl Gold, Colorful Wires, Plain Legs	sw0700	0.79
 CELEBVI-1	fig-001228	1	Boba Fett, Balaclava Head	sw0431	1.0
 CITYBOOK-1	fig-011559	1	Astronaut, Gold Visor, Goatee Beard	cty1755	0.6
@@ -23335,6 +23461,7 @@ L0002206-1	fig-017130	1	Cole (Draconus Form)	njo1035	0.86
 L0002207-1	fig-017125	1	Acid Monster, Tail	njo1032	1.0
 L0002208-1	fig-017124	1	Arin (Draconus Robes)	njo1031	0.64
 L0002209-1	fig-017152	1	Loyalist	njo1025	1.0
+L0002210-1	fig-018360	1	Kai (Draconus Robes), Wrap	njo0930	0.65
 L0002213-1	fig-016391	1	Rox	njo0976	1.0
 L0002213-1	fig-017208	1	Kai	njo1048	0.93
 L0002214-1	fig-017153	1	Mutation Monster, Tentacles	njo1037	0.9
@@ -23354,6 +23481,8 @@ L0002225-1	fig-017972	1	Construction Worker, Reddish Orange Jacket, Red Hard Hat
 L0002226-1	fig-018060	1	Quad Driver	cty1665	0.64
 L0002227-1	fig-018153	1	Firefighter, Black Fire Suit, Pilot Helmet	cty1995	0.44
 L0002228-1	fig-018297	1	Pilot, Black Jacket, Dark Tan Legs, Dark Blue Helmet	cty2002	0.63
+L0002229-1	fig-018341	1	Police Officer, Bright Light Blue Torso, Dark Blue Legs, Dark Blue Cap	twn538	0.48
+L0002229-1	fig-018342	1	Criminal, White Torso, Orange Legs, Dark Bluish Gray Hat	bdp340	0.46
 L0002231-1	fig-016606	1	Clone Pilot	sw1399	0.67
 L0002232-1	fig-016443	1	Night Trooper, Dark Bluish Gray Helmet	sw1417	1.0
 L0002233-1	fig-015726	1	Clone Pilot, Open Helmet with Yellow and Red Markings, White Legs	sw1425	0.41
@@ -23364,6 +23493,7 @@ L0002238-1	fig-016588	1	327th Clone Trooper	sw1422	0.61
 L0002239-1	fig-016444	1	Death Trooper	sw1416	0.58
 L0002240-1	fig-014194	1	Clone Trooper, 332nd Company, Orange Markings, Visor Holes	sw1278	0.72
 L0002241-1	fig-016241	1	K-2SO	sw1412	0.6
+L0002244-1	fig-017325	1	Mandalorian, Umber Brown Head	sw1528	0.56
 L0002245-1	fig-017888	1	Jango Fett, Pearl Titanium Torso with Plain Arms, Black Helmet Print on Left-hand Site	sw1433a	0.74
 L0002245-2	fig-017888	1	Jango Fett, Pearl Titanium Torso with Plain Arms, Black Helmet Print on Left-hand Site	sw1433a	0.74
 L0002246-1	fig-017362	1	Jungle Ranger, Helmet	min257	1.0
@@ -23386,6 +23516,8 @@ L0002254-1	fig-018100	1	Jungle Ranger, Armor	min205	0.83
 L0002256-1	fig-018296	1	Miner, Armor	min219	0.65
 L0002258-1	fig-016093	1	Shadow Hoodie	min206	1.0
 L0002258-1	fig-016738	1	Snow Golem	min235	0.88
+L0002259-1	fig-006477	1	Zombie	min245	0.91
+L0002259-1	fig-018361	1	Armorsmith, Armor	min157	0.65
 L0002260-1	fig-017109	1	Magma Cube	fort006	0.26
 L0002270-1	fig-016827	1	Mr. Freeze, Sand Blue Suit, Bright Light Blue Tanks	sh1082	0.81
 L0002272-1	fig-017887	1	Bane, Prison Clothes	sh1140	0.76
@@ -23397,6 +23529,7 @@ L0002278-1	fig-015923	1	Red Hulk	sh1026	0.93
 L0002278-1	fig-017882	1	Hulk, Dark Purple Legs	sh1149	0.92
 L0002279-1	fig-018059	1	Iron Patriot MK1, Black Neckbracket	sh1038	0.65
 L0002280-1	fig-018298	1	Doctor Strange, Plastic Cape, High Medallion, Plain Hair	sh0909	0.39
+L0002281-1	fig-016248	1	Ant-Man	sh1045	0.74
 L0002282-1	fig-005492	1	Venom with Open Mouth	op040	0.47
 L0002283-1	fig-010827	1	Spider-Man, Printed Arms	sh1134	0.84
 L0002284-1	fig-017886	1	Anti-Venom, Neck Bracket	sh1116	0.68
