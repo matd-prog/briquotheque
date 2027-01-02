@@ -1243,8 +1243,9 @@ Point jamais vérifié : ouverture du fichier dans Excel sur ordinateur.
 « Mise à jour catalogue JB » (trig_011Ds34iarCiCVXumdMSDeEY) : le 2 de chaque mois à 6h50
 (Paris), relance outils/catalogue_jb.py, outils/brickshell_jb.py, outils/ebay_jb.py, puis outils/empreintes_jb.js et
 outils/vision_jb.js ; publie data/jb.tsv, jb_brickshell.tsv, jb_ebay.tsv, jb_empreintes.tsv et jb_vision.tsv s'il y a du
-changement. Chaque source est indépendante : l'échec de l'une ne bloque pas les autres. Instructions à jour proposées à
-Mathias le 02/01/2027 (reconnaissance par image ajoutée, figurines épuisées gardées) : à coller par lui.
+changement. Chaque source est indépendante : l'échec de l'une ne bloque pas les autres. Instructions de la tâche
+mises à jour le 02/01/2027, à la demande de Mathias (reconnaissance par image ajoutée, figurines épuisées gardées, contrôle
+complet avant publication). Premier passage avec ce texte : 02/02/2027, compte rendu à vérifier.
 
 ## Domaines autorisés dans l'environnement
 
