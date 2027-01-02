@@ -125,6 +125,13 @@ Tout le code et les données sont dans ce dépôt ; ce fichier sert à reprendre
     « Figothèque » toujours acceptées. INPI vérifié par Mathias (02/10) : une seule marque
     « BRIQUOTHEQUE » (n° 1695257, Wienerberger, 1991, classe 19 matériaux de construction), EXPIRÉE le 25/09/2021 ->
     nom libre en France. EUIPO « Briquothèque » et « Briquotheque » : 0 marque -> nom libre en France et dans l'UE ; dépôt éventuel classes 9 et 42 avant une diffusion commerciale.
+  · v215 (02/01/2027) : POLITIQUE DE CONFIDENTIALITÉ pour Google Play (demande de Mathias). confidentialite.html (en
+    français ; ancre #suppression = lien de suppression de compte demandé par Google), d'après le code : données sur
+    l'appareil, Brickognize (photos à reconnaître), Supabase (compte, sauvegarde, amis, échanges, base commune, valeur),
+    rapports 🐞, position pour « Magasins proches » (Overpass, non gardée), GitHub Pages. Lien « 🔒 Confidentialité » en
+    bas de chaque écran (index.html et contribuer.html). Fiche Google Play (textes fr/en/de/es, captures 9:16 sans prix,
+    bannière 1024×500, icône 512, réponses « Sécurité des données » et classification) : Artifact « Fiche Google Play »
+    https://claude.ai/artifact/WRWwzz4H1sab6k6c49Vc5U, copie dans android/fiche_play du dépôt privé.
   · v214 (30/11) : VERSO REPRIS POUR UN 2E EXEMPLAIRE (Mathias : « le verso ne change jamais, il n'y a que le recto qui
     change avec le numéro »). Base._reprendreVerso (appelé par _deja) : figurine déjà dans la base avec un verso -> ce
     verso (et son texte) est repris, étape verso masquée, message « 📜 Verso repris… » ; autre nom choisi ensuite -> le
