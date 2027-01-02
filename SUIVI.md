@@ -491,8 +491,9 @@ Tout le code et les données sont dans ce dépôt ; ce fichier sert à reprendre
     → 02/01/2027 : PAQUET GOOGLE PLAY (.aab) fabriqué (version 1.6, code 6), signé avec la même clé (empreinte
     E9:48:F7…4E, celle de assetlinks.json) : android/briquotheque.aab du dépôt privé ; l'action « Appli Android (APK) »
     fabrique désormais aussi le .aab. Reste à faire par Mathias : compte développeur Google Play (25 $), fiche, politique
-    de confidentialité, test fermé (12 testeurs, 14 jours) ; « Signature d'application Play » : la clé ci-dessus devient
-    la clé d'importation, à donner à Google dans la console (jamais dans la conversation).
+    de confidentialité, test fermé (12 testeurs, 14 jours). « Signature d'application Play » : notre clé devient la clé
+    d'importation, Google signe avec la sienne -> ajouter l'empreinte SHA-256 de la clé Google (console Play, « Intégrité
+    de l'appli ») dans .well-known/assetlinks.json de matd-prog.github.io, sinon barre d'adresse dans l'appli du Store.
     iPhone : pas de fichier possible (Apple : App Store, compte développeur 99 €/an) -> Safari, Partager, « Sur l'écran
     d'accueil ».
   · v163 (19/10) : CAMP STAR WARS INVISIBLE, SEULEMENT POUR L'IMPRESSION (demande de Mathias) : à l'ajout d'une figurine
