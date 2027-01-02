@@ -134,8 +134,8 @@ Tout le code et les données sont dans ce dépôt ; ce fichier sert à reprendre
     outils/brickshell_jb.py respecte « retry-after » (60 s) entre 4 essais ; refusé quand même le 02/01/2027 (429 à chaque
     essai) -> ancienne liste gardée (68). Plus rien n'est retiré non plus des listes brickshellcases et eBay (codes
     utilisés par la base commune, les versos, les résumés d'image). eBay.de : +31 annonces (224), 3 écartées et 20 noms
-    corrigés ou rattachés dans data/jb_exclus.tsv après contrôle des photos (« World Cup Hero (2014) » : peut-être la même
-    que « WORLD CUP HERO – ALLEMAGNE » de la base commune, à confirmer par Mathias).
+    corrigés ou rattachés dans data/jb_exclus.tsv après contrôle des photos (« World Cup 2014 » = « WORLD CUP HERO –
+    ALLEMAGNE » de la base commune, confirmé par Mathias : fusionnées).
     outils/empreintes_jb.js et outils/vision_jb.js ne calculent que ce qui manque (--tout pour tout refaire ; pour la
     vision, il faut alors le dépôt privé) ; anciennes photos plentymarkets lues à leur adresse actuelle (plentyone), ce qui
     ajoute les 55 figurines des archives. Empreintes 334 -> 438, résumés d'image 700 -> 842, aucune photo manquante.
