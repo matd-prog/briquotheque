@@ -1,4 +1,4 @@
-#date 2027-01-01
+#date 2027-01-02
 type	code	bricklink	ressemblance	nom	theme	annee	image	vu_le	sets
 figurine	fig-018419		0.41	Balloon Pilot	Other / Database Sets	2026		2027-01-01	Build-a-Mini-2026
 figurine	fig-018417		0.48	Liann, Dark Turquoise Jacket, Bright Light Orange Pants	Friends	2027	https://cdn.rebrickable.com/media/sets/fig-018417/186074.jpg	2026-12-28	42728-1
@@ -89,7 +89,7 @@ figurine	fig-018310	hol434	0.76	Zombie, Dark Red Dress	Other / Database Sets	202
 figurine	fig-018309	hol435	0.86	Frankenstein's Monster	Other / Database Sets	2026		2026-11-30	Build-a-Mini-2026
 figurine	fig-018308		0.47	Christmas Tree Costume Fan	Other / Database Sets	2026	https://cdn.rebrickable.com/media/sets/fig-018308/185461.jpg	2026-11-30	Build-a-Mini-2026
 figurine	fig-018307		0.63	Mrs. Claus, Gold	Other / Database Sets	2026	https://cdn.rebrickable.com/media/sets/fig-018307/185470.jpg	2026-11-30	Build-a-Mini-2026
-figurine	fig-018303		0.47	Baby, Racer, Black Body, Red Helmet	Promotional	2026	https://cdn.rebrickable.com/media/sets/fig-018303/185597.jpg	2026-11-29	5010880-1
+figurine	fig-018303		0.47	Baby, Racer, Black Body, Red Helmet	Promotional	2026	https://cdn.rebrickable.com/media/sets/fig-018303/185597.jpg	2026-11-29	5010880-1 60513-1
 figurine	fig-018302		0.68	Woman, Bright Light Blue Suit, Dark Brown Hair	Promotional	2026	https://cdn.rebrickable.com/media/sets/fig-018302/183741.jpg	2026-11-23	40914-1
 figurine	fig-018301	min204	0.83	Parrot Handler, Helmet	Minecraft	2026		2026-11-18	L0002253-1
 figurine	fig-018299		0.69	Elf, Green Torso, Bright Green Hat	Seasonal / Christmas	2026		2026-11-16	6671145-1 6681246-1
@@ -744,7 +744,7 @@ figurine	fig-017526		0.61	Paisley, Dark Turquoise Top, Bright Light Blue Pants	F
 figurine	fig-017525	hp608	0.82	Draco Malfoy	Books / Activity Books with LEGO Parts	2026			9788828795346-1
 figurine	fig-017524	drm098	0.86	Mateo, Dark Azure Torso, Red Mask	Dreamzzz	2026	https://cdn.rebrickable.com/media/sets/fig-017524/170393.jpg		L0002288-1
 figurine	fig-017523		0.67	Dragonian Warrior, Short Horns, 28621pr9761 Head	Ninjago	2026	https://cdn.rebrickable.com/media/sets/fig-017523/179409.jpg		112601-1
-figurine	fig-017522	dp238	0.88	Snowgie	Disney / Frozen	2026	https://cdn.rebrickable.com/media/sets/fig-017522/181422.jpg		43281-1
+figurine	fig-017522	dp238	0.88	Snowgie	Disney / Frozen	2026	https://cdn.rebrickable.com/media/sets/fig-017522/181422.jpg		43281-1 43308-1
 figurine	fig-017520	sw1514	0.89	Imperial Scout Trooper	Star Wars	2026	https://cdn.rebrickable.com/media/sets/fig-017520/170193.jpg		75424-1
 figurine	fig-017518		0.54	Prisoner, Orange Suit, Dark Brown Hair	City / Police	2026			60508-1
 figurine	fig-017517		0.44	Criminal, White Torso, Sand Blue Legs, Medium Nougat Hair	City / Police	2026			60508-1
@@ -921,7 +921,7 @@ figurine	fig-017319	sc141	1.0	Joshua Pearce	Speed Champions	2026	https://cdn.reb
 figurine	fig-017318	sc140	1.0	Sonny Hayes	Speed Champions	2026	https://cdn.rebrickable.com/media/sets/fig-017318/168003.jpg		77252-1
 figurine	fig-017317		0.63	Leo, Bright Light Orange Vest, Dark Blue Pants, Life Vest	Friends	2026	https://cdn.rebrickable.com/media/sets/fig-017317/167207.jpg		42681-1
 figurine	fig-017316		0.63	Alba, Magenta Dress, Life Vest	Friends	2026	https://cdn.rebrickable.com/media/sets/fig-017316/169139.jpg		42681-1
-figurine	fig-017315	dp240	0.88	Elsa	Disney / Frozen	2026	https://cdn.rebrickable.com/media/sets/fig-017315/174449.jpg		43281-1
+figurine	fig-017315	dp240	0.88	Elsa	Disney / Frozen	2026	https://cdn.rebrickable.com/media/sets/fig-017315/174449.jpg		43281-1 43308-1
 figurine	fig-017313	dp239	0.87	Anna	Disney / Frozen	2026	https://cdn.rebrickable.com/media/sets/fig-017313/174448.jpg		43281-1
 figurine	fig-017311		0.51	Race Driver, Lime Torso, Light Bluish Grey Legs, White Helmet	City	2026	https://cdn.rebrickable.com/media/sets/fig-017311/171339.jpg		60489-1
 figurine	fig-017310		0.56	Pilot, Black Suit, Helmet	City	2026	https://cdn.rebrickable.com/media/sets/fig-017310/171337.jpg		60489-1
@@ -1950,6 +1950,9 @@ objet	10018250-1	10018250		Red Tile 1x1 Jibbitz	Gear	2026	https://cdn.rebrickabl
 objet	10018249-1	10018249		Spaceship Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10018249-1/177999.jpg		
 objet	10018248-1	10018248		Red Tile 2x2 Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10018248-1/177991.jpg		
 objet	10018247-1	10018247		Castle Jibbitz	Gear	2026	https://cdn.rebrickable.com/media/sets/10018247-1/178003.jpg		
+set	L0002296-1	L0002296-1		Snowmobile	Technic	2027	https://cdn.rebrickable.com/media/sets/l0002296-1/186182.jpg	2027-01-02	
+set	L0002268-1	L0002268-1		Kitten and Sewing Kit	Friends	2027	https://cdn.rebrickable.com/media/sets/l0002268-1/186181.jpg	2027-01-02	
+set	42720-1	42720-1		Olivia's Modern House 15th Anniversary	Friends	2027	https://cdn.rebrickable.com/media/sets/42720-1/186214.jpg	2027-01-02	
 set	6675229-1	6675229-1		Ferrari F80	Promotional	2027	https://cdn.rebrickable.com/media/sets/6675229-1/186154.jpg	2026-12-31	
 set	6675220-1	6675220-1		Tropical Parrot	Promotional	2027	https://cdn.rebrickable.com/media/sets/6675220-1/186158.jpg	2026-12-31	
 set	6675223-1	6675223-1		Princess Peach’s Castle	Promotional	2026	https://cdn.rebrickable.com/media/sets/6675223-1/186156.jpg	2026-12-31	
@@ -2042,10 +2045,10 @@ set	60535-1	60535-1		Modular Police Station with Police Car	City	2027	https://cd
 set	60534-1	60534-1		Police Truck & Undercover Police Car	City / Police	2027	https://cdn.rebrickable.com/media/sets/60534-1/184160.jpg	2026-12-03	
 set	60533-1	60533-1		Police Helicopter Prison Break	City / Police	2027	https://cdn.rebrickable.com/media/sets/60533-1/185098.jpg	2026-12-03	
 set	60532-1	60532-1		Police Car Chase	City / Police	2027	https://cdn.rebrickable.com/media/sets/60532-1/184968.jpg	2026-12-03	
-set	60530-1	60530-1		F1 Driver with Mercedes-AMG Race Car	City	2027	https://cdn.rebrickable.com/media/sets/60530-1/184026.jpg	2026-12-03	
-set	60528-1	60528-1		F1 Truck with RB22, VCARB & Haas F1 Race Cars	City	2027	https://cdn.rebrickable.com/media/sets/60528-1/184014.jpg	2026-12-03	
-set	60527-1	60527-1		F1 Pit Wall & Williams & Aston Martin F1 Race Cars	City	2027	https://cdn.rebrickable.com/media/sets/60527-1/184000.jpg	2026-12-03	
-set	60526-1	60526-1		F1 Alpine & Cadillac Race Cars	City	2027	https://cdn.rebrickable.com/media/sets/60526-1/183988.jpg	2026-12-03	
+set	60530-1	60530-1		F1 Driver with Mercedes-AMG Race Car	City / Traffic	2027	https://cdn.rebrickable.com/media/sets/60530-1/184026.jpg	2026-12-03	
+set	60528-1	60528-1		F1 Truck with RB22, VCARB & Haas F1 Race Cars	City / Traffic	2027	https://cdn.rebrickable.com/media/sets/60528-1/184014.jpg	2026-12-03	
+set	60527-1	60527-1		F1 Pit Wall & Williams & Aston Martin F1 Race Cars	City / Traffic	2027	https://cdn.rebrickable.com/media/sets/60527-1/184000.jpg	2026-12-03	
+set	60526-1	60526-1		F1 Alpine & Cadillac Race Cars	City / Traffic	2027	https://cdn.rebrickable.com/media/sets/60526-1/183988.jpg	2026-12-03	
 set	60521-1	60521-1		Race Car vs. Speed Boat	City	2027	https://cdn.rebrickable.com/media/sets/60521-1/184955.jpg	2026-12-03	
 set	60520-1	60520-1		Panda Tour Bus	City / Traffic	2027	https://cdn.rebrickable.com/media/sets/60520-1/184942.jpg	2026-12-03	
 set	60518-1	60518-1		Off-Road Truck	City / Off-Road	2027	https://cdn.rebrickable.com/media/sets/60518-1/184930.jpg	2026-12-03	
@@ -2110,7 +2113,7 @@ set	30749-1	30749-1		Boba Fett's Starship	Star Wars	2027	https://cdn.rebrickable
 set	30748-1	30748-1		Ras' Tiger Speedor	Ninjago	2027	https://cdn.rebrickable.com/media/sets/30748-1/184205.jpg	2026-12-03	
 set	30747-1	30747-1		Liann's Car & Puppy	Friends	2027	https://cdn.rebrickable.com/media/sets/30747-1/184206.jpg	2026-12-03	
 set	30745-1	30745-1		Anna's Sandwich Stand Visit	Disney / Frozen	2027	https://cdn.rebrickable.com/media/sets/30745-1/184207.jpg	2026-12-03	
-set	30744-1	30744-1		Firefighting ATV	City	2027	https://cdn.rebrickable.com/media/sets/30744-1/184208.jpg	2026-12-03	
+set	30744-1	30744-1		Firefighting ATV	City / Fire	2027	https://cdn.rebrickable.com/media/sets/30744-1/184208.jpg	2026-12-03	
 set	30742-1	30742-1		Heart with Flower	Creator	2027	https://cdn.rebrickable.com/media/sets/30742-1/184209.jpg	2026-12-03	
 set	30741-1	30741-1		Chicken in Egg Race Car	Creator	2027	https://cdn.rebrickable.com/media/sets/30741-1/184210.jpg	2026-12-03	
 set	30740-1	30740-1		Birthday Party Crab	Creator	2027	https://cdn.rebrickable.com/media/sets/30740-1/184211.jpg	2026-12-03	
