@@ -488,6 +488,11 @@ Tout le code et les données sont dans ce dépôt ; ce fichier sert à reprendre
     (paquet + empreinte de la clé), .nojekyll et un index.html qui renvoie vers /briquotheque/. Publication réussie :
     la barre d'adresse doit disparaître au prochain lancement de l'appli (sinon : vider le cache de Chrome).
     VÉRIFIÉ par Mathias le 19/10 (capture) : appli en plein écran, sans barre d'adresse, connexion automatique OK.
+    → 02/01/2027 : PAQUET GOOGLE PLAY (.aab) fabriqué (version 1.6, code 6), signé avec la même clé (empreinte
+    E9:48:F7…4E, celle de assetlinks.json) : android/briquotheque.aab du dépôt privé ; l'action « Appli Android (APK) »
+    fabrique désormais aussi le .aab. Reste à faire par Mathias : compte développeur Google Play (25 $), fiche, politique
+    de confidentialité, test fermé (12 testeurs, 14 jours) ; « Signature d'application Play » : la clé ci-dessus devient
+    la clé d'importation, à donner à Google dans la console (jamais dans la conversation).
     iPhone : pas de fichier possible (Apple : App Store, compte développeur 99 €/an) -> Safari, Partager, « Sur l'écran
     d'accueil ».
   · v163 (19/10) : CAMP STAR WARS INVISIBLE, SEULEMENT POUR L'IMPRESSION (demande de Mathias) : à l'ajout d'une figurine
